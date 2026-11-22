@@ -5,8 +5,160 @@
     <link>https://news.ycombinator.com</link>
     <description>Daily curated top posts from Hacker News (auto-generated, last 90 days)</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 21 Nov 2026 14:04:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 13:57:11 +0000</lastBuildDate>
     <ns0:link href="https://YOUR_USERNAME.github.io/hn-daily-reader/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[130 pts] PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors</title>
+      <link>https://github.com/sebaandrada-cell/PcapAnalyzer</link>
+      <description>&lt;p&gt;&lt;strong&gt;130 points&lt;/strong&gt; by sebaandrada | &lt;strong&gt;19 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50594132&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50594132</guid>
+      <pubDate>Sat, 21 Nov 2026 22:09:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[204 pts] Advice for the next 100 Rust GUIs</title>
+      <link>https://linebender.org/blog/next-100-guis/</link>
+      <description>&lt;p&gt;&lt;strong&gt;204 points&lt;/strong&gt; by raphlinus | &lt;strong&gt;92 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50593737&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50593737</guid>
+      <pubDate>Sat, 21 Nov 2026 21:17:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[113 pts] Pandex – Official European Law for AI Agents, over MCP</title>
+      <link>https://www.pandex.io</link>
+      <description>&lt;p&gt;&lt;strong&gt;113 points&lt;/strong&gt; by vasie | &lt;strong&gt;29 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50593481&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50593481</guid>
+      <pubDate>Sat, 21 Nov 2026 20:47:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[133 pts] Upload2Shell (CVE-2026-125396)</title>
+      <link>https://pwn.ai/upload2shell</link>
+      <description>&lt;p&gt;&lt;strong&gt;133 points&lt;/strong&gt; by f311a | &lt;strong&gt;64 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50592097&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50592097</guid>
+      <pubDate>Sat, 21 Nov 2026 18:29:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[496 pts] Inkling-2-Mini in 5.4 GB Memory</title>
+      <link>https://github.com/ShinMegamiBoson/lookatmyquant</link>
+      <description>&lt;p&gt;&lt;strong&gt;496 points&lt;/strong&gt; by k__ | &lt;strong&gt;124 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50591853&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50591853</guid>
+      <pubDate>Sat, 21 Nov 2026 18:02:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[170 pts] Jensen Huang's fall is bad news for Silicon Valley's accelerationists</title>
+      <link>https://www.economist.com/business/2026/11/19/jensen-huangs-fall-is-bad-news-for-silicon-valleys-accelerationists</link>
+      <description>&lt;p&gt;&lt;strong&gt;170 points&lt;/strong&gt; by andsoitis | &lt;strong&gt;362 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50591835&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50591835</guid>
+      <pubDate>Sat, 21 Nov 2026 17:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[160 pts] PostgreSQL Extensions in Go</title>
+      <link>https://jespino.github.io/gopgext/</link>
+      <description>&lt;p&gt;&lt;strong&gt;160 points&lt;/strong&gt; by valyala | &lt;strong&gt;29 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50591260&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50591260</guid>
+      <pubDate>Sat, 21 Nov 2026 17:08:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[119 pts] Verification files for the Lean proof of the Riemann Hypothesis</title>
+      <link>https://math.mit.edu/~drew/grh/</link>
+      <description>&lt;p&gt;&lt;strong&gt;119 points&lt;/strong&gt; by Bluestein | &lt;strong&gt;42 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50590441&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50590441</guid>
+      <pubDate>Sat, 21 Nov 2026 15:54:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[163 pts] Show HN: Zero C# – C# without a runtime or GC</title>
+      <link>https://onurgumus.github.io/zero-csharp/index.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;163 points&lt;/strong&gt; by reverseblade2 | &lt;strong&gt;113 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50590279&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50590279</guid>
+      <pubDate>Sat, 21 Nov 2026 15:39:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>[1100 pts] Lean verification of the Riemann Hypothesis</title>
+      <link>https://leanprover-community.github.io/blog/posts/riemann-hypothesis/</link>
+      <description>&lt;p&gt;&lt;strong&gt;1100 points&lt;/strong&gt; by g-b-r | &lt;strong&gt;919 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50589618&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50589618</guid>
+      <pubDate>Sat, 21 Nov 2026 14:36:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[639 pts] Detonating a pile of lead azide</title>
+      <link>https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really</link>
+      <description>&lt;p&gt;&lt;strong&gt;639 points&lt;/strong&gt; by beginning_end | &lt;strong&gt;401 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50588982&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50588982</guid>
+      <pubDate>Sat, 21 Nov 2026 13:23:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[177 pts] Astra 6.2 and Sol 6.2 flop at Simple Bench</title>
+      <link>https://simple-bench.com/</link>
+      <description>&lt;p&gt;&lt;strong&gt;177 points&lt;/strong&gt; by algoth1 | &lt;strong&gt;164 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50588916&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50588916</guid>
+      <pubDate>Sat, 21 Nov 2026 13:16:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[616 pts] My monitor was cutting my download speed by 75%</title>
+      <link>https://blog.tymscar.com/posts/studiodisplayethernet/</link>
+      <description>&lt;p&gt;&lt;strong&gt;616 points&lt;/strong&gt; by soheilpro | &lt;strong&gt;285 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50587875&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50587875</guid>
+      <pubDate>Sat, 21 Nov 2026 10:36:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[180 pts] FBI reportedly investigating apparent hack of its criminal database</title>
+      <link>https://www.bbc.com/news/articles/cvze7de86pk3o</link>
+      <description>&lt;p&gt;&lt;strong&gt;180 points&lt;/strong&gt; by theanonymousone | &lt;strong&gt;93 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50587859&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50587859</guid>
+      <pubDate>Sat, 21 Nov 2026 10:33:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[262 pts] GnuPG Security Advisory for GPGME</title>
+      <link>https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;262 points&lt;/strong&gt; by gdgghhhhh | &lt;strong&gt;112 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50587208&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50587208</guid>
+      <pubDate>Sat, 21 Nov 2026 08:32:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[164 pts] Surprisingly Adorable Insect Portraits</title>
+      <link>https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/</link>
+      <description>&lt;p&gt;&lt;strong&gt;164 points&lt;/strong&gt; by NordStreamYacht | &lt;strong&gt;38 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50586648&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50586648</guid>
+      <pubDate>Sat, 21 Nov 2026 06:44:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[166 pts] ClawDOS – An AI coding agent for DOS</title>
+      <link>http://ricapar.net/ClawDOS/</link>
+      <description>&lt;p&gt;&lt;strong&gt;166 points&lt;/strong&gt; by Ricapar | &lt;strong&gt;52 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50586292&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50586292</guid>
+      <pubDate>Sat, 21 Nov 2026 05:38:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[237 pts] Backblaze Notice at Collection and Privacy Policy</title>
+      <link>https://www.backblaze.com/company/policy/privacy</link>
+      <description>&lt;p&gt;&lt;strong&gt;237 points&lt;/strong&gt; by meysamazad | &lt;strong&gt;87 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50585593&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50585593</guid>
+      <pubDate>Sat, 21 Nov 2026 03:23:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>[198 pts] Clojure will affect the way you think about programming (2017)</title>
+      <link>https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/</link>
+      <description>&lt;p&gt;&lt;strong&gt;198 points&lt;/strong&gt; by sammatilda | &lt;strong&gt;92 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50585376&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50585376</guid>
+      <pubDate>Sat, 21 Nov 2026 02:40:39 +0000</pubDate>
+    </item>
     <item>
       <title>[1125 pts] Inkling 2 Mini</title>
       <link>https://thinkingmachines.ai/news/inkling-2-mini/</link>
@@ -14174,70 +14326,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49420873&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=49420873</guid>
       <pubDate>Mon, 24 Aug 2026 15:08:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>[189 pts] Show HN: A techno machine in one HTML file, with verifiable renders</title>
-      <link>https://ssx360.github.io/rack-02/?src=hn</link>
-      <description>&lt;p&gt;&lt;strong&gt;189 points&lt;/strong&gt; by ssx360 | &lt;strong&gt;35 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49419351&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49419351</guid>
-      <pubDate>Mon, 24 Aug 2026 13:17:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[1207 pts] How Europe is killing makers and micro-entrepreneurs</title>
-      <link>https://lectronz.com/u/lectronz/articles/how-europe-is-killing-makers-and-micro-entrepreneurs</link>
-      <description>&lt;p&gt;&lt;strong&gt;1207 points&lt;/strong&gt; by l-one-lone | &lt;strong&gt;716 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49419237&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49419237</guid>
-      <pubDate>Mon, 24 Aug 2026 13:05:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[181 pts] SeL4 security proofs now complete on AArch64</title>
-      <link>https://proofcraft.systems/news-2026/#2026-08-21</link>
-      <description>&lt;p&gt;&lt;strong&gt;181 points&lt;/strong&gt; by snvzz | &lt;strong&gt;39 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49418255&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49418255</guid>
-      <pubDate>Mon, 24 Aug 2026 11:32:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>[182 pts] Woman stranded in Spain after UK's eVisa system mistakes her for twin sister</title>
-      <link>https://www.theguardian.com/uk-news/2026/aug/24/woman-stranded-spain-uk-evisa-system-mistakes-twin-sister</link>
-      <description>&lt;p&gt;&lt;strong&gt;182 points&lt;/strong&gt; by giuliomagnifico | &lt;strong&gt;143 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49417394&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49417394</guid>
-      <pubDate>Mon, 24 Aug 2026 09:45:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[678 pts] Andreessen Horowitz is investing billions into a bleak future</title>
-      <link>https://www.modelrepublic.org/articles/a16z-portfolio</link>
-      <description>&lt;p&gt;&lt;strong&gt;678 points&lt;/strong&gt; by reasonableklout | &lt;strong&gt;352 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49416055&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49416055</guid>
-      <pubDate>Mon, 24 Aug 2026 06:57:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>[184 pts] FDA clears blood test to aid evaluation for Alzheimer's disease</title>
-      <link>https://medicine.washu.edu/news/fda-clears-blood-test-to-aid-evaluation-for-alzheimers-disease/</link>
-      <description>&lt;p&gt;&lt;strong&gt;184 points&lt;/strong&gt; by dabinat | &lt;strong&gt;102 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49415893&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49415893</guid>
-      <pubDate>Mon, 24 Aug 2026 06:30:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[244 pts] New EU-wide product repair rules come into force</title>
-      <link>https://www.rte.ie/news/business/2026/0824/1588931-repair-rules/</link>
-      <description>&lt;p&gt;&lt;strong&gt;244 points&lt;/strong&gt; by austinallegro | &lt;strong&gt;135 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49415621&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49415621</guid>
-      <pubDate>Mon, 24 Aug 2026 05:47:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>[514 pts] Executable Is a SQLite Database</title>
-      <link>https://fzakaria.com/2026/08/23/your-executable-is-a-sqlite-database</link>
-      <description>&lt;p&gt;&lt;strong&gt;514 points&lt;/strong&gt; by setheron | &lt;strong&gt;98 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49415271&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49415271</guid>
-      <pubDate>Mon, 24 Aug 2026 04:48:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

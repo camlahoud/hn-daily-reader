@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "id": "49419237",
-      "title": "How Europe is killing makers and micro-entrepreneurs",
-      "url": "https://lectronz.com/u/lectronz/articles/how-europe-is-killing-makers-and-micro-entrepreneurs",
-      "points": 1207,
-      "author": "l-one-lone",
-      "created_at": 1787576725,
-      "num_comments": 716,
-      "hn_url": "https://news.ycombinator.com/item?id=49419237"
-    },
-    {
       "id": "49420873",
       "title": "Xiaomi: New CPU matches Apple cores single threaded, much faster multithreaded",
       "url": "https://twitter.com/lemire/status/2091894299289874926",
@@ -21,16 +11,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49420873"
     },
     {
-      "id": "49416055",
-      "title": "Andreessen Horowitz is investing billions into a bleak future",
-      "url": "https://www.modelrepublic.org/articles/a16z-portfolio",
-      "points": 678,
-      "author": "reasonableklout",
-      "created_at": 1787554621,
-      "num_comments": 352,
-      "hn_url": "https://news.ycombinator.com/item?id=49416055"
-    },
-    {
       "id": "49421158",
       "title": "MS Paint and Photos inivisibly watermark even locally generated output with GUID",
       "url": "https://xusheng.dev/posts/reversing/mspaint_invisible_watermark/main/",
@@ -39,16 +19,6 @@
       "created_at": 1787585284,
       "num_comments": 263,
       "hn_url": "https://news.ycombinator.com/item?id=49421158"
-    },
-    {
-      "id": "49415271",
-      "title": "Executable Is a SQLite Database",
-      "url": "https://fzakaria.com/2026/08/23/your-executable-is-a-sqlite-database",
-      "points": 514,
-      "author": "setheron",
-      "created_at": 1787546900,
-      "num_comments": 98,
-      "hn_url": "https://news.ycombinator.com/item?id=49415271"
     },
     {
       "id": "49421554",
@@ -121,16 +91,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49420902"
     },
     {
-      "id": "49415621",
-      "title": "New EU-wide product repair rules come into force",
-      "url": "https://www.rte.ie/news/business/2026/0824/1588931-repair-rules/",
-      "points": 244,
-      "author": "austinallegro",
-      "created_at": 1787550447,
-      "num_comments": 135,
-      "hn_url": "https://news.ycombinator.com/item?id=49415621"
-    },
-    {
       "id": "49422800",
       "title": "Where did all the public bathrooms go?",
       "url": "https://daily.jstor.org/where-did-all-the-public-bathrooms-go/",
@@ -149,46 +109,6 @@
       "created_at": 1787586691,
       "num_comments": 101,
       "hn_url": "https://news.ycombinator.com/item?id=49421536"
-    },
-    {
-      "id": "49419351",
-      "title": "Show HN: A techno machine in one HTML file, with verifiable renders",
-      "url": "https://ssx360.github.io/rack-02/?src=hn",
-      "points": 189,
-      "author": "ssx360",
-      "created_at": 1787577431,
-      "num_comments": 35,
-      "hn_url": "https://news.ycombinator.com/item?id=49419351"
-    },
-    {
-      "id": "49415893",
-      "title": "FDA clears blood test to aid evaluation for Alzheimer's disease",
-      "url": "https://medicine.washu.edu/news/fda-clears-blood-test-to-aid-evaluation-for-alzheimers-disease/",
-      "points": 184,
-      "author": "dabinat",
-      "created_at": 1787553007,
-      "num_comments": 102,
-      "hn_url": "https://news.ycombinator.com/item?id=49415893"
-    },
-    {
-      "id": "49417394",
-      "title": "Woman stranded in Spain after UK's eVisa system mistakes her for twin sister",
-      "url": "https://www.theguardian.com/uk-news/2026/aug/24/woman-stranded-spain-uk-evisa-system-mistakes-twin-sister",
-      "points": 182,
-      "author": "giuliomagnifico",
-      "created_at": 1787564702,
-      "num_comments": 143,
-      "hn_url": "https://news.ycombinator.com/item?id=49417394"
-    },
-    {
-      "id": "49418255",
-      "title": "SeL4 security proofs now complete on AArch64",
-      "url": "https://proofcraft.systems/news-2026/#2026-08-21",
-      "points": 181,
-      "author": "snvzz",
-      "created_at": 1787571171,
-      "num_comments": 39,
-      "hn_url": "https://news.ycombinator.com/item?id=49418255"
     },
     {
       "id": "49425819",
@@ -17789,7 +17709,197 @@
       "created_at": 1795204987,
       "num_comments": 279,
       "hn_url": "https://news.ycombinator.com/item?id=50581084"
+    },
+    {
+      "id": "50589618",
+      "title": "Lean verification of the Riemann Hypothesis",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "points": 1100,
+      "author": "g-b-r",
+      "created_at": 1795271805,
+      "num_comments": 919,
+      "hn_url": "https://news.ycombinator.com/item?id=50589618"
+    },
+    {
+      "id": "50588982",
+      "title": "Detonating a pile of lead azide",
+      "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+      "points": 639,
+      "author": "beginning_end",
+      "created_at": 1795267394,
+      "num_comments": 401,
+      "hn_url": "https://news.ycombinator.com/item?id=50588982"
+    },
+    {
+      "id": "50587875",
+      "title": "My monitor was cutting my download speed by 75%",
+      "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
+      "points": 616,
+      "author": "soheilpro",
+      "created_at": 1795257392,
+      "num_comments": 285,
+      "hn_url": "https://news.ycombinator.com/item?id=50587875"
+    },
+    {
+      "id": "50591853",
+      "title": "Inkling-2-Mini in 5.4 GB Memory",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "points": 496,
+      "author": "k__",
+      "created_at": 1795284139,
+      "num_comments": 124,
+      "hn_url": "https://news.ycombinator.com/item?id=50591853"
+    },
+    {
+      "id": "50587208",
+      "title": "GnuPG Security Advisory for GPGME",
+      "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+      "points": 262,
+      "author": "gdgghhhhh",
+      "created_at": 1795249978,
+      "num_comments": 112,
+      "hn_url": "https://news.ycombinator.com/item?id=50587208"
+    },
+    {
+      "id": "50585593",
+      "title": "Backblaze Notice at Collection and Privacy Policy",
+      "url": "https://www.backblaze.com/company/policy/privacy",
+      "points": 237,
+      "author": "meysamazad",
+      "created_at": 1795231396,
+      "num_comments": 87,
+      "hn_url": "https://news.ycombinator.com/item?id=50585593"
+    },
+    {
+      "id": "50593737",
+      "title": "Advice for the next 100 Rust GUIs",
+      "url": "https://linebender.org/blog/next-100-guis/",
+      "points": 204,
+      "author": "raphlinus",
+      "created_at": 1795295873,
+      "num_comments": 92,
+      "hn_url": "https://news.ycombinator.com/item?id=50593737"
+    },
+    {
+      "id": "50585376",
+      "title": "Clojure will affect the way you think about programming (2017)",
+      "url": "https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/",
+      "points": 198,
+      "author": "sammatilda",
+      "created_at": 1795228839,
+      "num_comments": 92,
+      "hn_url": "https://news.ycombinator.com/item?id=50585376"
+    },
+    {
+      "id": "50587859",
+      "title": "FBI reportedly investigating apparent hack of its criminal database",
+      "url": "https://www.bbc.com/news/articles/cvze7de86pk3o",
+      "points": 180,
+      "author": "theanonymousone",
+      "created_at": 1795257237,
+      "num_comments": 93,
+      "hn_url": "https://news.ycombinator.com/item?id=50587859"
+    },
+    {
+      "id": "50588916",
+      "title": "Astra 6.2 and Sol 6.2 flop at Simple Bench",
+      "url": "https://simple-bench.com/",
+      "points": 177,
+      "author": "algoth1",
+      "created_at": 1795266972,
+      "num_comments": 164,
+      "hn_url": "https://news.ycombinator.com/item?id=50588916"
+    },
+    {
+      "id": "50591835",
+      "title": "Jensen Huang's fall is bad news for Silicon Valley's accelerationists",
+      "url": "https://www.economist.com/business/2026/11/19/jensen-huangs-fall-is-bad-news-for-silicon-valleys-accelerationists",
+      "points": 170,
+      "author": "andsoitis",
+      "created_at": 1795283999,
+      "num_comments": 362,
+      "hn_url": "https://news.ycombinator.com/item?id=50591835"
+    },
+    {
+      "id": "50586292",
+      "title": "ClawDOS \u2013 An AI coding agent for DOS",
+      "url": "http://ricapar.net/ClawDOS/",
+      "points": 166,
+      "author": "Ricapar",
+      "created_at": 1795239481,
+      "num_comments": 52,
+      "hn_url": "https://news.ycombinator.com/item?id=50586292"
+    },
+    {
+      "id": "50586648",
+      "title": "Surprisingly Adorable Insect Portraits",
+      "url": "https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/",
+      "points": 164,
+      "author": "NordStreamYacht",
+      "created_at": 1795243454,
+      "num_comments": 38,
+      "hn_url": "https://news.ycombinator.com/item?id=50586648"
+    },
+    {
+      "id": "50590279",
+      "title": "Show HN: Zero C# \u2013 C# without a runtime or GC",
+      "url": "https://onurgumus.github.io/zero-csharp/index.html",
+      "points": 163,
+      "author": "reverseblade2",
+      "created_at": 1795275549,
+      "num_comments": 113,
+      "hn_url": "https://news.ycombinator.com/item?id=50590279"
+    },
+    {
+      "id": "50591260",
+      "title": "PostgreSQL Extensions in Go",
+      "url": "https://jespino.github.io/gopgext/",
+      "points": 160,
+      "author": "valyala",
+      "created_at": 1795280884,
+      "num_comments": 29,
+      "hn_url": "https://news.ycombinator.com/item?id=50591260"
+    },
+    {
+      "id": "50592097",
+      "title": "Upload2Shell (CVE-2026-125396)",
+      "url": "https://pwn.ai/upload2shell",
+      "points": 133,
+      "author": "f311a",
+      "created_at": 1795285769,
+      "num_comments": 64,
+      "hn_url": "https://news.ycombinator.com/item?id=50592097"
+    },
+    {
+      "id": "50594132",
+      "title": "PcapAnalyzer \u2013 self-hosted pcap analyzer with 27 problem detectors",
+      "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
+      "points": 130,
+      "author": "sebaandrada",
+      "created_at": 1795298998,
+      "num_comments": 19,
+      "hn_url": "https://news.ycombinator.com/item?id=50594132"
+    },
+    {
+      "id": "50590441",
+      "title": "Verification files for the Lean proof of the Riemann Hypothesis",
+      "url": "https://math.mit.edu/~drew/grh/",
+      "points": 119,
+      "author": "Bluestein",
+      "created_at": 1795276474,
+      "num_comments": 42,
+      "hn_url": "https://news.ycombinator.com/item?id=50590441"
+    },
+    {
+      "id": "50593481",
+      "title": "Pandex \u2013 Official European Law for AI Agents, over MCP",
+      "url": "https://www.pandex.io",
+      "points": 113,
+      "author": "vasie",
+      "created_at": 1795294061,
+      "num_comments": 29,
+      "hn_url": "https://news.ycombinator.com/item?id=50593481"
     }
   ],
-  "last_updated": "2026-11-21T14:04:58.931658+00:00"
+  "last_updated": "2026-11-22T13:57:11.316985+00:00"
 }
