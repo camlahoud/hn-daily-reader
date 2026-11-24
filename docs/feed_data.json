@@ -1,76 +1,6 @@
 {
   "posts": [
     {
-      "id": "49438052",
-      "title": "Dolly Parton has died",
-      "url": "https://www.theguardian.com/music/2026/aug/25/dolly-parton-country-singer-dead",
-      "points": 1389,
-      "author": "helsinkiandrew",
-      "created_at": 1787680942,
-      "num_comments": 211,
-      "hn_url": "https://news.ycombinator.com/item?id=49438052"
-    },
-    {
-      "id": "49439017",
-      "title": "FDA authorizes first wearable device that monitors ketone and blood sugar levels",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-first-wearable-device-continuously-monitors-both-ketone-levels-and-blood-sugar",
-      "points": 350,
-      "author": "sunnynagra",
-      "created_at": 1787684821,
-      "num_comments": 172,
-      "hn_url": "https://news.ycombinator.com/item?id=49439017"
-    },
-    {
-      "id": "49437946",
-      "title": "Firefox 157 will include JPEG XL by default on all platforms",
-      "url": "https://groups.google.com/a/mozilla.org/g/dev-platform/c/3YMV4MS34KA?pli=1",
-      "points": 342,
-      "author": "yboris",
-      "created_at": 1787680523,
-      "num_comments": 89,
-      "hn_url": "https://news.ycombinator.com/item?id=49437946"
-    },
-    {
-      "id": "49440786",
-      "title": "XCancel also down, at least for time being",
-      "url": "https://news.ycombinator.com/item?id=49440786",
-      "points": 226,
-      "author": "orange999",
-      "created_at": 1787692703,
-      "num_comments": 15,
-      "hn_url": "https://news.ycombinator.com/item?id=49440786"
-    },
-    {
-      "id": "49441033",
-      "title": "Python's pre-declared constants are kinda weird",
-      "url": "https://sebsite.pw/w/20260801-pythonconstants.html",
-      "points": 167,
-      "author": "rbanffy",
-      "created_at": 1787693942,
-      "num_comments": 168,
-      "hn_url": "https://news.ycombinator.com/item?id=49441033"
-    },
-    {
-      "id": "49449507",
-      "title": "GLM-5.3-Flash",
-      "url": "https://z.ai/blog/glm-5.3-flash",
-      "points": 1097,
-      "author": "Philpax",
-      "created_at": 1787753330,
-      "num_comments": 546,
-      "hn_url": "https://news.ycombinator.com/item?id=49449507"
-    },
-    {
-      "id": "49448321",
-      "title": "AWS Acquires DuckLabs",
-      "url": "https://ducklabs.com/news/2026/08/26/ducklabs-to-join-aws",
-      "points": 1074,
-      "author": "onderkalaci",
-      "created_at": 1787749166,
-      "num_comments": 308,
-      "hn_url": "https://news.ycombinator.com/item?id=49448321"
-    },
-    {
       "id": "49452709",
       "title": "U.S. State Department pauses immigrant visa applications",
       "url": "https://www.wsj.com/politics/policy/u-s-state-department-pauses-immigrant-visa-applications-25b31b23",
@@ -79,26 +9,6 @@
       "created_at": 1787764936,
       "num_comments": 1164,
       "hn_url": "https://news.ycombinator.com/item?id=49452709"
-    },
-    {
-      "id": "49451448",
-      "title": "Tim Curry has died",
-      "url": "https://www.theguardian.com/film/2026/aug/26/tim-curry-dies-rocky-horror-show-stephen-king-it-legend-film",
-      "points": 705,
-      "author": "mykowebhn",
-      "created_at": 1787760217,
-      "num_comments": 225,
-      "hn_url": "https://news.ycombinator.com/item?id=49451448"
-    },
-    {
-      "id": "49448210",
-      "title": "Qwen3.8-Flash-Next",
-      "url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
-      "points": 681,
-      "author": "tosh",
-      "created_at": 1787748732,
-      "num_comments": 228,
-      "hn_url": "https://news.ycombinator.com/item?id=49448210"
     },
     {
       "id": "49452990",
@@ -111,26 +21,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49452990"
     },
     {
-      "id": "49449576",
-      "title": "Twitter Viewer \u2013 View Twitter Without Account",
-      "url": "https://twitterwebviewer.com/",
-      "points": 550,
-      "author": "motownphilly",
-      "created_at": 1787753499,
-      "num_comments": 365,
-      "hn_url": "https://news.ycombinator.com/item?id=49449576"
-    },
-    {
-      "id": "49448819",
-      "title": "Meta reaches $17B settlement over social media harms to children",
-      "url": "https://www.reuters.com/world/us/meta-settles-with-us-states-over-social-media-harms-2026-08-26/",
-      "points": 525,
-      "author": "bhouston",
-      "created_at": 1787750912,
-      "num_comments": 526,
-      "hn_url": "https://news.ycombinator.com/item?id=49448819"
-    },
-    {
       "id": "49457545",
       "title": "Mechanical Turk shutting down September 30",
       "url": "https://www.mturk.com/",
@@ -139,16 +29,6 @@
       "created_at": 1787788544,
       "num_comments": 149,
       "hn_url": "https://news.ycombinator.com/item?id=49457545"
-    },
-    {
-      "id": "49445727",
-      "title": "RAG Is Simpler Than You Think",
-      "url": "https://www.lighthousenewsletter.com/p/rag-is-simpler-than-you-think",
-      "points": 482,
-      "author": "j0selit0",
-      "created_at": 1787733557,
-      "num_comments": 201,
-      "hn_url": "https://news.ycombinator.com/item?id=49445727"
     },
     {
       "id": "49452980",
@@ -161,26 +41,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49452980"
     },
     {
-      "id": "49450448",
-      "title": "Nebula Sans",
-      "url": "https://www.nebulasans.com",
-      "points": 455,
-      "author": "GavinAnderegg",
-      "created_at": 1787756632,
-      "num_comments": 188,
-      "hn_url": "https://news.ycombinator.com/item?id=49450448"
-    },
-    {
-      "id": "49446422",
-      "title": "Z.ai confirms Ox Alpha is a new GLM-series model and will release its weights",
-      "url": "https://www.bloomberg.com/news/articles/2026-08-26/china-s-z-ai-made-ox-alpha-stealth-model-that-rivals-deepseek",
-      "points": 429,
-      "author": "garo-pro",
-      "created_at": 1787738695,
-      "num_comments": 144,
-      "hn_url": "https://news.ycombinator.com/item?id=49446422"
-    },
-    {
       "id": "49456851",
       "title": "Asahi Linux Progress Report: Linux 7.2",
       "url": "https://asahilinux.org/2026/08/progress-report-7-2/",
@@ -189,26 +49,6 @@
       "created_at": 1787783702,
       "num_comments": 202,
       "hn_url": "https://news.ycombinator.com/item?id=49456851"
-    },
-    {
-      "id": "49451313",
-      "title": "The turbulent AI era is here",
-      "url": "https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make",
-      "points": 328,
-      "author": "LVB",
-      "created_at": 1787759715,
-      "num_comments": 328,
-      "hn_url": "https://news.ycombinator.com/item?id=49451313"
-    },
-    {
-      "id": "49442589",
-      "title": "Queryable Executables",
-      "url": "https://fzakaria.com/2026/08/24/actually-queryable-executables",
-      "points": 328,
-      "author": "rguiscard",
-      "created_at": 1787703649,
-      "num_comments": 85,
-      "hn_url": "https://news.ycombinator.com/item?id=49442589"
     },
     {
       "id": "49452671",
@@ -229,26 +69,6 @@
       "created_at": 1787771723,
       "num_comments": 415,
       "hn_url": "https://news.ycombinator.com/item?id=49454314"
-    },
-    {
-      "id": "49448872",
-      "title": "France reaches 94.9% fiber coverage in 2026",
-      "url": "https://cartefibre.arcep.fr",
-      "points": 311,
-      "author": "nehalem501",
-      "created_at": 1787751155,
-      "num_comments": 234,
-      "hn_url": "https://news.ycombinator.com/item?id=49448872"
-    },
-    {
-      "id": "49449749",
-      "title": "Taylor Farms: How One Company's Reach Became a National Risk",
-      "url": "https://farmaction.us/taylorfarmsreport/",
-      "points": 294,
-      "author": "speckx",
-      "created_at": 1787754104,
-      "num_comments": 197,
-      "hn_url": "https://news.ycombinator.com/item?id=49449749"
     },
     {
       "id": "49458161",
@@ -17829,7 +17649,207 @@
       "created_at": 1795362160,
       "num_comments": 155,
       "hn_url": "https://news.ycombinator.com/item?id=50600677"
+    },
+    {
+      "id": "50611576",
+      "title": "Nvidia Reinstates Jensen Huang as CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "points": 2731,
+      "author": "jaz",
+      "created_at": 1795442418,
+      "num_comments": 3591,
+      "hn_url": "https://news.ycombinator.com/item?id=50611576"
+    },
+    {
+      "id": "50614249",
+      "title": "Ladybird is now in alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "points": 2306,
+      "author": "janvdberg",
+      "created_at": 1795450392,
+      "num_comments": 564,
+      "hn_url": "https://news.ycombinator.com/item?id=50614249"
+    },
+    {
+      "id": "50615308",
+      "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
+      "points": 1928,
+      "author": "MrBuddyCasino",
+      "created_at": 1795453646,
+      "num_comments": 1119,
+      "hn_url": "https://news.ycombinator.com/item?id=50615308"
+    },
+    {
+      "id": "50611588",
+      "title": "Jensen Huang Reinstated as Nvidia CEO",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "points": 1709,
+      "author": "alanwong",
+      "created_at": 1795442483,
+      "num_comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=50611588"
+    },
+    {
+      "id": "50609685",
+      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "url": "https://z.ai/blog/glm-5.4",
+      "points": 1150,
+      "author": "foohis",
+      "created_at": 1795428403,
+      "num_comments": 378,
+      "hn_url": "https://news.ycombinator.com/item?id=50609685"
+    },
+    {
+      "id": "50617499",
+      "title": "Per Arm's request, this site will be discontinued on 4 December 2026 :(",
+      "url": "https://arm.jonpalmisc.com/",
+      "points": 1133,
+      "author": "tech234a",
+      "created_at": 1795461475,
+      "num_comments": 273,
+      "hn_url": "https://news.ycombinator.com/item?id=50617499"
+    },
+    {
+      "id": "50606192",
+      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+      "url": "https://spelunkr.tv",
+      "points": 1059,
+      "author": "SockThief",
+      "created_at": 1795396431,
+      "num_comments": 178,
+      "hn_url": "https://news.ycombinator.com/item?id=50606192"
+    },
+    {
+      "id": "50620349",
+      "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+      "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+      "points": 633,
+      "author": "shaunpud",
+      "created_at": 1795473149,
+      "num_comments": 318,
+      "hn_url": "https://news.ycombinator.com/item?id=50620349"
+    },
+    {
+      "id": "50607261",
+      "title": "XNU Linux: Full OS X GUI Userspace on Linux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "points": 614,
+      "author": "mmastrac",
+      "created_at": 1795405764,
+      "num_comments": 259,
+      "hn_url": "https://news.ycombinator.com/item?id=50607261"
+    },
+    {
+      "id": "50616933",
+      "title": "Apple removed my open-source app from EU App Stores after 9 years",
+      "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
+      "points": 607,
+      "author": "fluder",
+      "created_at": 1795459690,
+      "num_comments": 152,
+      "hn_url": "https://news.ycombinator.com/item?id=50616933"
+    },
+    {
+      "id": "50615481",
+      "title": "Kagi Mail (public beta)",
+      "url": "https://blog.kagi.com/kagi-mail-public-beta",
+      "points": 450,
+      "author": "rdmuser",
+      "created_at": 1795454221,
+      "num_comments": 365,
+      "hn_url": "https://news.ycombinator.com/item?id=50615481"
+    },
+    {
+      "id": "50619103",
+      "title": "GPUI is getting its own repository",
+      "url": "https://github.com/zed-industries/gpui",
+      "points": 354,
+      "author": "EvilGoose",
+      "created_at": 1795467174,
+      "num_comments": 127,
+      "hn_url": "https://news.ycombinator.com/item?id=50619103"
+    },
+    {
+      "id": "50620102",
+      "title": "VP \u2260 VNP over Every Field",
+      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+      "points": 344,
+      "author": "mikeryan52",
+      "created_at": 1795471750,
+      "num_comments": 316,
+      "hn_url": "https://news.ycombinator.com/item?id=50620102"
+    },
+    {
+      "id": "50620822",
+      "title": "Huang's Return Is the Biggest National Security Scandal in U.S. History",
+      "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
+      "points": 323,
+      "author": "ortusdux",
+      "created_at": 1795475498,
+      "num_comments": 249,
+      "hn_url": "https://news.ycombinator.com/item?id=50620822"
+    },
+    {
+      "id": "50610318",
+      "title": "Nospeaker \u2500 Make your MacBook's trackpad talk using its haptic motor",
+      "url": "https://github.com/os6/nospeaker",
+      "points": 321,
+      "author": "yakkomajuri",
+      "created_at": 1795433514,
+      "num_comments": 175,
+      "hn_url": "https://news.ycombinator.com/item?id=50610318"
+    },
+    {
+      "id": "50619207",
+      "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
+      "url": "https://www.bored.com/",
+      "points": 312,
+      "author": "susam",
+      "created_at": 1795467676,
+      "num_comments": 65,
+      "hn_url": "https://news.ycombinator.com/item?id=50619207"
+    },
+    {
+      "id": "50612686",
+      "title": "Cyberleek posted the GTA 6 Xbox build executable",
+      "url": "https://www.reddit.com/r/GamingLeaksAndRumours/comments/1y3jzqe/cyberleek_posted_the_gta_6_xbox_build_executable/",
+      "points": 299,
+      "author": "monskov",
+      "created_at": 1795445384,
+      "num_comments": 319,
+      "hn_url": "https://news.ycombinator.com/item?id=50612686"
+    },
+    {
+      "id": "50607668",
+      "title": "Yes, 17M lines of Lean is a lot",
+      "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/",
+      "points": 269,
+      "author": "seizethecheese",
+      "created_at": 1795410049,
+      "num_comments": 349,
+      "hn_url": "https://news.ycombinator.com/item?id=50607668"
+    },
+    {
+      "id": "50610334",
+      "title": "The next circle of security hell",
+      "url": "https://blogs.gentoo.org/mgorny/2026/10/27/the-next-circle-of-security-hell/",
+      "points": 257,
+      "author": "qtqtqt",
+      "created_at": 1795433656,
+      "num_comments": 158,
+      "hn_url": "https://news.ycombinator.com/item?id=50610334"
+    },
+    {
+      "id": "50610743",
+      "title": "Win4wine \u2013 Run Windows Shell as the Linux Desktop on Wine",
+      "url": "https://github.com/mikuta0407/win4wine",
+      "points": 245,
+      "author": "hard_times",
+      "created_at": 1795436891,
+      "num_comments": 127,
+      "hn_url": "https://news.ycombinator.com/item?id=50610743"
     }
   ],
-  "last_updated": "2026-11-23T17:13:15.908602+00:00"
+  "last_updated": "2026-11-24T16:53:50.440543+00:00"
 }
