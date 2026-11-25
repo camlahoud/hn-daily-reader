@@ -1,96 +1,6 @@
 {
   "posts": [
     {
-      "id": "49452709",
-      "title": "U.S. State Department pauses immigrant visa applications",
-      "url": "https://www.wsj.com/politics/policy/u-s-state-department-pauses-immigrant-visa-applications-25b31b23",
-      "points": 757,
-      "author": "sss111",
-      "created_at": 1787764936,
-      "num_comments": 1164,
-      "hn_url": "https://news.ycombinator.com/item?id=49452709"
-    },
-    {
-      "id": "49452990",
-      "title": "Tailcat \u2013 Like netcat, but over Tailscale\u2019s data plane",
-      "url": "https://github.com/tailscale/tailcat",
-      "points": 641,
-      "author": "nderjung",
-      "created_at": 1787766142,
-      "num_comments": 120,
-      "hn_url": "https://news.ycombinator.com/item?id=49452990"
-    },
-    {
-      "id": "49457545",
-      "title": "Mechanical Turk shutting down September 30",
-      "url": "https://www.mturk.com/",
-      "points": 501,
-      "author": "tmp10423288442",
-      "created_at": 1787788544,
-      "num_comments": 149,
-      "hn_url": "https://news.ycombinator.com/item?id=49457545"
-    },
-    {
-      "id": "49452980",
-      "title": "An ongoing 3D-printer AGPL violation",
-      "url": "https://lwn.net/SubscriberLink/1089390/46116614cc74b814/",
-      "points": 467,
-      "author": "Velocifyer",
-      "created_at": 1787766100,
-      "num_comments": 206,
-      "hn_url": "https://news.ycombinator.com/item?id=49452980"
-    },
-    {
-      "id": "49456851",
-      "title": "Asahi Linux Progress Report: Linux 7.2",
-      "url": "https://asahilinux.org/2026/08/progress-report-7-2/",
-      "points": 379,
-      "author": "pizzaiolo",
-      "created_at": 1787783702,
-      "num_comments": 202,
-      "hn_url": "https://news.ycombinator.com/item?id=49456851"
-    },
-    {
-      "id": "49452671",
-      "title": "CoMaps: The Offline App That Guided Rescuers Without a Signal in Venezuela",
-      "url": "https://hotosm.org/en/news/comaps-the-offline-app-that-guided-rescuers-without-a-signal-in-the-venezuela-response/",
-      "points": 324,
-      "author": "gedankenstuecke",
-      "created_at": 1787764812,
-      "num_comments": 80,
-      "hn_url": "https://news.ycombinator.com/item?id=49452671"
-    },
-    {
-      "id": "49454314",
-      "title": "The Hugging Face incident and the road ahead",
-      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
-      "points": 322,
-      "author": "amrrs",
-      "created_at": 1787771723,
-      "num_comments": 415,
-      "hn_url": "https://news.ycombinator.com/item?id=49454314"
-    },
-    {
-      "id": "49458161",
-      "title": "Nvidia agrees to acquire Hugging Face for $13B",
-      "url": "https://www.businessinsider.com/nvidia-in-talks-to-buy-hugging-face-13-billion-dollars-2026-8",
-      "points": 1937,
-      "author": "mfiguiere",
-      "created_at": 1787793175,
-      "num_comments": 896,
-      "hn_url": "https://news.ycombinator.com/item?id=49458161"
-    },
-    {
-      "id": "49458418",
-      "title": "CEO fired developers to make room for AI. Developers create open source AI CEO",
-      "url": "https://github.com/SenteLabsAI/OpenExecutive",
-      "points": 998,
-      "author": "GrumpySciGuy",
-      "created_at": 1787795182,
-      "num_comments": 692,
-      "hn_url": "https://news.ycombinator.com/item?id=49458418"
-    },
-    {
       "id": "49468083",
       "title": "Saving 100 terabytes of memory by optimizing 1.1.1.1's DNS cache",
       "url": "https://blog.cloudflare.com/dns-cache-memory-optimization-1111/",
@@ -99,66 +9,6 @@
       "created_at": 1787851077,
       "num_comments": 261,
       "hn_url": "https://news.ycombinator.com/item?id=49468083"
-    },
-    {
-      "id": "49466917",
-      "title": "Small Models Have Arrived",
-      "url": "https://calv.info/small-models-have-arrived",
-      "points": 753,
-      "author": "tosh",
-      "created_at": 1787846218,
-      "num_comments": 327,
-      "hn_url": "https://news.ycombinator.com/item?id=49466917"
-    },
-    {
-      "id": "49462763",
-      "title": "Microduck",
-      "url": "https://pollen-robotics.com/microduck/",
-      "points": 735,
-      "author": "robotswantdata",
-      "created_at": 1787828276,
-      "num_comments": 236,
-      "hn_url": "https://news.ycombinator.com/item?id=49462763"
-    },
-    {
-      "id": "49465169",
-      "title": "507 Mechanical Movements",
-      "url": "https://507movements.com/",
-      "points": 647,
-      "author": "helloplanets",
-      "created_at": 1787839698,
-      "num_comments": 78,
-      "hn_url": "https://news.ycombinator.com/item?id=49465169"
-    },
-    {
-      "id": "49461817",
-      "title": "Show HN: The load-bearing vocabulary of Claude",
-      "url": "https://louisabraham.github.io/load-bearing/",
-      "points": 631,
-      "author": "Labo333",
-      "created_at": 1787821189,
-      "num_comments": 309,
-      "hn_url": "https://news.ycombinator.com/item?id=49461817"
-    },
-    {
-      "id": "49464896",
-      "title": "Trade (and Tariffs)",
-      "url": "https://xkcd.com/3290/",
-      "points": 532,
-      "author": "throw0101d",
-      "created_at": 1787838569,
-      "num_comments": 259,
-      "hn_url": "https://news.ycombinator.com/item?id=49464896"
-    },
-    {
-      "id": "49462253",
-      "title": "Tell HN: PayPal blocks GrapheneOS",
-      "url": "https://news.ycombinator.com/item?id=49462253",
-      "points": 498,
-      "author": "leumon",
-      "created_at": 1787824614,
-      "num_comments": 322,
-      "hn_url": "https://news.ycombinator.com/item?id=49462253"
     },
     {
       "id": "49468818",
@@ -191,36 +41,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49468642"
     },
     {
-      "id": "49466894",
-      "title": "Suica, Japan's First IC Transit Card",
-      "url": "https://www.tokyodev.com/articles/the-story-of-suica",
-      "points": 267,
-      "author": "zdw",
-      "created_at": 1787846112,
-      "num_comments": 253,
-      "hn_url": "https://news.ycombinator.com/item?id=49466894"
-    },
-    {
-      "id": "49458709",
-      "title": "Kusama Yayoi has died",
-      "url": "https://www.nytimes.com/2026/08/26/arts/yayoi-kusama-dead.html",
-      "points": 266,
-      "author": "phantomathkg",
-      "created_at": 1787797278,
-      "num_comments": 32,
-      "hn_url": "https://news.ycombinator.com/item?id=49458709"
-    },
-    {
-      "id": "49466006",
-      "title": "Decompiling a Nintendo 64 game in 84 days",
-      "url": "https://blog.chrislewis.au/decompiling-a-nintendo-64-game-in-84-days/",
-      "points": 265,
-      "author": "knackers",
-      "created_at": 1787842871,
-      "num_comments": 172,
-      "hn_url": "https://news.ycombinator.com/item?id=49466006"
-    },
-    {
       "id": "49472090",
       "title": "Doctors are finally learning to manage antidepressant withdrawal",
       "url": "https://www.newscientist.com/article/2584861-antidepressant-withdrawal-symptoms-are-prompting-a-radical-rethink-of-how-we-treat-depression/",
@@ -229,16 +49,6 @@
       "created_at": 1787869564,
       "num_comments": 308,
       "hn_url": "https://news.ycombinator.com/item?id=49472090"
-    },
-    {
-      "id": "49464391",
-      "title": "US Government designates host of noblogs.org a \"global terrorist\"",
-      "url": "https://crimethinc.com/2026/08/27/us-government-designates-host-of-noblogsorg-a-global-terrorist",
-      "points": 240,
-      "author": "robtherobber",
-      "created_at": 1787836330,
-      "num_comments": 130,
-      "hn_url": "https://news.ycombinator.com/item?id=49464391"
     },
     {
       "id": "49471965",
@@ -259,16 +69,6 @@
       "created_at": 1787865515,
       "num_comments": 43,
       "hn_url": "https://news.ycombinator.com/item?id=49471407"
-    },
-    {
-      "id": "49464543",
-      "title": "Emacs 31: An unofficial guide to Markdown-ts-mode",
-      "url": "https://rahuljuliato.com/posts/markdown-ts-mode-emacs-31",
-      "points": 193,
-      "author": "RahulMJ",
-      "created_at": 1787836956,
-      "num_comments": 78,
-      "hn_url": "https://news.ycombinator.com/item?id=49464543"
     },
     {
       "id": "49479837",
@@ -17849,7 +17649,207 @@
       "created_at": 1795436891,
       "num_comments": 127,
       "hn_url": "https://news.ycombinator.com/item?id=50610743"
+    },
+    {
+      "id": "50624497",
+      "title": "2035 came early",
+      "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+      "points": 1009,
+      "author": "setheron",
+      "created_at": 1795501833,
+      "num_comments": 374,
+      "hn_url": "https://news.ycombinator.com/item?id=50624497"
+    },
+    {
+      "id": "50627340",
+      "title": "LLM agents work for their parent companies, not for you",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "points": 990,
+      "author": "surprisetalk",
+      "created_at": 1795524015,
+      "num_comments": 406,
+      "hn_url": "https://news.ycombinator.com/item?id=50627340"
+    },
+    {
+      "id": "50622774",
+      "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+      "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+      "points": 807,
+      "author": "DeepLogin",
+      "created_at": 1795487222,
+      "num_comments": 429,
+      "hn_url": "https://news.ycombinator.com/item?id=50622774"
+    },
+    {
+      "id": "50633922",
+      "title": "Ternary Bonsai 2.5 27B",
+      "url": "https://prismml.com/news/bonsai-2-5-27b",
+      "points": 510,
+      "author": "b0m",
+      "created_at": 1795550883,
+      "num_comments": 161,
+      "hn_url": "https://news.ycombinator.com/item?id=50633922"
+    },
+    {
+      "id": "50627783",
+      "title": "GTA 6 Running on Windows",
+      "url": "https://twitter.com/raul_bs3/status/2125213756238291075",
+      "points": 481,
+      "author": "andrem",
+      "created_at": 1795526371,
+      "num_comments": 539,
+      "hn_url": "https://news.ycombinator.com/item?id=50627783"
+    },
+    {
+      "id": "50626578",
+      "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
+      "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
+      "points": 476,
+      "author": "oska",
+      "created_at": 1795518835,
+      "num_comments": 273,
+      "hn_url": "https://news.ycombinator.com/item?id=50626578"
+    },
+    {
+      "id": "50627836",
+      "title": "Anthropic breaks below $83 IPO price",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+      "points": 414,
+      "author": "Betelbuddy",
+      "created_at": 1795526627,
+      "num_comments": 781,
+      "hn_url": "https://news.ycombinator.com/item?id=50627836"
+    },
+    {
+      "id": "50630809",
+      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+      "url": "https://news.ycombinator.com/item?id=50630809",
+      "points": 409,
+      "author": "weli",
+      "created_at": 1795538744,
+      "num_comments": 316,
+      "hn_url": "https://news.ycombinator.com/item?id=50630809"
+    },
+    {
+      "id": "50625384",
+      "title": "Quad9 pulled their DNS service from France",
+      "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/",
+      "points": 377,
+      "author": "farrokhi",
+      "created_at": 1795509194,
+      "num_comments": 268,
+      "hn_url": "https://news.ycombinator.com/item?id=50625384"
+    },
+    {
+      "id": "50622638",
+      "title": "GTA 6 Recomp (Leonida) banned from GitHub while lead dev was in school",
+      "url": "https://github.com/ItsNotRexed/Leonida/issues",
+      "points": 374,
+      "author": "smuhakg",
+      "created_at": 1795486089,
+      "num_comments": 679,
+      "hn_url": "https://news.ycombinator.com/item?id=50622638"
+    },
+    {
+      "id": "50630309",
+      "title": "Tidal bans AI-generated music",
+      "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+      "points": 333,
+      "author": "theanonymousone",
+      "created_at": 1795536758,
+      "num_comments": 323,
+      "hn_url": "https://news.ycombinator.com/item?id=50630309"
+    },
+    {
+      "id": "50634658",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "points": 327,
+      "author": "acossta",
+      "created_at": 1795554142,
+      "num_comments": 92,
+      "hn_url": "https://news.ycombinator.com/item?id=50634658"
+    },
+    {
+      "id": "50630462",
+      "title": "Jetty Pro",
+      "url": "http://hypercritical.co/2026/11/23/jetty-pro",
+      "points": 309,
+      "author": "zdw",
+      "created_at": 1795537382,
+      "num_comments": 139,
+      "hn_url": "https://news.ycombinator.com/item?id=50630462"
+    },
+    {
+      "id": "50630594",
+      "title": "Active intrusion campaign against Check Point security management servers",
+      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+      "points": 294,
+      "author": "louiereederson",
+      "created_at": 1795537937,
+      "num_comments": 146,
+      "hn_url": "https://news.ycombinator.com/item?id=50630594"
+    },
+    {
+      "id": "50626861",
+      "title": "Who in Washington owns and trades Nvidia stock",
+      "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
+      "points": 288,
+      "author": "hubraumhugo",
+      "created_at": 1795521065,
+      "num_comments": 166,
+      "hn_url": "https://news.ycombinator.com/item?id=50626861"
+    },
+    {
+      "id": "50631157",
+      "title": "Microsoft declares 'Code Red' after historic outage, internal memos show",
+      "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
+      "points": 250,
+      "author": "thm",
+      "created_at": 1795540061,
+      "num_comments": 240,
+      "hn_url": "https://news.ycombinator.com/item?id=50631157"
+    },
+    {
+      "id": "50635271",
+      "title": "Heart attack and stroke risk detectable decades in advance",
+      "url": "https://www.ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance",
+      "points": 247,
+      "author": "gmays",
+      "created_at": 1795557081,
+      "num_comments": 108,
+      "hn_url": "https://news.ycombinator.com/item?id=50635271"
+    },
+    {
+      "id": "50626413",
+      "title": "Worshipping at the altar of Brendan Gregg",
+      "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
+      "points": 237,
+      "author": "kqr",
+      "created_at": 1795517414,
+      "num_comments": 47,
+      "hn_url": "https://news.ycombinator.com/item?id=50626413"
+    },
+    {
+      "id": "50624487",
+      "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
+      "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html",
+      "points": 236,
+      "author": "thisislife2",
+      "created_at": 1795501684,
+      "num_comments": 112,
+      "hn_url": "https://news.ycombinator.com/item?id=50624487"
+    },
+    {
+      "id": "50624061",
+      "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
+      "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
+      "points": 228,
+      "author": "zdw",
+      "created_at": 1795497322,
+      "num_comments": 132,
+      "hn_url": "https://news.ycombinator.com/item?id=50624061"
     }
   ],
-  "last_updated": "2026-11-24T16:53:50.440543+00:00"
+  "last_updated": "2026-11-25T16:41:52.388053+00:00"
 }
