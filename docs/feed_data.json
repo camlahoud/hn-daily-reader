@@ -1,56 +1,6 @@
 {
   "posts": [
     {
-      "id": "49485267",
-      "title": "Boot a Virtual iPhone via Apple's Virtualization.framework",
-      "url": "https://github.com/Lakr233/vphone-cli",
-      "points": 297,
-      "author": "hentrep",
-      "created_at": 1787958141,
-      "num_comments": 83,
-      "hn_url": "https://news.ycombinator.com/item?id=49485267"
-    },
-    {
-      "id": "49483182",
-      "title": "Chicken products recalled in five states due to \u201cfalse marks of inspection\u201d",
-      "url": "https://www.thehealthy.com/news/chicken-recall-fsis-august-2026/",
-      "points": 194,
-      "author": "randycupertino",
-      "created_at": 1787945415,
-      "num_comments": 161,
-      "hn_url": "https://news.ycombinator.com/item?id=49483182"
-    },
-    {
-      "id": "49483816",
-      "title": "Stopping the smart TV from being used against you",
-      "url": "https://www.s-config.com/stopping-a-smart-tv-from-being-used-against-you/",
-      "points": 183,
-      "author": "speckx",
-      "created_at": 1787948877,
-      "num_comments": 141,
-      "hn_url": "https://news.ycombinator.com/item?id=49483816"
-    },
-    {
-      "id": "49486172",
-      "title": "Our decision on Cursor following its acquisition by SpaceX",
-      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-      "points": 816,
-      "author": "meetpateltech",
-      "created_at": 1787968073,
-      "num_comments": 507,
-      "hn_url": "https://news.ycombinator.com/item?id=49486172"
-    },
-    {
-      "id": "49489982",
-      "title": "Debian votes to allow \"responsible use of generative AI\"",
-      "url": "https://lwn.net/Articles/1091231/",
-      "points": 489,
-      "author": "pluc",
-      "created_at": 1788012130,
-      "num_comments": 454,
-      "hn_url": "https://news.ycombinator.com/item?id=49489982"
-    },
-    {
       "id": "49492193",
       "title": "The internet is kind of a predatory cesspit now",
       "url": "https://www.stephendiehl.com/posts/internet_predatory_cesspit/",
@@ -81,16 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49491568"
     },
     {
-      "id": "49489057",
-      "title": "Iceland votes on whether to restart talks on joining EU",
-      "url": "https://www.bbc.com/news/articles/cn45vdxyvvlo",
-      "points": 331,
-      "author": "tosh",
-      "created_at": 1788003578,
-      "num_comments": 441,
-      "hn_url": "https://news.ycombinator.com/item?id=49489057"
-    },
-    {
       "id": "49494182",
       "title": "Lawmakers added $1 to car insurance policies. That money paid for Flock cameras",
       "url": "https://www.texastribune.org/2026/08/28/texas-flock-cameras-auto-insurance-fee-mvcpa-grants/",
@@ -111,56 +51,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49492632"
     },
     {
-      "id": "49490702",
-      "title": "GrapheneOS project: pixel 11 no longer supports hardware memory tagging (MTE)",
-      "url": "https://bsky.app/profile/grapheneos.org/post/3mua32q4ds22e",
-      "points": 297,
-      "author": "400thecat",
-      "created_at": 1788017188,
-      "num_comments": 161,
-      "hn_url": "https://news.ycombinator.com/item?id=49490702"
-    },
-    {
-      "id": "49487341",
-      "title": "Samsung's Processing-in-Memory (PIM)",
-      "url": "https://chipsandcheese.com/p/hot-chips-2026-samsungs-processing",
-      "points": 266,
-      "author": "ingve",
-      "created_at": 1787983611,
-      "num_comments": 104,
-      "hn_url": "https://news.ycombinator.com/item?id=49487341"
-    },
-    {
-      "id": "49486081",
-      "title": "StemDeck, a free, open-source and local AI stem separator",
-      "url": "https://github.com/stemdeckapp/stemdeck",
-      "points": 227,
-      "author": "thclpr",
-      "created_at": 1787966653,
-      "num_comments": 61,
-      "hn_url": "https://news.ycombinator.com/item?id=49486081"
-    },
-    {
-      "id": "49490870",
-      "title": "Nancy Grace Roman Space Telescope",
-      "url": "https://science.nasa.gov/mission/roman-space-telescope/",
-      "points": 201,
-      "author": "JumpCrisscross",
-      "created_at": 1788018482,
-      "num_comments": 80,
-      "hn_url": "https://news.ycombinator.com/item?id=49490870"
-    },
-    {
-      "id": "49486334",
-      "title": "TurboKV: Insanely fast Rust key-value store",
-      "url": "https://github.com/kingroryg/turbokv",
-      "points": 173,
-      "author": "rgbimbochamp",
-      "created_at": 1787970217,
-      "num_comments": 85,
-      "hn_url": "https://news.ycombinator.com/item?id=49486334"
-    },
-    {
       "id": "49491714",
       "title": "Calibrate Before You Accelerate: Bias Toward Action in a New Role",
       "url": "https://tucker.wales/writing/bias-towards-action/",
@@ -179,16 +69,6 @@
       "created_at": 1788046004,
       "num_comments": 178,
       "hn_url": "https://news.ycombinator.com/item?id=49494231"
-    },
-    {
-      "id": "49488282",
-      "title": "You Know GDPR Is Good Based on Who Hates It",
-      "url": "https://matduggan.com/you-know-gdpr-is-good-based-on-who-hates-it/",
-      "points": 156,
-      "author": "latexr",
-      "created_at": 1787995162,
-      "num_comments": 170,
-      "hn_url": "https://news.ycombinator.com/item?id=49488282"
     },
     {
       "id": "49494151",
@@ -219,16 +99,6 @@
       "created_at": 1788043877,
       "num_comments": 67,
       "hn_url": "https://news.ycombinator.com/item?id=49494036"
-    },
-    {
-      "id": "49487786",
-      "title": "Manifesto \u2013 who we are and what do we want (2002)",
-      "url": "https://www.inventati.org/who/manifesto",
-      "points": 106,
-      "author": "wise_blood",
-      "created_at": 1787989111,
-      "num_comments": 58,
-      "hn_url": "https://news.ycombinator.com/item?id=49487786"
     },
     {
       "id": "49503601",
@@ -17809,7 +17679,207 @@
       "created_at": 1795580875,
       "num_comments": 54,
       "hn_url": "https://news.ycombinator.com/item?id=50638478"
+    },
+    {
+      "id": "50660180",
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "points": 923,
+      "author": "jlelse",
+      "created_at": 1795729665,
+      "num_comments": 447,
+      "hn_url": "https://news.ycombinator.com/item?id=50660180"
+    },
+    {
+      "id": "50655664",
+      "title": "Tell HN: Happy Thanksgiving",
+      "url": "https://news.ycombinator.com/item?id=50655664",
+      "points": 708,
+      "author": "ericmay",
+      "created_at": 1795703214,
+      "num_comments": 156,
+      "hn_url": "https://news.ycombinator.com/item?id=50655664"
+    },
+    {
+      "id": "50653667",
+      "title": "Intel One Mono font (2023)",
+      "url": "https://github.com/intel/intel-one-mono",
+      "points": 560,
+      "author": "saikatsg",
+      "created_at": 1795687861,
+      "num_comments": 266,
+      "hn_url": "https://news.ycombinator.com/item?id=50653667"
+    },
+    {
+      "id": "50651117",
+      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "points": 500,
+      "author": "Herrera",
+      "created_at": 1795664218,
+      "num_comments": 272,
+      "hn_url": "https://news.ycombinator.com/item?id=50651117"
+    },
+    {
+      "id": "50659640",
+      "title": "Company Culture = Slack Emoji \u00f7 \u221aHeadcount",
+      "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
+      "points": 482,
+      "author": "liamg",
+      "created_at": 1795726189,
+      "num_comments": 247,
+      "hn_url": "https://news.ycombinator.com/item?id=50659640"
+    },
+    {
+      "id": "50657530",
+      "title": "YouTube Ad Punisher \u2013 Auto-reloads YouTube pages when an ad plays",
+      "url": "https://github.com/antonpictures/youtube-punisher",
+      "points": 479,
+      "author": "iantongeorge",
+      "created_at": 1795714607,
+      "num_comments": 565,
+      "hn_url": "https://news.ycombinator.com/item?id=50657530"
+    },
+    {
+      "id": "50659841",
+      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
+      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
+      "points": 462,
+      "author": "dverlaeckt80",
+      "created_at": 1795727285,
+      "num_comments": 116,
+      "hn_url": "https://news.ycombinator.com/item?id=50659841"
+    },
+    {
+      "id": "50654289",
+      "title": "Nextcloud Office Desktop app",
+      "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
+      "points": 445,
+      "author": "e12e",
+      "created_at": 1795693849,
+      "num_comments": 230,
+      "hn_url": "https://news.ycombinator.com/item?id=50654289"
+    },
+    {
+      "id": "50649834",
+      "title": "Collection of preserved UI style guides",
+      "url": "https://aresluna.org/ui-style-guides/",
+      "points": 441,
+      "author": "sohkamyung",
+      "created_at": 1795653600,
+      "num_comments": 107,
+      "hn_url": "https://news.ycombinator.com/item?id=50649834"
+    },
+    {
+      "id": "50657265",
+      "title": "AMD-specific fork of llama.cpp",
+      "url": "https://devnull.land/amd-specific-llama-cpp",
+      "points": 411,
+      "author": "julianlam",
+      "created_at": 1795713089,
+      "num_comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=50657265"
+    },
+    {
+      "id": "50649864",
+      "title": "Tell HN: Lots of Ask HNs again",
+      "url": "https://news.ycombinator.com/item?id=50649864",
+      "points": 410,
+      "author": "dang",
+      "created_at": 1795653814,
+      "num_comments": 155,
+      "hn_url": "https://news.ycombinator.com/item?id=50649864"
+    },
+    {
+      "id": "50653477",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "points": 384,
+      "author": "ritzaco",
+      "created_at": 1795686263,
+      "num_comments": 318,
+      "hn_url": "https://news.ycombinator.com/item?id=50653477"
+    },
+    {
+      "id": "50652527",
+      "title": "OpenAI may be in cost control mode",
+      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+      "points": 349,
+      "author": "seizethecheese",
+      "created_at": 1795678392,
+      "num_comments": 352,
+      "hn_url": "https://news.ycombinator.com/item?id=50652527"
+    },
+    {
+      "id": "50657645",
+      "title": "CTO of 'RansomwareHelp' indicted for wire fraud",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "points": 316,
+      "author": "Bender",
+      "created_at": 1795715265,
+      "num_comments": 157,
+      "hn_url": "https://news.ycombinator.com/item?id=50657645"
+    },
+    {
+      "id": "50657307",
+      "title": "Tracking Diseases Cured by AI",
+      "url": "https://diseasescuredbyai.com/",
+      "points": 314,
+      "author": "spoofyroot",
+      "created_at": 1795713401,
+      "num_comments": 190,
+      "hn_url": "https://news.ycombinator.com/item?id=50657307"
+    },
+    {
+      "id": "50652184",
+      "title": "Moat: OpenRouter replacement",
+      "url": "https://commandcode.ai/moat",
+      "points": 309,
+      "author": "amanverasia",
+      "created_at": 1795674768,
+      "num_comments": 161,
+      "hn_url": "https://news.ycombinator.com/item?id=50652184"
+    },
+    {
+      "id": "50650892",
+      "title": "Minipg: PostgreSQL as a Single Executable",
+      "url": "https://progrium.github.io/minipg/",
+      "points": 298,
+      "author": "rguiscard",
+      "created_at": 1795662048,
+      "num_comments": 47,
+      "hn_url": "https://news.ycombinator.com/item?id=50650892"
+    },
+    {
+      "id": "50651719",
+      "title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
+      "url": "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/",
+      "points": 288,
+      "author": "joonehur",
+      "created_at": 1795669979,
+      "num_comments": 78,
+      "hn_url": "https://news.ycombinator.com/item?id=50651719"
+    },
+    {
+      "id": "50655278",
+      "title": "45\u00b0C inlets just killed the chiller. Most people haven't noticed yet",
+      "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+      "points": 285,
+      "author": "magoghm",
+      "created_at": 1795700891,
+      "num_comments": 149,
+      "hn_url": "https://news.ycombinator.com/item?id=50655278"
+    },
+    {
+      "id": "50651863",
+      "title": "An algebraic quantization of gravity from the null cone",
+      "url": "https://arxiv.org/abs/2611.34924",
+      "points": 259,
+      "author": "hecmmm",
+      "created_at": 1795671471,
+      "num_comments": 108,
+      "hn_url": "https://news.ycombinator.com/item?id=50651863"
     }
   ],
-  "last_updated": "2026-11-26T16:15:40.028027+00:00"
+  "last_updated": "2026-11-27T16:00:39.667870+00:00"
 }
