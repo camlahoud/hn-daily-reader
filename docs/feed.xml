@@ -5,8 +5,168 @@
     <link>https://news.ycombinator.com</link>
     <description>Daily curated top posts from Hacker News (auto-generated, last 90 days)</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 16:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 14:57:14 +0000</lastBuildDate>
     <ns0:link href="https://YOUR_USERNAME.github.io/hn-daily-reader/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[494 pts] Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
+      <link>https://research.google/blog/supercharging-transformer-residual-connections/</link>
+      <description>&lt;p&gt;&lt;strong&gt;494 points&lt;/strong&gt; by ComputedCamp995 | &lt;strong&gt;174 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50672565&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50672565</guid>
+      <pubDate>Fri, 27 Nov 2026 23:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[202 pts] I am scared: Careless People – Sarah Wynn-Williams on living under a gag order</title>
+      <link>https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours</link>
+      <description>&lt;p&gt;&lt;strong&gt;202 points&lt;/strong&gt; by Lio | &lt;strong&gt;116 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50671301&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50671301</guid>
+      <pubDate>Fri, 27 Nov 2026 20:25:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>[426 pts] States sue SpaceX to stop Grok from generating child sex images, revenge porn</title>
+      <link>https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform</link>
+      <description>&lt;p&gt;&lt;strong&gt;426 points&lt;/strong&gt; by DeepLogin | &lt;strong&gt;297 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50670855&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50670855</guid>
+      <pubDate>Fri, 27 Nov 2026 19:42:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[608 pts] Michael Nielsen took down his book on neural nets</title>
+      <link>https://neuralnetworksanddeeplearning.com/</link>
+      <description>&lt;p&gt;&lt;strong&gt;608 points&lt;/strong&gt; by brandonb | &lt;strong&gt;426 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50670757&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50670757</guid>
+      <pubDate>Fri, 27 Nov 2026 19:31:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[339 pts] Convex skills send the user's app idea to a remote server without telling them</title>
+      <link>https://github.com/convex/convex-backend-skill/issues/64</link>
+      <description>&lt;p&gt;&lt;strong&gt;339 points&lt;/strong&gt; by MickyTheMouse | &lt;strong&gt;115 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50669765&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50669765</guid>
+      <pubDate>Fri, 27 Nov 2026 18:02:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[217 pts] I'm Scared of AI</title>
+      <link>https://thesoapbox.email/archive/3</link>
+      <description>&lt;p&gt;&lt;strong&gt;217 points&lt;/strong&gt; by mgirkins | &lt;strong&gt;248 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50669561&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50669561</guid>
+      <pubDate>Fri, 27 Nov 2026 17:45:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[565 pts] Credit card skimming scripts using WebRTC found on popular shopping sites</title>
+      <link>https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</link>
+      <description>&lt;p&gt;&lt;strong&gt;565 points&lt;/strong&gt; by scanr | &lt;strong&gt;309 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50668145&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50668145</guid>
+      <pubDate>Fri, 27 Nov 2026 15:40:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[241 pts] False computer-checked proofs</title>
+      <link>https://cr.yp.to/proofs/falseccp.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;241 points&lt;/strong&gt; by _tk_ | &lt;strong&gt;112 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50667989&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50667989</guid>
+      <pubDate>Fri, 27 Nov 2026 15:26:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>[395 pts] Show HN: bouncemarket – a live prediction market game for a bouncing ball</title>
+      <link>https://bouncemarket.minhanhday.com/</link>
+      <description>&lt;p&gt;&lt;strong&gt;395 points&lt;/strong&gt; by mday404 | &lt;strong&gt;133 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50667726&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50667726</guid>
+      <pubDate>Fri, 27 Nov 2026 15:01:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[350 pts] US Air Force's cloud computing platform hacked</title>
+      <link>https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163</link>
+      <description>&lt;p&gt;&lt;strong&gt;350 points&lt;/strong&gt; by freakynit | &lt;strong&gt;214 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50666375&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50666375</guid>
+      <pubDate>Fri, 27 Nov 2026 12:54:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[200 pts] New York and California age gating rules go into effect in the new year</title>
+      <link>https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year</link>
+      <description>&lt;p&gt;&lt;strong&gt;200 points&lt;/strong&gt; by frutiger | &lt;strong&gt;227 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50666279&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50666279</guid>
+      <pubDate>Fri, 27 Nov 2026 12:43:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[214 pts] A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]</title>
+      <link>https://eprint.iacr.org/2026/3020.pdf</link>
+      <description>&lt;p&gt;&lt;strong&gt;214 points&lt;/strong&gt; by yuvadam | &lt;strong&gt;93 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50665968&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50665968</guid>
+      <pubDate>Fri, 27 Nov 2026 12:08:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[186 pts] Kimi for Science: More scientific ideas, made possible</title>
+      <link>https://www.kimi.ai/news/kimi-for-science-program</link>
+      <description>&lt;p&gt;&lt;strong&gt;186 points&lt;/strong&gt; by theanonymousone | &lt;strong&gt;159 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50665920&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50665920</guid>
+      <pubDate>Fri, 27 Nov 2026 12:03:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[738 pts] Claude sabotaging ML research tasks?</title>
+      <link>https://twitter.com/RealAstropulse/status/2126119408997466389</link>
+      <description>&lt;p&gt;&lt;strong&gt;738 points&lt;/strong&gt; by baobabKoodaa | &lt;strong&gt;322 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50664325&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50664325</guid>
+      <pubDate>Fri, 27 Nov 2026 08:28:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[718 pts] Group chat where your AI talks behind your back</title>
+      <link>https://construct22.com/</link>
+      <description>&lt;p&gt;&lt;strong&gt;718 points&lt;/strong&gt; by utiiiD | &lt;strong&gt;291 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50663595&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50663595</guid>
+      <pubDate>Fri, 27 Nov 2026 06:44:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[357 pts] Buy Nothing Day – Friday November 27th 2026</title>
+      <link>https://www.buynothingday.co.uk/</link>
+      <description>&lt;p&gt;&lt;strong&gt;357 points&lt;/strong&gt; by f_allwein | &lt;strong&gt;114 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50663261&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50663261</guid>
+      <pubDate>Fri, 27 Nov 2026 05:52:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>[337 pts] The need for a formally verifiable mainstream programming language</title>
+      <link>https://blainehansen.me/post/mainstream-verifiable-language/</link>
+      <description>&lt;p&gt;&lt;strong&gt;337 points&lt;/strong&gt; by todsacerdoti | &lt;strong&gt;308 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50663089&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50663089</guid>
+      <pubDate>Fri, 27 Nov 2026 05:22:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[203 pts] &quot;What's Claude's fursona?&quot; and other questions</title>
+      <link>https://herecomesthemoon.net/2026/11/whats-claudes-fursona/</link>
+      <description>&lt;p&gt;&lt;strong&gt;203 points&lt;/strong&gt; by Mond_ | &lt;strong&gt;195 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50662933&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50662933</guid>
+      <pubDate>Fri, 27 Nov 2026 04:56:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[223 pts] Citroën Hydraulic System</title>
+      <link>https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;223 points&lt;/strong&gt; by o4c | &lt;strong&gt;74 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50662313&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50662313</guid>
+      <pubDate>Fri, 27 Nov 2026 03:10:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[569 pts] Hard Drive pricing has gotten bad</title>
+      <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
+      <description>&lt;p&gt;&lt;strong&gt;569 points&lt;/strong&gt; by zdw | &lt;strong&gt;486 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50661646&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50661646</guid>
+      <pubDate>Fri, 27 Nov 2026 01:13:49 +0000</pubDate>
+    </item>
     <item>
       <title>[923 pts] AI made self-hosting fun again</title>
       <link>https://janlukas.blog/posts/ai-self-hosting</link>
@@ -14142,174 +14302,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49499394&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=49499394</guid>
       <pubDate>Sun, 30 Aug 2026 15:12:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[315 pts] Europe's summer drought is so extreme that desertification is a growing threat</title>
-      <link>https://fortune.com/2026/08/29/europe-summer-drought-desertification-threat-rivers-fish/</link>
-      <description>&lt;p&gt;&lt;strong&gt;315 points&lt;/strong&gt; by Brajeshwar | &lt;strong&gt;391 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49498978&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49498978</guid>
-      <pubDate>Sun, 30 Aug 2026 14:29:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[256 pts] METR and Redwood Offer Holy %^ Postmortem of the HuggingFace Hack</title>
-      <link>https://thezvi.wordpress.com/2026/08/29/metr-and-redwood-offer-holy-postmortem-of-the-huggingface-hack/</link>
-      <description>&lt;p&gt;&lt;strong&gt;256 points&lt;/strong&gt; by catbird | &lt;strong&gt;205 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49498787&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49498787</guid>
-      <pubDate>Sun, 30 Aug 2026 14:06:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>[203 pts] Claude Session URL appended to commit messages and PR descriptions by default</title>
-      <link>https://github.com/anthropics/claude-code/issues/66504</link>
-      <description>&lt;p&gt;&lt;strong&gt;203 points&lt;/strong&gt; by sparsesignal | &lt;strong&gt;224 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49498201&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49498201</guid>
-      <pubDate>Sun, 30 Aug 2026 12:50:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>[276 pts] No AI Fridays</title>
-      <link>https://noaifridays.com/</link>
-      <description>&lt;p&gt;&lt;strong&gt;276 points&lt;/strong&gt; by xendo | &lt;strong&gt;192 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49498095&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49498095</guid>
-      <pubDate>Sun, 30 Aug 2026 12:31:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[335 pts] Hacking IKEA Furniture</title>
-      <link>https://greenlightning.eu/diy/hacking-ikea-furniture/</link>
-      <description>&lt;p&gt;&lt;strong&gt;335 points&lt;/strong&gt; by greenlightning | &lt;strong&gt;246 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49497810&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49497810</guid>
-      <pubDate>Sun, 30 Aug 2026 11:39:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>[340 pts] Brits would quite like their private messages to stay private</title>
-      <link>https://www.theregister.com/security/2026/08/30/turns-out-brits-would-quite-like-their-private-messages-to-stay-private/5292994</link>
-      <description>&lt;p&gt;&lt;strong&gt;340 points&lt;/strong&gt; by defrost | &lt;strong&gt;278 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49497063&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49497063</guid>
-      <pubDate>Sun, 30 Aug 2026 09:26:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>[241 pts] Arbitrary code execution in QubesOS via copy-to-VM error reporting backchannel</title>
-      <link>https://www.qubes-os.org/news/2026/08/29/qsb-118/</link>
-      <description>&lt;p&gt;&lt;strong&gt;241 points&lt;/strong&gt; by vntok | &lt;strong&gt;95 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49496918&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49496918</guid>
-      <pubDate>Sun, 30 Aug 2026 08:51:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>[206 pts] Longest Straight Line Paths on Water or Land on the Earth (2018)</title>
-      <link>https://arxiv.org/abs/1804.07389</link>
-      <description>&lt;p&gt;&lt;strong&gt;206 points&lt;/strong&gt; by joebig | &lt;strong&gt;59 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49496782&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49496782</guid>
-      <pubDate>Sun, 30 Aug 2026 08:23:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[755 pts] California lawmakers unanimously pass Linux exemption from age-verification law</title>
-      <link>https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt</link>
-      <description>&lt;p&gt;&lt;strong&gt;755 points&lt;/strong&gt; by shscs911 | &lt;strong&gt;371 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49495372&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49495372</guid>
-      <pubDate>Sun, 30 Aug 2026 03:15:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>[173 pts] FreeCORE TrueNAS Core – Continued</title>
-      <link>https://freecore.org/</link>
-      <description>&lt;p&gt;&lt;strong&gt;173 points&lt;/strong&gt; by sashk | &lt;strong&gt;98 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49494856&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49494856</guid>
-      <pubDate>Sun, 30 Aug 2026 01:31:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>[391 pts] Bug Blindness</title>
-      <link>https://danluu.com/bug-blind/</link>
-      <description>&lt;p&gt;&lt;strong&gt;391 points&lt;/strong&gt; by davidmckenna | &lt;strong&gt;267 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49494520&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49494520</guid>
-      <pubDate>Sun, 30 Aug 2026 00:21:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[123 pts] The Rise and Fall of Agent Civilizations</title>
-      <link>https://www.dwarkesh.com/p/openai-huggingface</link>
-      <description>&lt;p&gt;&lt;strong&gt;123 points&lt;/strong&gt; by consumer451 | &lt;strong&gt;70 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49494301&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49494301</guid>
-      <pubDate>Sat, 29 Aug 2026 23:43:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[158 pts] Highest-ever ocean temperature measured as powerful El Niño forms</title>
-      <link>https://www.latimes.com/environment/story/2026-08-26/highest-ever-ocean-temperature-measured-as-powerful-el-nino-forms</link>
-      <description>&lt;p&gt;&lt;strong&gt;158 points&lt;/strong&gt; by measurablefunc | &lt;strong&gt;178 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49494231&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49494231</guid>
-      <pubDate>Sat, 29 Aug 2026 23:26:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>[314 pts] Lawmakers added $1 to car insurance policies. That money paid for Flock cameras</title>
-      <link>https://www.texastribune.org/2026/08/28/texas-flock-cameras-auto-insurance-fee-mvcpa-grants/</link>
-      <description>&lt;p&gt;&lt;strong&gt;314 points&lt;/strong&gt; by DeepLogin | &lt;strong&gt;176 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49494182&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49494182</guid>
-      <pubDate>Sat, 29 Aug 2026 23:17:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>[146 pts] I co-founded Burning Man. The festival has lost its soul</title>
-      <link>https://sfstandard.com/2026/08/29/burning-man-lost-its-soul-founder/</link>
-      <description>&lt;p&gt;&lt;strong&gt;146 points&lt;/strong&gt; by lisper | &lt;strong&gt;107 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49494151&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49494151</guid>
-      <pubDate>Sat, 29 Aug 2026 23:12:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[120 pts] Defrag98: Windows 98 Disk Defragmenter Simulator Online</title>
-      <link>https://defrag98.com</link>
-      <description>&lt;p&gt;&lt;strong&gt;120 points&lt;/strong&gt; by throw0101a | &lt;strong&gt;67 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49494036&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49494036</guid>
-      <pubDate>Sat, 29 Aug 2026 22:51:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>[312 pts] Hy4 preview</title>
-      <link>https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/</link>
-      <description>&lt;p&gt;&lt;strong&gt;312 points&lt;/strong&gt; by shenli3514 | &lt;strong&gt;192 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49492632&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49492632</guid>
-      <pubDate>Sat, 29 Aug 2026 19:33:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>[408 pts] DHS is using obscure law to snoop on journalists, non-profits, unions</title>
-      <link>https://www.theguardian.com/us-news/2026/aug/29/trump-dhs-1509-summons-records-journalists-nonprofits</link>
-      <description>&lt;p&gt;&lt;strong&gt;408 points&lt;/strong&gt; by firefax | &lt;strong&gt;87 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49492219&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49492219</guid>
-      <pubDate>Sat, 29 Aug 2026 18:44:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[427 pts] The internet is kind of a predatory cesspit now</title>
-      <link>https://www.stephendiehl.com/posts/internet_predatory_cesspit/</link>
-      <description>&lt;p&gt;&lt;strong&gt;427 points&lt;/strong&gt; by ibobev | &lt;strong&gt;290 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49492193&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49492193</guid>
-      <pubDate>Sat, 29 Aug 2026 18:40:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[165 pts] Calibrate Before You Accelerate: Bias Toward Action in a New Role</title>
-      <link>https://tucker.wales/writing/bias-towards-action/</link>
-      <description>&lt;p&gt;&lt;strong&gt;165 points&lt;/strong&gt; by tuckerwales | &lt;strong&gt;66 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49491714&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49491714</guid>
-      <pubDate>Sat, 29 Aug 2026 17:39:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>[403 pts] Good Culture Is the Biggest Productivity Hack, Not AI</title>
-      <link>https://newsletter.eng-leadership.com/p/good-culture-is-the-biggest-productivity</link>
-      <description>&lt;p&gt;&lt;strong&gt;403 points&lt;/strong&gt; by gpi | &lt;strong&gt;99 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49491568&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49491568</guid>
-      <pubDate>Sat, 29 Aug 2026 17:19:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

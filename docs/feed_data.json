@@ -1,106 +1,6 @@
 {
   "posts": [
     {
-      "id": "49492193",
-      "title": "The internet is kind of a predatory cesspit now",
-      "url": "https://www.stephendiehl.com/posts/internet_predatory_cesspit/",
-      "points": 427,
-      "author": "ibobev",
-      "created_at": 1788028856,
-      "num_comments": 290,
-      "hn_url": "https://news.ycombinator.com/item?id=49492193"
-    },
-    {
-      "id": "49492219",
-      "title": "DHS is using obscure law to snoop on journalists, non-profits, unions",
-      "url": "https://www.theguardian.com/us-news/2026/aug/29/trump-dhs-1509-summons-records-journalists-nonprofits",
-      "points": 408,
-      "author": "firefax",
-      "created_at": 1788029077,
-      "num_comments": 87,
-      "hn_url": "https://news.ycombinator.com/item?id=49492219"
-    },
-    {
-      "id": "49491568",
-      "title": "Good Culture Is the Biggest Productivity Hack, Not AI",
-      "url": "https://newsletter.eng-leadership.com/p/good-culture-is-the-biggest-productivity",
-      "points": 403,
-      "author": "gpi",
-      "created_at": 1788023987,
-      "num_comments": 99,
-      "hn_url": "https://news.ycombinator.com/item?id=49491568"
-    },
-    {
-      "id": "49494182",
-      "title": "Lawmakers added $1 to car insurance policies. That money paid for Flock cameras",
-      "url": "https://www.texastribune.org/2026/08/28/texas-flock-cameras-auto-insurance-fee-mvcpa-grants/",
-      "points": 314,
-      "author": "DeepLogin",
-      "created_at": 1788045437,
-      "num_comments": 176,
-      "hn_url": "https://news.ycombinator.com/item?id=49494182"
-    },
-    {
-      "id": "49492632",
-      "title": "Hy4 preview",
-      "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/",
-      "points": 312,
-      "author": "shenli3514",
-      "created_at": 1788032003,
-      "num_comments": 192,
-      "hn_url": "https://news.ycombinator.com/item?id=49492632"
-    },
-    {
-      "id": "49491714",
-      "title": "Calibrate Before You Accelerate: Bias Toward Action in a New Role",
-      "url": "https://tucker.wales/writing/bias-towards-action/",
-      "points": 165,
-      "author": "tuckerwales",
-      "created_at": 1788025158,
-      "num_comments": 66,
-      "hn_url": "https://news.ycombinator.com/item?id=49491714"
-    },
-    {
-      "id": "49494231",
-      "title": "Highest-ever ocean temperature measured as powerful El Ni\u00f1o forms",
-      "url": "https://www.latimes.com/environment/story/2026-08-26/highest-ever-ocean-temperature-measured-as-powerful-el-nino-forms",
-      "points": 158,
-      "author": "measurablefunc",
-      "created_at": 1788046004,
-      "num_comments": 178,
-      "hn_url": "https://news.ycombinator.com/item?id=49494231"
-    },
-    {
-      "id": "49494151",
-      "title": "I co-founded Burning Man. The festival has lost its soul",
-      "url": "https://sfstandard.com/2026/08/29/burning-man-lost-its-soul-founder/",
-      "points": 146,
-      "author": "lisper",
-      "created_at": 1788045145,
-      "num_comments": 107,
-      "hn_url": "https://news.ycombinator.com/item?id=49494151"
-    },
-    {
-      "id": "49494301",
-      "title": "The Rise and Fall of Agent Civilizations",
-      "url": "https://www.dwarkesh.com/p/openai-huggingface",
-      "points": 123,
-      "author": "consumer451",
-      "created_at": 1788047004,
-      "num_comments": 70,
-      "hn_url": "https://news.ycombinator.com/item?id=49494301"
-    },
-    {
-      "id": "49494036",
-      "title": "Defrag98: Windows 98 Disk Defragmenter Simulator Online",
-      "url": "https://defrag98.com",
-      "points": 120,
-      "author": "throw0101a",
-      "created_at": 1788043877,
-      "num_comments": 67,
-      "hn_url": "https://news.ycombinator.com/item?id=49494036"
-    },
-    {
       "id": "49503601",
       "title": "\u201cI just chose words carefully\u201d",
       "url": "https://unsung.aresluna.org/i-just-chose-words-carefully/",
@@ -109,16 +9,6 @@
       "created_at": 1788130188,
       "num_comments": 240,
       "hn_url": "https://news.ycombinator.com/item?id=49503601"
-    },
-    {
-      "id": "49495372",
-      "title": "California lawmakers unanimously pass Linux exemption from age-verification law",
-      "url": "https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt",
-      "points": 755,
-      "author": "shscs911",
-      "created_at": 1788059736,
-      "num_comments": 371,
-      "hn_url": "https://news.ycombinator.com/item?id=49495372"
     },
     {
       "id": "49499854",
@@ -141,26 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49499394"
     },
     {
-      "id": "49494520",
-      "title": "Bug Blindness",
-      "url": "https://danluu.com/bug-blind/",
-      "points": 391,
-      "author": "davidmckenna",
-      "created_at": 1788049300,
-      "num_comments": 267,
-      "hn_url": "https://news.ycombinator.com/item?id=49494520"
-    },
-    {
-      "id": "49497063",
-      "title": "Brits would quite like their private messages to stay private",
-      "url": "https://www.theregister.com/security/2026/08/30/turns-out-brits-would-quite-like-their-private-messages-to-stay-private/5292994",
-      "points": 340,
-      "author": "defrost",
-      "created_at": 1788081968,
-      "num_comments": 278,
-      "hn_url": "https://news.ycombinator.com/item?id=49497063"
-    },
-    {
       "id": "49499867",
       "title": "Haiku R1/beta6 has been released",
       "url": "https://www.haiku-os.org/news/2026-08-26_haiku_r1_beta6",
@@ -169,86 +39,6 @@
       "created_at": 1788105670,
       "num_comments": 95,
       "hn_url": "https://news.ycombinator.com/item?id=49499867"
-    },
-    {
-      "id": "49497810",
-      "title": "Hacking IKEA Furniture",
-      "url": "https://greenlightning.eu/diy/hacking-ikea-furniture/",
-      "points": 335,
-      "author": "greenlightning",
-      "created_at": 1788089983,
-      "num_comments": 246,
-      "hn_url": "https://news.ycombinator.com/item?id=49497810"
-    },
-    {
-      "id": "49498978",
-      "title": "Europe's summer drought is so extreme that desertification is a growing threat",
-      "url": "https://fortune.com/2026/08/29/europe-summer-drought-desertification-threat-rivers-fish/",
-      "points": 315,
-      "author": "Brajeshwar",
-      "created_at": 1788100165,
-      "num_comments": 391,
-      "hn_url": "https://news.ycombinator.com/item?id=49498978"
-    },
-    {
-      "id": "49498095",
-      "title": "No AI Fridays",
-      "url": "https://noaifridays.com/",
-      "points": 276,
-      "author": "xendo",
-      "created_at": 1788093065,
-      "num_comments": 192,
-      "hn_url": "https://news.ycombinator.com/item?id=49498095"
-    },
-    {
-      "id": "49498787",
-      "title": "METR and Redwood Offer Holy %^ Postmortem of the HuggingFace Hack",
-      "url": "https://thezvi.wordpress.com/2026/08/29/metr-and-redwood-offer-holy-postmortem-of-the-huggingface-hack/",
-      "points": 256,
-      "author": "catbird",
-      "created_at": 1788098814,
-      "num_comments": 205,
-      "hn_url": "https://news.ycombinator.com/item?id=49498787"
-    },
-    {
-      "id": "49496918",
-      "title": "Arbitrary code execution in QubesOS via copy-to-VM error reporting backchannel",
-      "url": "https://www.qubes-os.org/news/2026/08/29/qsb-118/",
-      "points": 241,
-      "author": "vntok",
-      "created_at": 1788079899,
-      "num_comments": 95,
-      "hn_url": "https://news.ycombinator.com/item?id=49496918"
-    },
-    {
-      "id": "49496782",
-      "title": "Longest Straight Line Paths on Water or Land on the Earth (2018)",
-      "url": "https://arxiv.org/abs/1804.07389",
-      "points": 206,
-      "author": "joebig",
-      "created_at": 1788078206,
-      "num_comments": 59,
-      "hn_url": "https://news.ycombinator.com/item?id=49496782"
-    },
-    {
-      "id": "49498201",
-      "title": "Claude Session URL appended to commit messages and PR descriptions by default",
-      "url": "https://github.com/anthropics/claude-code/issues/66504",
-      "points": 203,
-      "author": "sparsesignal",
-      "created_at": 1788094254,
-      "num_comments": 224,
-      "hn_url": "https://news.ycombinator.com/item?id=49498201"
-    },
-    {
-      "id": "49494856",
-      "title": "FreeCORE TrueNAS Core \u2013 Continued",
-      "url": "https://freecore.org/",
-      "points": 173,
-      "author": "sashk",
-      "created_at": 1788053492,
-      "num_comments": 98,
-      "hn_url": "https://news.ycombinator.com/item?id=49494856"
     },
     {
       "id": "49499831",
@@ -17879,7 +17669,207 @@
       "created_at": 1795671471,
       "num_comments": 108,
       "hn_url": "https://news.ycombinator.com/item?id=50651863"
+    },
+    {
+      "id": "50664325",
+      "title": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "points": 738,
+      "author": "baobabKoodaa",
+      "created_at": 1795768088,
+      "num_comments": 322,
+      "hn_url": "https://news.ycombinator.com/item?id=50664325"
+    },
+    {
+      "id": "50663595",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "points": 718,
+      "author": "utiiiD",
+      "created_at": 1795761874,
+      "num_comments": 291,
+      "hn_url": "https://news.ycombinator.com/item?id=50663595"
+    },
+    {
+      "id": "50670757",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "points": 608,
+      "author": "brandonb",
+      "created_at": 1795807861,
+      "num_comments": 426,
+      "hn_url": "https://news.ycombinator.com/item?id=50670757"
+    },
+    {
+      "id": "50661646",
+      "title": "Hard Drive pricing has gotten bad",
+      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
+      "points": 569,
+      "author": "zdw",
+      "created_at": 1795742029,
+      "num_comments": 486,
+      "hn_url": "https://news.ycombinator.com/item?id=50661646"
+    },
+    {
+      "id": "50668145",
+      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "points": 565,
+      "author": "scanr",
+      "created_at": 1795794031,
+      "num_comments": 309,
+      "hn_url": "https://news.ycombinator.com/item?id=50668145"
+    },
+    {
+      "id": "50672565",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "points": 494,
+      "author": "ComputedCamp995",
+      "created_at": 1795820789,
+      "num_comments": 174,
+      "hn_url": "https://news.ycombinator.com/item?id=50672565"
+    },
+    {
+      "id": "50670855",
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "points": 426,
+      "author": "DeepLogin",
+      "created_at": 1795808545,
+      "num_comments": 297,
+      "hn_url": "https://news.ycombinator.com/item?id=50670855"
+    },
+    {
+      "id": "50667726",
+      "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
+      "url": "https://bouncemarket.minhanhday.com/",
+      "points": 395,
+      "author": "mday404",
+      "created_at": 1795791710,
+      "num_comments": 133,
+      "hn_url": "https://news.ycombinator.com/item?id=50667726"
+    },
+    {
+      "id": "50663261",
+      "title": "Buy Nothing Day \u2013 Friday November 27th 2026",
+      "url": "https://www.buynothingday.co.uk/",
+      "points": 357,
+      "author": "f_allwein",
+      "created_at": 1795758762,
+      "num_comments": 114,
+      "hn_url": "https://news.ycombinator.com/item?id=50663261"
+    },
+    {
+      "id": "50666375",
+      "title": "US Air Force's cloud computing platform hacked",
+      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "points": 350,
+      "author": "freakynit",
+      "created_at": 1795784051,
+      "num_comments": 214,
+      "hn_url": "https://news.ycombinator.com/item?id=50666375"
+    },
+    {
+      "id": "50669765",
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "points": 339,
+      "author": "MickyTheMouse",
+      "created_at": 1795802565,
+      "num_comments": 115,
+      "hn_url": "https://news.ycombinator.com/item?id=50669765"
+    },
+    {
+      "id": "50663089",
+      "title": "The need for a formally verifiable mainstream programming language",
+      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+      "points": 337,
+      "author": "todsacerdoti",
+      "created_at": 1795756926,
+      "num_comments": 308,
+      "hn_url": "https://news.ycombinator.com/item?id=50663089"
+    },
+    {
+      "id": "50667989",
+      "title": "False computer-checked proofs",
+      "url": "https://cr.yp.to/proofs/falseccp.html",
+      "points": 241,
+      "author": "_tk_",
+      "created_at": 1795793169,
+      "num_comments": 112,
+      "hn_url": "https://news.ycombinator.com/item?id=50667989"
+    },
+    {
+      "id": "50662313",
+      "title": "Citro\u00ebn Hydraulic System",
+      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+      "points": 223,
+      "author": "o4c",
+      "created_at": 1795749019,
+      "num_comments": 74,
+      "hn_url": "https://news.ycombinator.com/item?id=50662313"
+    },
+    {
+      "id": "50669561",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "points": 217,
+      "author": "mgirkins",
+      "created_at": 1795801531,
+      "num_comments": 248,
+      "hn_url": "https://news.ycombinator.com/item?id=50669561"
+    },
+    {
+      "id": "50665968",
+      "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
+      "url": "https://eprint.iacr.org/2026/3020.pdf",
+      "points": 214,
+      "author": "yuvadam",
+      "created_at": 1795781331,
+      "num_comments": 93,
+      "hn_url": "https://news.ycombinator.com/item?id=50665968"
+    },
+    {
+      "id": "50662933",
+      "title": "\"What's Claude's fursona?\" and other questions",
+      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+      "points": 203,
+      "author": "Mond_",
+      "created_at": 1795755378,
+      "num_comments": 195,
+      "hn_url": "https://news.ycombinator.com/item?id=50662933"
+    },
+    {
+      "id": "50671301",
+      "title": "I am scared: Careless People \u2013 Sarah Wynn-Williams on living under a gag order",
+      "url": "https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
+      "points": 202,
+      "author": "Lio",
+      "created_at": 1795811115,
+      "num_comments": 116,
+      "hn_url": "https://news.ycombinator.com/item?id=50671301"
+    },
+    {
+      "id": "50666279",
+      "title": "New York and California age gating rules go into effect in the new year",
+      "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
+      "points": 200,
+      "author": "frutiger",
+      "created_at": 1795783420,
+      "num_comments": 227,
+      "hn_url": "https://news.ycombinator.com/item?id=50666279"
+    },
+    {
+      "id": "50665920",
+      "title": "Kimi for Science: More scientific ideas, made possible",
+      "url": "https://www.kimi.ai/news/kimi-for-science-program",
+      "points": 186,
+      "author": "theanonymousone",
+      "created_at": 1795780991,
+      "num_comments": 159,
+      "hn_url": "https://news.ycombinator.com/item?id=50665920"
     }
   ],
-  "last_updated": "2026-11-27T16:00:39.667870+00:00"
+  "last_updated": "2026-11-28T14:57:14.581118+00:00"
 }
