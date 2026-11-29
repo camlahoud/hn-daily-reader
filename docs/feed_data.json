@@ -1,96 +1,6 @@
 {
   "posts": [
     {
-      "id": "49503601",
-      "title": "\u201cI just chose words carefully\u201d",
-      "url": "https://unsung.aresluna.org/i-just-chose-words-carefully/",
-      "points": 899,
-      "author": "zdw",
-      "created_at": 1788130188,
-      "num_comments": 240,
-      "hn_url": "https://news.ycombinator.com/item?id=49503601"
-    },
-    {
-      "id": "49499854",
-      "title": "Omarchy: Any User Process Can Escalate to Root",
-      "url": "https://0xcc.io/posts/omarchy-root-creds/",
-      "points": 504,
-      "author": "trap0xcc",
-      "created_at": 1788105589,
-      "num_comments": 495,
-      "hn_url": "https://news.ycombinator.com/item?id=49499854"
-    },
-    {
-      "id": "49499394",
-      "title": "European Commission Revives Push for Encryption Backdoors in ProtectEU Strategy",
-      "url": "https://reclaimthenet.org/eu-protecteu-strategy-encryption-backdoor-law-enforcement",
-      "points": 432,
-      "author": "nickslaughter02",
-      "created_at": 1788102760,
-      "num_comments": 180,
-      "hn_url": "https://news.ycombinator.com/item?id=49499394"
-    },
-    {
-      "id": "49499867",
-      "title": "Haiku R1/beta6 has been released",
-      "url": "https://www.haiku-os.org/news/2026-08-26_haiku_r1_beta6",
-      "points": 340,
-      "author": "metrofun",
-      "created_at": 1788105670,
-      "num_comments": 95,
-      "hn_url": "https://news.ycombinator.com/item?id=49499867"
-    },
-    {
-      "id": "49499831",
-      "title": "Startup Anti-Patterns",
-      "url": "https://www.itamarnovick.com/intro-to-startup-anti-pattern-series/",
-      "points": 168,
-      "author": "rzk",
-      "created_at": 1788105450,
-      "num_comments": 81,
-      "hn_url": "https://news.ycombinator.com/item?id=49499831"
-    },
-    {
-      "id": "49499891",
-      "title": "Coordination Headwind: How Organizations Are Like Slime Molds",
-      "url": "https://komoroske.com/slime-mold/",
-      "points": 166,
-      "author": "rzk",
-      "created_at": 1788105797,
-      "num_comments": 47,
-      "hn_url": "https://news.ycombinator.com/item?id=49499891"
-    },
-    {
-      "id": "49503934",
-      "title": "Matrox: Graphics for Professionals",
-      "url": "https://www.abortretry.fail/p/matrox",
-      "points": 144,
-      "author": "BirAdam",
-      "created_at": 1788133175,
-      "num_comments": 45,
-      "hn_url": "https://news.ycombinator.com/item?id=49503934"
-    },
-    {
-      "id": "49501791",
-      "title": "The world may have less time than it thinks on climate change",
-      "url": "https://economist.com/by-invitation/2026/08/30/the-world-may-have-less-time-than-it-thinks-on-climate-change",
-      "points": 128,
-      "author": "andsoitis",
-      "created_at": 1788116905,
-      "num_comments": 143,
-      "hn_url": "https://news.ycombinator.com/item?id=49501791"
-    },
-    {
-      "id": "49503956",
-      "title": "How to build a diffusion language model",
-      "url": "https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model/",
-      "points": 121,
-      "author": "volodia",
-      "created_at": 1788133292,
-      "num_comments": 14,
-      "hn_url": "https://news.ycombinator.com/item?id=49503956"
-    },
-    {
       "id": "49514878",
       "title": "Google Has Removed MV2 Extensions from the Chrome Web Store, Including UBO",
       "url": "https://webiterate.dev/google-removed-extensions-ublock-origin-108/",
@@ -99,26 +9,6 @@
       "created_at": 1788210658,
       "num_comments": 526,
       "hn_url": "https://news.ycombinator.com/item?id=49514878"
-    },
-    {
-      "id": "49510514",
-      "title": "Playa Phone",
-      "url": "https://playaphone.com/",
-      "points": 644,
-      "author": "cutoff",
-      "created_at": 1788187946,
-      "num_comments": 211,
-      "hn_url": "https://news.ycombinator.com/item?id=49510514"
-    },
-    {
-      "id": "49507822",
-      "title": "OpenShot 4.0 \u2013 Open-source video editor",
-      "url": "https://www.openshot.org/blog/2026/08/30/openshot-40-record-edit-color-like-never-before/",
-      "points": 567,
-      "author": "metrofun",
-      "created_at": 1788170345,
-      "num_comments": 132,
-      "hn_url": "https://news.ycombinator.com/item?id=49507822"
     },
     {
       "id": "49511856",
@@ -131,46 +21,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49511856"
     },
     {
-      "id": "49508982",
-      "title": "Apple caught off guard by AI demand for Mac Mini and Mac Studio",
-      "url": "https://www.macrumors.com/2026/08/30/apple-unexpected-mac-mini-and-studio-demand/",
-      "points": 420,
-      "author": "thm",
-      "created_at": 1788180082,
-      "num_comments": 464,
-      "hn_url": "https://news.ycombinator.com/item?id=49508982"
-    },
-    {
-      "id": "49506182",
-      "title": "A 12TB Steam \u201cteraleak\u201d spills more than a decade of lost PC gaming history",
-      "url": "https://arstechnica.com/gaming/2026/08/a-12tb-steam-teraleak-spills-more-than-a-decade-of-lost-pc-gaming-history/",
-      "points": 376,
-      "author": "WithinReason",
-      "created_at": 1788156644,
-      "num_comments": 84,
-      "hn_url": "https://news.ycombinator.com/item?id=49506182"
-    },
-    {
-      "id": "49506819",
-      "title": "Breaking Claude Code Opus 5 Auto Mode",
-      "url": "https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/",
-      "points": 373,
-      "author": "Recursing",
-      "created_at": 1788162558,
-      "num_comments": 116,
-      "hn_url": "https://news.ycombinator.com/item?id=49506819"
-    },
-    {
-      "id": "49508506",
-      "title": "I think the military commissary's freezers were hacked",
-      "url": "https://signalandsilence.substack.com/p/i-think-someone-hacked-the-commissary",
-      "points": 353,
-      "author": "jcurbo",
-      "created_at": 1788176748,
-      "num_comments": 196,
-      "hn_url": "https://news.ycombinator.com/item?id=49508506"
-    },
-    {
       "id": "49512975",
       "title": "A walkable ASCII cyberpunk city in one HTML file [video]",
       "url": "https://www.youtube.com/watch?v=3YtygAx_C6A",
@@ -179,16 +29,6 @@
       "created_at": 1788200493,
       "num_comments": 42,
       "hn_url": "https://news.ycombinator.com/item?id=49512975"
-    },
-    {
-      "id": "49504625",
-      "title": "Understanding ChatGPT Work",
-      "url": "https://simonwillison.net/2026/Aug/30/understanding-chatgpt-work/",
-      "points": 334,
-      "author": "gmays",
-      "created_at": 1788139702,
-      "num_comments": 190,
-      "hn_url": "https://news.ycombinator.com/item?id=49504625"
     },
     {
       "id": "49516199",
@@ -211,46 +51,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49515830"
     },
     {
-      "id": "49510000",
-      "title": "ChatGPT Work Tool and Skill Reference",
-      "url": "https://codex-tool-reference.simonw.chatgpt.site/",
-      "points": 221,
-      "author": "ijidak",
-      "created_at": 1788185235,
-      "num_comments": 53,
-      "hn_url": "https://news.ycombinator.com/item?id=49510000"
-    },
-    {
-      "id": "49505219",
-      "title": "P99 0 ms* autocomplete for 240M domain names",
-      "url": "https://ruurtjan.com/articles/p99-0ms-autocomplete-for-240-million-domain-names",
-      "points": 220,
-      "author": "dbalatero",
-      "created_at": 1788146433,
-      "num_comments": 85,
-      "hn_url": "https://news.ycombinator.com/item?id=49505219"
-    },
-    {
-      "id": "49506142",
-      "title": "uv: Deduplicate all files in the wheel cache",
-      "url": "https://github.com/astral-sh/uv/pull/21327",
-      "points": 217,
-      "author": "tosh",
-      "created_at": 1788156182,
-      "num_comments": 107,
-      "hn_url": "https://news.ycombinator.com/item?id=49506142"
-    },
-    {
-      "id": "49504905",
-      "title": "Internet centralization and the original sin of NAT",
-      "url": "https://dreamstation.systems/personal/ntppost.html",
-      "points": 214,
-      "author": "robinpie",
-      "created_at": 1788142983,
-      "num_comments": 153,
-      "hn_url": "https://news.ycombinator.com/item?id=49504905"
-    },
-    {
       "id": "49511534",
       "title": "RavynOS: Pre-alpha open-source OS based on Darwin, FreeBSD, Apple open-source",
       "url": "https://ravynos.com/",
@@ -259,36 +59,6 @@
       "created_at": 1788193176,
       "num_comments": 115,
       "hn_url": "https://news.ycombinator.com/item?id=49511534"
-    },
-    {
-      "id": "49508290",
-      "title": "A CVE Dispute",
-      "url": "https://daniel.haxx.se/blog/2026/06/24/a-cve-dispute/",
-      "points": 186,
-      "author": "theanonymousone",
-      "created_at": 1788174797,
-      "num_comments": 46,
-      "hn_url": "https://news.ycombinator.com/item?id=49508290"
-    },
-    {
-      "id": "49508317",
-      "title": "Agent memory as a file format",
-      "url": "https://calpaterson.com/memoryfields.html",
-      "points": 176,
-      "author": "ingve",
-      "created_at": 1788175045,
-      "num_comments": 89,
-      "hn_url": "https://news.ycombinator.com/item?id=49508317"
-    },
-    {
-      "id": "49505217",
-      "title": "Transfer files over an Ethernet patch cable",
-      "url": "https://maurycyz.com/misc/etherfiles/",
-      "points": 173,
-      "author": "jllyhill",
-      "created_at": 1788146382,
-      "num_comments": 176,
-      "hn_url": "https://news.ycombinator.com/item?id=49505217"
     },
     {
       "id": "49525378",
@@ -17869,7 +17639,207 @@
       "created_at": 1795780991,
       "num_comments": 159,
       "hn_url": "https://news.ycombinator.com/item?id=50665920"
+    },
+    {
+      "id": "50676723",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "points": 1405,
+      "author": "DeepLogin",
+      "created_at": 1795866687,
+      "num_comments": 523,
+      "hn_url": "https://news.ycombinator.com/item?id=50676723"
+    },
+    {
+      "id": "50676672",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "points": 1126,
+      "author": "nolist_policy",
+      "created_at": 1795866146,
+      "num_comments": 443,
+      "hn_url": "https://news.ycombinator.com/item?id=50676672"
+    },
+    {
+      "id": "50676390",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "points": 971,
+      "author": "abedelez",
+      "created_at": 1795862260,
+      "num_comments": 387,
+      "hn_url": "https://news.ycombinator.com/item?id=50676390"
+    },
+    {
+      "id": "50678901",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "points": 936,
+      "author": "tosh",
+      "created_at": 1795881354,
+      "num_comments": 366,
+      "hn_url": "https://news.ycombinator.com/item?id=50678901"
+    },
+    {
+      "id": "50674218",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "points": 601,
+      "author": "nreece",
+      "created_at": 1795835960,
+      "num_comments": 166,
+      "hn_url": "https://news.ycombinator.com/item?id=50674218"
+    },
+    {
+      "id": "50674452",
+      "title": "Moratorium",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "points": 595,
+      "author": "ultraficial",
+      "created_at": 1795837761,
+      "num_comments": 394,
+      "hn_url": "https://news.ycombinator.com/item?id=50674452"
+    },
+    {
+      "id": "50681509",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "points": 508,
+      "author": "tombakerbuilds",
+      "created_at": 1795896457,
+      "num_comments": 275,
+      "hn_url": "https://news.ycombinator.com/item?id=50681509"
+    },
+    {
+      "id": "50681616",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "points": 506,
+      "author": "eiiot",
+      "created_at": 1795897177,
+      "num_comments": 154,
+      "hn_url": "https://news.ycombinator.com/item?id=50681616"
+    },
+    {
+      "id": "50682381",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "points": 492,
+      "author": "notfried",
+      "created_at": 1795902096,
+      "num_comments": 347,
+      "hn_url": "https://news.ycombinator.com/item?id=50682381"
+    },
+    {
+      "id": "50680168",
+      "title": "Moratorium",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "points": 475,
+      "author": "floitsch",
+      "created_at": 1795888382,
+      "num_comments": 13,
+      "hn_url": "https://news.ycombinator.com/item?id=50680168"
+    },
+    {
+      "id": "50682659",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "points": 370,
+      "author": "p2detar",
+      "created_at": 1795903935,
+      "num_comments": 179,
+      "hn_url": "https://news.ycombinator.com/item?id=50682659"
+    },
+    {
+      "id": "50676752",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "points": 314,
+      "author": "homarp",
+      "created_at": 1795867024,
+      "num_comments": 97,
+      "hn_url": "https://news.ycombinator.com/item?id=50676752"
+    },
+    {
+      "id": "50676199",
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "points": 296,
+      "author": "doppp",
+      "created_at": 1795859659,
+      "num_comments": 110,
+      "hn_url": "https://news.ycombinator.com/item?id=50676199"
+    },
+    {
+      "id": "50679708",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "points": 252,
+      "author": "jvanderbot",
+      "created_at": 1795885945,
+      "num_comments": 104,
+      "hn_url": "https://news.ycombinator.com/item?id=50679708"
+    },
+    {
+      "id": "50673688",
+      "title": "Atari Homebrew Awards Cancelled",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "points": 242,
+      "author": "bpierre",
+      "created_at": 1795831405,
+      "num_comments": 316,
+      "hn_url": "https://news.ycombinator.com/item?id=50673688"
+    },
+    {
+      "id": "50673521",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "points": 225,
+      "author": "Tiwariparth6165",
+      "created_at": 1795829576,
+      "num_comments": 185,
+      "hn_url": "https://news.ycombinator.com/item?id=50673521"
+    },
+    {
+      "id": "50680175",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "points": 200,
+      "author": "dboreham",
+      "created_at": 1795888433,
+      "num_comments": 135,
+      "hn_url": "https://news.ycombinator.com/item?id=50680175"
+    },
+    {
+      "id": "50680085",
+      "title": "The race is not inevitable",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "points": 193,
+      "author": "hashbig",
+      "created_at": 1795887923,
+      "num_comments": 160,
+      "hn_url": "https://news.ycombinator.com/item?id=50680085"
+    },
+    {
+      "id": "50678273",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "points": 184,
+      "author": "machinerychorus",
+      "created_at": 1795877565,
+      "num_comments": 72,
+      "hn_url": "https://news.ycombinator.com/item?id=50678273"
+    },
+    {
+      "id": "50680129",
+      "title": "Patrick Collison you are wrong about street furniture!",
+      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "points": 177,
+      "author": "BenPace",
+      "created_at": 1795888153,
+      "num_comments": 186,
+      "hn_url": "https://news.ycombinator.com/item?id=50680129"
     }
   ],
-  "last_updated": "2026-11-28T14:57:14.581118+00:00"
+  "last_updated": "2026-11-29T14:57:03.453139+00:00"
 }
