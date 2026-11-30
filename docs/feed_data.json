@@ -1,86 +1,6 @@
 {
   "posts": [
     {
-      "id": "49514878",
-      "title": "Google Has Removed MV2 Extensions from the Chrome Web Store, Including UBO",
-      "url": "https://webiterate.dev/google-removed-extensions-ublock-origin-108/",
-      "points": 683,
-      "author": "twapi",
-      "created_at": 1788210658,
-      "num_comments": 526,
-      "hn_url": "https://news.ycombinator.com/item?id=49514878"
-    },
-    {
-      "id": "49511856",
-      "title": "I turned my security cameras into an automatic bird identification system",
-      "url": "https://jasontucker.blog/how-i-turned-my-security-cameras-into-an-automatic-bird-identification-system-with-birdnet-go/",
-      "points": 511,
-      "author": "speckx",
-      "created_at": 1788194831,
-      "num_comments": 125,
-      "hn_url": "https://news.ycombinator.com/item?id=49511856"
-    },
-    {
-      "id": "49512975",
-      "title": "A walkable ASCII cyberpunk city in one HTML file [video]",
-      "url": "https://www.youtube.com/watch?v=3YtygAx_C6A",
-      "points": 335,
-      "author": "keithcarolus",
-      "created_at": 1788200493,
-      "num_comments": 42,
-      "hn_url": "https://news.ycombinator.com/item?id=49512975"
-    },
-    {
-      "id": "49516199",
-      "title": "Evidence of Fraud in an Influential Study About Procrastination",
-      "url": "https://datacolada.org/138",
-      "points": 251,
-      "author": "Anon84",
-      "created_at": 1788219956,
-      "num_comments": 172,
-      "hn_url": "https://news.ycombinator.com/item?id=49516199"
-    },
-    {
-      "id": "49515830",
-      "title": "Run macOS Software on Linux",
-      "url": "https://www.darlinghq.org/",
-      "points": 235,
-      "author": "Bluestein",
-      "created_at": 1788216825,
-      "num_comments": 74,
-      "hn_url": "https://news.ycombinator.com/item?id=49515830"
-    },
-    {
-      "id": "49511534",
-      "title": "RavynOS: Pre-alpha open-source OS based on Darwin, FreeBSD, Apple open-source",
-      "url": "https://ravynos.com/",
-      "points": 202,
-      "author": "Bluestein",
-      "created_at": 1788193176,
-      "num_comments": 115,
-      "hn_url": "https://news.ycombinator.com/item?id=49511534"
-    },
-    {
-      "id": "49525378",
-      "title": "Claude Fable 5.1 and Claude Mythos 5.1",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
-      "points": 1259,
-      "author": "denysvitali",
-      "created_at": 1788285233,
-      "num_comments": 1176,
-      "hn_url": "https://news.ycombinator.com/item?id=49525378"
-    },
-    {
-      "id": "49520022",
-      "title": "AnkiDroid: Google Play no longer allowing Open Collective donation link",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/21656",
-      "points": 885,
-      "author": "hexa555",
-      "created_at": 1788257462,
-      "num_comments": 260,
-      "hn_url": "https://news.ycombinator.com/item?id=49520022"
-    },
-    {
       "id": "49527748",
       "title": "Hang on to Your Firefox",
       "url": "https://www.newsonaut.com/articles/hang-on-to-your-firefox",
@@ -89,16 +9,6 @@
       "created_at": 1788294651,
       "num_comments": 426,
       "hn_url": "https://news.ycombinator.com/item?id=49527748"
-    },
-    {
-      "id": "49517448",
-      "title": "Fastpotify",
-      "url": "https://fastpotify.rocks/",
-      "points": 822,
-      "author": "nreece",
-      "created_at": 1788231134,
-      "num_comments": 544,
-      "hn_url": "https://news.ycombinator.com/item?id=49517448"
     },
     {
       "id": "49526069",
@@ -111,36 +21,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49526069"
     },
     {
-      "id": "49519939",
-      "title": "I trained a small transformer in 1.5hrs and it beats many LLMs",
-      "url": "https://mvakde.github.io/blog/44-on-arc-1/",
-      "points": 621,
-      "author": "porridgeraisin",
-      "created_at": 1788256365,
-      "num_comments": 158,
-      "hn_url": "https://news.ycombinator.com/item?id=49519939"
-    },
-    {
-      "id": "49523754",
-      "title": "Play Store blocks AuroraStore, hurting GrapheneOS users",
-      "url": "https://gitlab.com/AuroraOSS/AuroraStore/-/work_items/1566",
-      "points": 529,
-      "author": "erikvanoosten",
-      "created_at": 1788278153,
-      "num_comments": 227,
-      "hn_url": "https://news.ycombinator.com/item?id=49523754"
-    },
-    {
-      "id": "49521973",
-      "title": "Introducing Ad Blocker for Firefox on iOS",
-      "url": "https://blog.mozilla.org/en/firefox/ad-blocker-on-ios/",
-      "points": 481,
-      "author": "HieronymusBosch",
-      "created_at": 1788270409,
-      "num_comments": 163,
-      "hn_url": "https://news.ycombinator.com/item?id=49521973"
-    },
-    {
       "id": "49527396",
       "title": "The ChatGPT/Codex app bundles a full copy of LibreOffice",
       "url": "https://simonwillison.net/2026/Sep/1/codex-libreoffice/",
@@ -149,66 +29,6 @@
       "created_at": 1788293277,
       "num_comments": 190,
       "hn_url": "https://news.ycombinator.com/item?id=49527396"
-    },
-    {
-      "id": "49517584",
-      "title": "GPU World",
-      "url": "https://www.gpuworld.org/",
-      "points": 398,
-      "author": "simonpure",
-      "created_at": 1788232596,
-      "num_comments": 277,
-      "hn_url": "https://news.ycombinator.com/item?id=49517584"
-    },
-    {
-      "id": "49517624",
-      "title": "Restroom Archive",
-      "url": "https://restroomarchive.com",
-      "points": 371,
-      "author": "jcalx",
-      "created_at": 1788233028,
-      "num_comments": 86,
-      "hn_url": "https://news.ycombinator.com/item?id=49517624"
-    },
-    {
-      "id": "49523387",
-      "title": "Ambient CSS v3 \u2013 Blender meets CSS",
-      "url": "https://ambientcss.vercel.app/",
-      "points": 276,
-      "author": "kikkupico",
-      "created_at": 1788276911,
-      "num_comments": 82,
-      "hn_url": "https://news.ycombinator.com/item?id=49523387"
-    },
-    {
-      "id": "49524320",
-      "title": "Movie Scene Map \u2013 13,312 films, series, games, anime and manga",
-      "url": "https://moviescenemap.com/",
-      "points": 259,
-      "author": "Flightmussy",
-      "created_at": 1788280485,
-      "num_comments": 38,
-      "hn_url": "https://news.ycombinator.com/item?id=49524320"
-    },
-    {
-      "id": "49525297",
-      "title": "The creator of Jujutsu has joined ERSC",
-      "url": "https://ersc.io/blog/martin-joins-ersc",
-      "points": 238,
-      "author": "steveklabnik",
-      "created_at": 1788284781,
-      "num_comments": 176,
-      "hn_url": "https://news.ycombinator.com/item?id=49525297"
-    },
-    {
-      "id": "49523720",
-      "title": "Dwarf Fortress' creator says the industry's in shambles over AI",
-      "url": "https://www.pcgamer.com/gaming-industry/dwarf-fortress-creator-says-the-industrys-in-shambles-over-ai-and-layoff-happy-ceos-everyone-i-know-their-bosses-are-slowly-getting-psychosis/",
-      "points": 227,
-      "author": "Limb",
-      "created_at": 1788278022,
-      "num_comments": 228,
-      "hn_url": "https://news.ycombinator.com/item?id=49523720"
     },
     {
       "id": "49529621",
@@ -221,26 +41,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49529621"
     },
     {
-      "id": "49525160",
-      "title": "Atlas: A World Model for Spatial Intelligence",
-      "url": "https://www.worldlabs.ai/blog/atlas",
-      "points": 223,
-      "author": "johnsutor",
-      "created_at": 1788284162,
-      "num_comments": 53,
-      "hn_url": "https://news.ycombinator.com/item?id=49525160"
-    },
-    {
-      "id": "49522897",
-      "title": "Ask HN: Who is hiring? (September 2026)",
-      "url": "https://news.ycombinator.com/item?id=49522897",
-      "points": 218,
-      "author": "whoishiring",
-      "created_at": 1788274877,
-      "num_comments": 244,
-      "hn_url": "https://news.ycombinator.com/item?id=49522897"
-    },
-    {
       "id": "49527573",
       "title": "Apple reveals 'shocking evidence' from ex-employee's MacBook in OpenAI suit",
       "url": "https://9to5mac.com/2026/08/31/apple-openai-forensic-macbook-evidence/",
@@ -249,16 +49,6 @@
       "created_at": 1788293951,
       "num_comments": 156,
       "hn_url": "https://news.ycombinator.com/item?id=49527573"
-    },
-    {
-      "id": "49524447",
-      "title": "Show HN: Running 104GB Qwen3.8-Flash-Next on 48GB Mac with at ~12 tok/s",
-      "url": "https://github.com/carloslfu/slotstream",
-      "points": 213,
-      "author": "carloslfu",
-      "created_at": 1788280966,
-      "num_comments": 97,
-      "hn_url": "https://news.ycombinator.com/item?id=49524447"
     },
     {
       "id": "49537553",
@@ -17839,7 +17629,207 @@
       "created_at": 1795888153,
       "num_comments": 186,
       "hn_url": "https://news.ycombinator.com/item?id=50680129"
+    },
+    {
+      "id": "50690685",
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "points": 943,
+      "author": "amaccuish",
+      "created_at": 1795977302,
+      "num_comments": 457,
+      "hn_url": "https://news.ycombinator.com/item?id=50690685"
+    },
+    {
+      "id": "50693315",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "points": 887,
+      "author": "ondas",
+      "created_at": 1795993347,
+      "num_comments": 385,
+      "hn_url": "https://news.ycombinator.com/item?id=50693315"
+    },
+    {
+      "id": "50686688",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "points": 650,
+      "author": "bloopernova",
+      "created_at": 1795949191,
+      "num_comments": 316,
+      "hn_url": "https://news.ycombinator.com/item?id=50686688"
+    },
+    {
+      "id": "50691466",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "points": 611,
+      "author": "bifftastic",
+      "created_at": 1795982042,
+      "num_comments": 530,
+      "hn_url": "https://news.ycombinator.com/item?id=50691466"
+    },
+    {
+      "id": "50687973",
+      "title": "Google account banned due to Gemini usage?",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "points": 593,
+      "author": "tarr11",
+      "created_at": 1795960867,
+      "num_comments": 372,
+      "hn_url": "https://news.ycombinator.com/item?id=50687973"
+    },
+    {
+      "id": "50684400",
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "points": 520,
+      "author": "ChrisArchitect",
+      "created_at": 1795919063,
+      "num_comments": 159,
+      "hn_url": "https://news.ycombinator.com/item?id=50684400"
+    },
+    {
+      "id": "50689816",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "points": 511,
+      "author": "madflojo",
+      "created_at": 1795971774,
+      "num_comments": 136,
+      "hn_url": "https://news.ycombinator.com/item?id=50689816"
+    },
+    {
+      "id": "50693649",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "points": 490,
+      "author": "nhatcher",
+      "created_at": 1795995577,
+      "num_comments": 182,
+      "hn_url": "https://news.ycombinator.com/item?id=50693649"
+    },
+    {
+      "id": "50686093",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "points": 457,
+      "author": "Alien1Being",
+      "created_at": 1795941703,
+      "num_comments": 455,
+      "hn_url": "https://news.ycombinator.com/item?id=50686093"
+    },
+    {
+      "id": "50687538",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "points": 402,
+      "author": "robin_reala",
+      "created_at": 1795957320,
+      "num_comments": 138,
+      "hn_url": "https://news.ycombinator.com/item?id=50687538"
+    },
+    {
+      "id": "50693569",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "points": 399,
+      "author": "mfiguiere",
+      "created_at": 1795995108,
+      "num_comments": 208,
+      "hn_url": "https://news.ycombinator.com/item?id=50693569"
+    },
+    {
+      "id": "50693701",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "points": 379,
+      "author": "illidan1000",
+      "created_at": 1795995762,
+      "num_comments": 340,
+      "hn_url": "https://news.ycombinator.com/item?id=50693701"
+    },
+    {
+      "id": "50689389",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "points": 359,
+      "author": "DeepLogin",
+      "created_at": 1795969467,
+      "num_comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=50689389"
+    },
+    {
+      "id": "50690625",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "points": 314,
+      "author": "ryanedennis",
+      "created_at": 1795976891,
+      "num_comments": 152,
+      "hn_url": "https://news.ycombinator.com/item?id=50690625"
+    },
+    {
+      "id": "50690043",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "points": 301,
+      "author": "basilgohar",
+      "created_at": 1795973169,
+      "num_comments": 162,
+      "hn_url": "https://news.ycombinator.com/item?id=50690043"
+    },
+    {
+      "id": "50693617",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "points": 299,
+      "author": "ingve",
+      "created_at": 1795995379,
+      "num_comments": 154,
+      "hn_url": "https://news.ycombinator.com/item?id=50693617"
+    },
+    {
+      "id": "50692564",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "points": 291,
+      "author": "nettlin",
+      "created_at": 1795988762,
+      "num_comments": 195,
+      "hn_url": "https://news.ycombinator.com/item?id=50692564"
+    },
+    {
+      "id": "50683972",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "points": 282,
+      "author": "xadz",
+      "created_at": 1795914872,
+      "num_comments": 130,
+      "hn_url": "https://news.ycombinator.com/item?id=50683972"
+    },
+    {
+      "id": "50687448",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "points": 252,
+      "author": "frostbyte7",
+      "created_at": 1795956699,
+      "num_comments": 91,
+      "hn_url": "https://news.ycombinator.com/item?id=50687448"
+    },
+    {
+      "id": "50689903",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "points": 251,
+      "author": "hvp1621",
+      "created_at": 1795972322,
+      "num_comments": 78,
+      "hn_url": "https://news.ycombinator.com/item?id=50689903"
     }
   ],
-  "last_updated": "2026-11-29T14:57:03.453139+00:00"
+  "last_updated": "2026-11-30T18:11:43.817793+00:00"
 }
