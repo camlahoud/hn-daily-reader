@@ -1,256 +1,6 @@
 {
   "posts": [
     {
-      "id": "49527748",
-      "title": "Hang on to Your Firefox",
-      "url": "https://www.newsonaut.com/articles/hang-on-to-your-firefox",
-      "points": 835,
-      "author": "speckx",
-      "created_at": 1788294651,
-      "num_comments": 426,
-      "hn_url": "https://news.ycombinator.com/item?id=49527748"
-    },
-    {
-      "id": "49526069",
-      "title": "How accurate have Ed Zitron's AI skeptic predictions been?",
-      "url": "https://danluu.com/zitron/",
-      "points": 715,
-      "author": "jatins",
-      "created_at": 1788287715,
-      "num_comments": 789,
-      "hn_url": "https://news.ycombinator.com/item?id=49526069"
-    },
-    {
-      "id": "49527396",
-      "title": "The ChatGPT/Codex app bundles a full copy of LibreOffice",
-      "url": "https://simonwillison.net/2026/Sep/1/codex-libreoffice/",
-      "points": 416,
-      "author": "timpera",
-      "created_at": 1788293277,
-      "num_comments": 190,
-      "hn_url": "https://news.ycombinator.com/item?id=49527396"
-    },
-    {
-      "id": "49529621",
-      "title": "FBI Probes Service Selling 153M+ Drivers Licenses",
-      "url": "https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/",
-      "points": 227,
-      "author": "tatersolid",
-      "created_at": 1788304663,
-      "num_comments": 95,
-      "hn_url": "https://news.ycombinator.com/item?id=49529621"
-    },
-    {
-      "id": "49527573",
-      "title": "Apple reveals 'shocking evidence' from ex-employee's MacBook in OpenAI suit",
-      "url": "https://9to5mac.com/2026/08/31/apple-openai-forensic-macbook-evidence/",
-      "points": 217,
-      "author": "colinprince",
-      "created_at": 1788293951,
-      "num_comments": 156,
-      "hn_url": "https://news.ycombinator.com/item?id=49527573"
-    },
-    {
-      "id": "49537553",
-      "title": "Gemini 3.8 Flash and 3.8 Flash Cyber",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
-      "points": 1035,
-      "author": "bratao",
-      "created_at": 1788361960,
-      "num_comments": 578,
-      "hn_url": "https://news.ycombinator.com/item?id=49537553"
-    },
-    {
-      "id": "49535752",
-      "title": "A note on subscription prices from LWN",
-      "url": "https://lwn.net/Articles/1090585/",
-      "points": 706,
-      "author": "rwky",
-      "created_at": 1788355032,
-      "num_comments": 144,
-      "hn_url": "https://news.ycombinator.com/item?id=49535752"
-    },
-    {
-      "id": "49541256",
-      "title": "Muse Spark 1.3",
-      "url": "https://developer.meta.com/ai/models/muse-spark/",
-      "points": 590,
-      "author": "bvaldivielso",
-      "created_at": 1788377704,
-      "num_comments": 390,
-      "hn_url": "https://news.ycombinator.com/item?id=49541256"
-    },
-    {
-      "id": "49535284",
-      "title": "Can I opt out of my input or output data being used for training?",
-      "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
-      "points": 447,
-      "author": "teekert",
-      "created_at": 1788352239,
-      "num_comments": 205,
-      "hn_url": "https://news.ycombinator.com/item?id=49535284"
-    },
-    {
-      "id": "49536375",
-      "title": "Three sites made 215,128 \u201cbest software\u201d pages for AI. Perplexity cites them",
-      "url": "https://trellner.com/reports/manufactured-sources-behind-ai-recommendations/",
-      "points": 426,
-      "author": "jakobgreenfeld",
-      "created_at": 1788357599,
-      "num_comments": 207,
-      "hn_url": "https://news.ycombinator.com/item?id=49536375"
-    },
-    {
-      "id": "49537131",
-      "title": "Google avoids a breakup of its ad tech business",
-      "url": "https://www.nytimes.com/2026/09/02/technology/google-ad-tech-remedies.html",
-      "points": 396,
-      "author": "donohoe",
-      "created_at": 1788360376,
-      "num_comments": 282,
-      "hn_url": "https://news.ycombinator.com/item?id=49537131"
-    },
-    {
-      "id": "49533497",
-      "title": "Commodore 64 released September 1, 1982",
-      "url": "https://dfarq.homeip.net/commodore-64-released-september-1-1982/",
-      "points": 342,
-      "author": "giuliomagnifico",
-      "created_at": 1788338203,
-      "num_comments": 177,
-      "hn_url": "https://news.ycombinator.com/item?id=49533497"
-    },
-    {
-      "id": "49530989",
-      "title": "True Rate of Unemployment",
-      "url": "https://www.lisep.org/tru",
-      "points": 304,
-      "author": "ptrhvns",
-      "created_at": 1788315670,
-      "num_comments": 343,
-      "hn_url": "https://news.ycombinator.com/item?id=49530989"
-    },
-    {
-      "id": "49536079",
-      "title": "Biggest dark matter detector spots a single weird particle",
-      "url": "https://www.science.org/content/article/world-s-biggest-dark-matter-detector-spots-single-weird-particle",
-      "points": 302,
-      "author": "randycupertino",
-      "created_at": 1788356429,
-      "num_comments": 105,
-      "hn_url": "https://news.ycombinator.com/item?id=49536079"
-    },
-    {
-      "id": "49535548",
-      "title": "Aging brains blend memories together instead of just forgetting them",
-      "url": "https://studyfinds.com/aging-brains-blend-memories-together-instead-of-forgetting-them-study-finds/",
-      "points": 288,
-      "author": "mdp2021",
-      "created_at": 1788353949,
-      "num_comments": 119,
-      "hn_url": "https://news.ycombinator.com/item?id=49535548"
-    },
-    {
-      "id": "49531651",
-      "title": "The Emergent Symbolic Structure of Artificial Neural Networks",
-      "url": "https://arxiv.org/abs/2608.29530",
-      "points": 287,
-      "author": "schmuhblaster",
-      "created_at": 1788322556,
-      "num_comments": 108,
-      "hn_url": "https://news.ycombinator.com/item?id=49531651"
-    },
-    {
-      "id": "49536606",
-      "title": "Exit the Cave",
-      "url": "https://turtlespace.blog/p/exit-the-cave",
-      "points": 269,
-      "author": "akkartik",
-      "created_at": 1788358605,
-      "num_comments": 92,
-      "hn_url": "https://news.ycombinator.com/item?id=49536606"
-    },
-    {
-      "id": "49541519",
-      "title": "I wanna live an NPC life",
-      "url": "https://signalundefied.bearblog.dev/i-wanna-live-an-npc-life/",
-      "points": 259,
-      "author": "conferza",
-      "created_at": 1788378773,
-      "num_comments": 222,
-      "hn_url": "https://news.ycombinator.com/item?id=49541519"
-    },
-    {
-      "id": "49541458",
-      "title": "Fable 5.1 World Modeling",
-      "url": "https://github.com/PhiloLabs/fable51-worlds",
-      "points": 257,
-      "author": "surreal_",
-      "created_at": 1788378541,
-      "num_comments": 74,
-      "hn_url": "https://news.ycombinator.com/item?id=49541458"
-    },
-    {
-      "id": "49535526",
-      "title": "Dutch central bank moves share of gold from U.S., Canada to London",
-      "url": "https://nltimes.nl/2026/09/02/dutch-central-bank-moves-share-gold-us-canada-london-cites-instability",
-      "points": 232,
-      "author": "TechTechTech",
-      "created_at": 1788353740,
-      "num_comments": 233,
-      "hn_url": "https://news.ycombinator.com/item?id=49535526"
-    },
-    {
-      "id": "49539872",
-      "title": "I Don't Have a Smartphone",
-      "url": "https://ploum.net/2026-09-02-i_dont_have_a_smartphone.html",
-      "points": 228,
-      "author": "speckx",
-      "created_at": 1788371489,
-      "num_comments": 217,
-      "hn_url": "https://news.ycombinator.com/item?id=49539872"
-    },
-    {
-      "id": "49539389",
-      "title": "Paint.net 5.2 alpha now runs on Linux",
-      "url": "https://forums.paint.net/topic/134562-paintnet-52-alpha-build-9739/",
-      "points": 194,
-      "author": "judah",
-      "created_at": 1788369519,
-      "num_comments": 157,
-      "hn_url": "https://news.ycombinator.com/item?id=49539389"
-    },
-    {
-      "id": "49536384",
-      "title": "GrapheneOS says Pixel 11 has MTE support after all",
-      "url": "https://grapheneos.social/@GrapheneOS/117194007157499435",
-      "points": 187,
-      "author": "user_7832",
-      "created_at": 1788357628,
-      "num_comments": 153,
-      "hn_url": "https://news.ycombinator.com/item?id=49536384"
-    },
-    {
-      "id": "49534132",
-      "title": "Quasar 438B: Europe's Leading AI Model",
-      "url": "https://multiversecomputing.com/resources/introducing-quasar-438b-europe-s-leading-ai-model",
-      "points": 181,
-      "author": "amunozo",
-      "created_at": 1788343361,
-      "num_comments": 113,
-      "hn_url": "https://news.ycombinator.com/item?id=49534132"
-    },
-    {
-      "id": "49542443",
-      "title": "Mamdani Bans AI in NYC Schools",
-      "url": "https://www.nytimes.com/2026/09/01/nyregion/ai-ban-schools-nyc.html",
-      "points": 177,
-      "author": "handfuloflight",
-      "created_at": 1788382624,
-      "num_comments": 137,
-      "hn_url": "https://news.ycombinator.com/item?id=49542443"
-    },
-    {
       "id": "49550772",
       "title": ".name Termination",
       "url": "https://neil.fraser.name/news/2026/09/03/",
@@ -17829,7 +17579,207 @@
       "created_at": 1795972322,
       "num_comments": 78,
       "hn_url": "https://news.ycombinator.com/item?id=50689903"
+    },
+    {
+      "id": "50718402",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "points": 907,
+      "author": "mtw14",
+      "created_at": 1796147550,
+      "num_comments": 384,
+      "hn_url": "https://news.ycombinator.com/item?id=50718402"
+    },
+    {
+      "id": "50722317",
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "points": 831,
+      "author": "United857",
+      "created_at": 1796166252,
+      "num_comments": 319,
+      "hn_url": "https://news.ycombinator.com/item?id=50722317"
+    },
+    {
+      "id": "50714945",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "points": 743,
+      "author": "meffmadd",
+      "created_at": 1796132877,
+      "num_comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=50714945"
+    },
+    {
+      "id": "50712416",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "points": 533,
+      "author": "PaoloBarbolini",
+      "created_at": 1796115107,
+      "num_comments": 174,
+      "hn_url": "https://news.ycombinator.com/item?id=50712416"
+    },
+    {
+      "id": "50717648",
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "points": 513,
+      "author": "toomuchtodo",
+      "created_at": 1796144952,
+      "num_comments": 160,
+      "hn_url": "https://news.ycombinator.com/item?id=50717648"
+    },
+    {
+      "id": "50712373",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "points": 485,
+      "author": "BerislavLopac",
+      "created_at": 1796114794,
+      "num_comments": 283,
+      "hn_url": "https://news.ycombinator.com/item?id=50712373"
+    },
+    {
+      "id": "50716305",
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "points": 463,
+      "author": "_delirium",
+      "created_at": 1796139469,
+      "num_comments": 260,
+      "hn_url": "https://news.ycombinator.com/item?id=50716305"
+    },
+    {
+      "id": "50716345",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "points": 436,
+      "author": "weli",
+      "created_at": 1796139710,
+      "num_comments": 325,
+      "hn_url": "https://news.ycombinator.com/item?id=50716345"
+    },
+    {
+      "id": "50717444",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "points": 417,
+      "author": "burntsushi",
+      "created_at": 1796144120,
+      "num_comments": 104,
+      "hn_url": "https://news.ycombinator.com/item?id=50717444"
+    },
+    {
+      "id": "50713342",
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "points": 410,
+      "author": "adamci",
+      "created_at": 1796122809,
+      "num_comments": 158,
+      "hn_url": "https://news.ycombinator.com/item?id=50713342"
+    },
+    {
+      "id": "50714812",
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "points": 401,
+      "author": "itshusseinsaleh",
+      "created_at": 1796132175,
+      "num_comments": 169,
+      "hn_url": "https://news.ycombinator.com/item?id=50714812"
+    },
+    {
+      "id": "50708657",
+      "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "points": 372,
+      "author": "ruslan5t",
+      "created_at": 1796083271,
+      "num_comments": 93,
+      "hn_url": "https://news.ycombinator.com/item?id=50708657"
+    },
+    {
+      "id": "50717029",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "points": 330,
+      "author": "danvdb",
+      "created_at": 1796142479,
+      "num_comments": 141,
+      "hn_url": "https://news.ycombinator.com/item?id=50717029"
+    },
+    {
+      "id": "50709211",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "points": 316,
+      "author": "illidan1000",
+      "created_at": 1796086251,
+      "num_comments": 190,
+      "hn_url": "https://news.ycombinator.com/item?id=50709211"
+    },
+    {
+      "id": "50712143",
+      "title": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "points": 311,
+      "author": "simonask",
+      "created_at": 1796113080,
+      "num_comments": 325,
+      "hn_url": "https://news.ycombinator.com/item?id=50712143"
+    },
+    {
+      "id": "50710269",
+      "title": "Clairic and Clairic-flash are now open-weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "points": 303,
+      "author": "reddmachine",
+      "created_at": 1796094538,
+      "num_comments": 61,
+      "hn_url": "https://news.ycombinator.com/item?id=50710269"
+    },
+    {
+      "id": "50715275",
+      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "points": 297,
+      "author": "montenegrohugo",
+      "created_at": 1796134439,
+      "num_comments": 163,
+      "hn_url": "https://news.ycombinator.com/item?id=50715275"
+    },
+    {
+      "id": "50718464",
+      "title": "Michael Caine has died",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "points": 289,
+      "author": "ChrisArchitect",
+      "created_at": 1796147789,
+      "num_comments": 8,
+      "hn_url": "https://news.ycombinator.com/item?id=50718464"
+    },
+    {
+      "id": "50717723",
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "points": 278,
+      "author": "CTOSian",
+      "created_at": 1796145253,
+      "num_comments": 55,
+      "hn_url": "https://news.ycombinator.com/item?id=50717723"
+    },
+    {
+      "id": "50722372",
+      "title": "Warren Buffett has died",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "points": 255,
+      "author": "mrkn1",
+      "created_at": 1796166556,
+      "num_comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=50722372"
     }
   ],
-  "last_updated": "2026-11-30T18:11:43.817793+00:00"
+  "last_updated": "2026-12-02T01:01:19.967931+00:00"
 }
