@@ -1,206 +1,6 @@
 {
   "posts": [
     {
-      "id": "49550772",
-      "title": ".name Termination",
-      "url": "https://neil.fraser.name/news/2026/09/03/",
-      "points": 1842,
-      "author": "pavel_lishin",
-      "created_at": 1788447279,
-      "num_comments": 450,
-      "hn_url": "https://news.ycombinator.com/item?id=49550772"
-    },
-    {
-      "id": "49554643",
-      "title": "GPT-6 Astra",
-      "url": "https://openai.com/index/gpt-6-astra/",
-      "points": 1830,
-      "author": "kibae",
-      "created_at": 1788460865,
-      "num_comments": 1618,
-      "hn_url": "https://news.ycombinator.com/item?id=49554643"
-    },
-    {
-      "id": "49548395",
-      "title": "Audacity 4.0",
-      "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.0",
-      "points": 1105,
-      "author": "ClydeN",
-      "created_at": 1788432788,
-      "num_comments": 250,
-      "hn_url": "https://news.ycombinator.com/item?id=49548395"
-    },
-    {
-      "id": "49550698",
-      "title": "Any Human Ever \u2013 One life, drawn at random from all who have ever lived",
-      "url": "https://anyhumanever.com/",
-      "points": 593,
-      "author": "thinkingemote",
-      "created_at": 1788447070,
-      "num_comments": 280,
-      "hn_url": "https://news.ycombinator.com/item?id=49550698"
-    },
-    {
-      "id": "49554520",
-      "title": "Qwen 3.8 27B available on Cerebras at 1500 tokens/s",
-      "url": "https://inference-docs.cerebras.ai/models/overview",
-      "points": 566,
-      "author": "altertable",
-      "created_at": 1788460333,
-      "num_comments": 188,
-      "hn_url": "https://news.ycombinator.com/item?id=49554520"
-    },
-    {
-      "id": "49546753",
-      "title": "Pre-Release of Polars 2.0",
-      "url": "https://pola.rs/posts/announcing-polars-2/",
-      "points": 394,
-      "author": "komape",
-      "created_at": 1788418748,
-      "num_comments": 133,
-      "hn_url": "https://news.ycombinator.com/item?id=49546753"
-    },
-    {
-      "id": "49551096",
-      "title": "Ask HN: Why were OpenAI, Claude, and Grok simultaneously down?",
-      "url": "https://news.ycombinator.com/item?id=49551096",
-      "points": 373,
-      "author": "halcdev",
-      "created_at": 1788448021,
-      "num_comments": 535,
-      "hn_url": "https://news.ycombinator.com/item?id=49551096"
-    },
-    {
-      "id": "49550614",
-      "title": "ChatGPT outage \u2013 Resolved",
-      "url": "https://chatgpt.com/",
-      "points": 361,
-      "author": "stacktrace",
-      "created_at": 1788446807,
-      "num_comments": 318,
-      "hn_url": "https://news.ycombinator.com/item?id=49550614"
-    },
-    {
-      "id": "49544762",
-      "title": "Go grandmaster Shin defeats AI KataGo with a two-stone handicap",
-      "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202607210007",
-      "points": 320,
-      "author": "gmays",
-      "created_at": 1788397882,
-      "num_comments": 116,
-      "hn_url": "https://news.ycombinator.com/item?id=49544762"
-    },
-    {
-      "id": "49548452",
-      "title": "Google Antigravity TOS: 3rd party usage can get Google account suspended",
-      "url": "https://twitter.com/GergelyOrosz/status/2095453567955968398",
-      "points": 317,
-      "author": "tosh",
-      "created_at": 1788433264,
-      "num_comments": 210,
-      "hn_url": "https://news.ycombinator.com/item?id=49548452"
-    },
-    {
-      "id": "49548952",
-      "title": "Nvidia to acquire Hugging Face",
-      "url": "https://www.cnbc.com/2026/09/03/nvidia-agrees-to-buy-hugging-face-for-almost-13-billion-ai-expansion.html",
-      "points": 313,
-      "author": "tosh",
-      "created_at": 1788437433,
-      "num_comments": 99,
-      "hn_url": "https://news.ycombinator.com/item?id=49548952"
-    },
-    {
-      "id": "49551760",
-      "title": "K2 Horizon: A connected fleet of six open models",
-      "url": "https://ifm.ai/blog/k2/",
-      "points": 303,
-      "author": "karimf",
-      "created_at": 1788449803,
-      "num_comments": 101,
-      "hn_url": "https://news.ycombinator.com/item?id=49551760"
-    },
-    {
-      "id": "49550375",
-      "title": "Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly",
-      "url": "https://babyloniantwins.com/blog/porting-a-1993-amiga-game-to-godot/",
-      "points": 300,
-      "author": "rabahs",
-      "created_at": 1788445698,
-      "num_comments": 97,
-      "hn_url": "https://news.ycombinator.com/item?id=49550375"
-    },
-    {
-      "id": "49554273",
-      "title": "OpenAI begins rolling out GPT-6 Astra",
-      "url": "https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html",
-      "points": 266,
-      "author": "maskil",
-      "created_at": 1788459502,
-      "num_comments": 246,
-      "hn_url": "https://news.ycombinator.com/item?id=49554273"
-    },
-    {
-      "id": "49552572",
-      "title": "Artificial beaver dams saw juvenile coho salmon survival rates go from 8% to 60%",
-      "url": "https://www.discoverwildlife.com/animal-facts/artificial-beaver-dams-california",
-      "points": 261,
-      "author": "speckx",
-      "created_at": 1788452493,
-      "num_comments": 83,
-      "hn_url": "https://news.ycombinator.com/item?id=49552572"
-    },
-    {
-      "id": "49550174",
-      "title": "Mom gets 6-month suspended sentence for letting 5-year-old walk to the pond",
-      "url": "https://reason.com/2026/09/02/virginia-mom-gets-6-month-suspended-jail-sentence-for-letting-5-year-old-walk-to-the-pond/",
-      "points": 259,
-      "author": "softwaredoug",
-      "created_at": 1788444739,
-      "num_comments": 264,
-      "hn_url": "https://news.ycombinator.com/item?id=49550174"
-    },
-    {
-      "id": "49549919",
-      "title": "New York Times and The Athletic workers demand company scrap Kalshi deal",
-      "url": "https://newsguild.org/new-york-times-and-the-athletic-workers-demand-company-scrap-kalshi-deal/",
-      "points": 256,
-      "author": "ChrisArchitect",
-      "created_at": 1788443504,
-      "num_comments": 203,
-      "hn_url": "https://news.ycombinator.com/item?id=49549919"
-    },
-    {
-      "id": "49557206",
-      "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
-      "url": "https://armature.tech/blog/which-tools-coding-agents-install",
-      "points": 225,
-      "author": "screm",
-      "created_at": 1788470434,
-      "num_comments": 104,
-      "hn_url": "https://news.ycombinator.com/item?id=49557206"
-    },
-    {
-      "id": "49555691",
-      "title": "OpenAI's GPT-6 Astra on ARC-AGI-3",
-      "url": "https://arcprize.org/blog/astra",
-      "points": 212,
-      "author": "vignesh_warar",
-      "created_at": 1788464700,
-      "num_comments": 126,
-      "hn_url": "https://news.ycombinator.com/item?id=49555691"
-    },
-    {
-      "id": "49549676",
-      "title": "Claude outage \u2013 Resolved",
-      "url": "https://status.claude.com/incidents/461yvfrzpwtt",
-      "points": 205,
-      "author": "__vivek",
-      "created_at": 1788442152,
-      "num_comments": 151,
-      "hn_url": "https://news.ycombinator.com/item?id=49549676"
-    },
-    {
       "id": "49563355",
       "title": "Discovery of a new OpenAI agent message board",
       "url": "https://collusion.wiki/",
@@ -17779,7 +17579,207 @@
       "created_at": 1796166556,
       "num_comments": 2,
       "hn_url": "https://news.ycombinator.com/item?id=50722372"
+    },
+    {
+      "id": "50730738",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "points": 1906,
+      "author": "intunderflow",
+      "created_at": 1796226747,
+      "num_comments": 926,
+      "hn_url": "https://news.ycombinator.com/item?id=50730738"
+    },
+    {
+      "id": "50728302",
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "points": 973,
+      "author": "baud147258",
+      "created_at": 1796215043,
+      "num_comments": 421,
+      "hn_url": "https://news.ycombinator.com/item?id=50728302"
+    },
+    {
+      "id": "50734452",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "points": 738,
+      "author": "jvdheyden",
+      "created_at": 1796239481,
+      "num_comments": 218,
+      "hn_url": "https://news.ycombinator.com/item?id=50734452"
+    },
+    {
+      "id": "50735572",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "points": 657,
+      "author": "jekude",
+      "created_at": 1796243334,
+      "num_comments": 417,
+      "hn_url": "https://news.ycombinator.com/item?id=50735572"
+    },
+    {
+      "id": "50736464",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "points": 627,
+      "author": "cpach",
+      "created_at": 1796246760,
+      "num_comments": 145,
+      "hn_url": "https://news.ycombinator.com/item?id=50736464"
+    },
+    {
+      "id": "50726701",
+      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "points": 571,
+      "author": "estebandalelr",
+      "created_at": 1796200883,
+      "num_comments": 114,
+      "hn_url": "https://news.ycombinator.com/item?id=50726701"
+    },
+    {
+      "id": "50729515",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "points": 475,
+      "author": "speckx",
+      "created_at": 1796222079,
+      "num_comments": 690,
+      "hn_url": "https://news.ycombinator.com/item?id=50729515"
+    },
+    {
+      "id": "50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "points": 449,
+      "author": "gmays",
+      "created_at": 1796176571,
+      "num_comments": 197,
+      "hn_url": "https://news.ycombinator.com/item?id=50724017"
+    },
+    {
+      "id": "50732864",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "points": 440,
+      "author": "vishnugupta",
+      "created_at": 1796234441,
+      "num_comments": 378,
+      "hn_url": "https://news.ycombinator.com/item?id=50732864"
+    },
+    {
+      "id": "50730556",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "points": 395,
+      "author": "jonbaer",
+      "created_at": 1796226111,
+      "num_comments": 1130,
+      "hn_url": "https://news.ycombinator.com/item?id=50730556"
+    },
+    {
+      "id": "50727922",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "points": 358,
+      "author": "adtovkat",
+      "created_at": 1796212333,
+      "num_comments": 277,
+      "hn_url": "https://news.ycombinator.com/item?id=50727922"
+    },
+    {
+      "id": "50724381",
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "points": 356,
+      "author": "hn-aarvin",
+      "created_at": 1796179806,
+      "num_comments": 111,
+      "hn_url": "https://news.ycombinator.com/item?id=50724381"
+    },
+    {
+      "id": "50723511",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "points": 332,
+      "author": "infosecau",
+      "created_at": 1796172741,
+      "num_comments": 252,
+      "hn_url": "https://news.ycombinator.com/item?id=50723511"
+    },
+    {
+      "id": "50732263",
+      "title": "Apple honors Warren Buffett on their homepage",
+      "url": "https://www.apple.com",
+      "points": 312,
+      "author": "joshfraser",
+      "created_at": 1796232077,
+      "num_comments": 126,
+      "hn_url": "https://news.ycombinator.com/item?id=50732263"
+    },
+    {
+      "id": "50724771",
+      "title": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "points": 301,
+      "author": "iaaan",
+      "created_at": 1796183399,
+      "num_comments": 49,
+      "hn_url": "https://news.ycombinator.com/item?id=50724771"
+    },
+    {
+      "id": "50723105",
+      "title": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "points": 286,
+      "author": "8organicbits",
+      "created_at": 1796170109,
+      "num_comments": 113,
+      "hn_url": "https://news.ycombinator.com/item?id=50723105"
+    },
+    {
+      "id": "50734745",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "points": 226,
+      "author": "pmontra",
+      "created_at": 1796240552,
+      "num_comments": 25,
+      "hn_url": "https://news.ycombinator.com/item?id=50734745"
+    },
+    {
+      "id": "50729675",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "points": 220,
+      "author": "ivorius",
+      "created_at": 1796222885,
+      "num_comments": 232,
+      "hn_url": "https://news.ycombinator.com/item?id=50729675"
+    },
+    {
+      "id": "50733552",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "points": 212,
+      "author": "gcmeplz",
+      "created_at": 1796236715,
+      "num_comments": 96,
+      "hn_url": "https://news.ycombinator.com/item?id=50733552"
+    },
+    {
+      "id": "50733624",
+      "title": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "points": 205,
+      "author": "Retro_Dev",
+      "created_at": 1796236941,
+      "num_comments": 50,
+      "hn_url": "https://news.ycombinator.com/item?id=50733624"
     }
   ],
-  "last_updated": "2026-12-02T01:01:19.967931+00:00"
+  "last_updated": "2026-12-03T06:05:18.320495+00:00"
 }
