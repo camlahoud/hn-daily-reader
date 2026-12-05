@@ -1,116 +1,6 @@
 {
   "posts": [
     {
-      "id": "49580369",
-      "title": "Private German rocket makes history, reaches orbit from European soil",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/isar-aerospace-second-launch-norway-andoya-spaceport-spectrum-rocket",
-      "points": 608,
-      "author": "bookmtn",
-      "created_at": 1788640298,
-      "num_comments": 320,
-      "hn_url": "https://news.ycombinator.com/item?id=49580369"
-    },
-    {
-      "id": "49578866",
-      "title": "The Real Luxuries In Life",
-      "url": "https://feld.com/archives/2026/09/the-real-luxuries-in-life/",
-      "points": 482,
-      "author": "tosh",
-      "created_at": 1788630376,
-      "num_comments": 226,
-      "hn_url": "https://news.ycombinator.com/item?id=49578866"
-    },
-    {
-      "id": "49581870",
-      "title": "Chrome again exempts Google from user site data settings",
-      "url": "https://lapcatsoftware.com/articles/2026/9/1.html",
-      "points": 407,
-      "author": "ExMachina73",
-      "created_at": 1788651587,
-      "num_comments": 60,
-      "hn_url": "https://news.ycombinator.com/item?id=49581870"
-    },
-    {
-      "id": "49578310",
-      "title": "Flock used >100 times to track veteran who recorded traffic stop",
-      "url": "https://reason.com/2026/09/02/wisconsin-cops-used-flock-over-100-times-to-track-a-navy-veteran-after-he-lawfully-recorded-a-traffic-stop/",
-      "points": 359,
-      "author": "bbatsell",
-      "created_at": 1788626893,
-      "num_comments": 188,
-      "hn_url": "https://news.ycombinator.com/item?id=49578310"
-    },
-    {
-      "id": "49580939",
-      "title": "The revolt of the reader",
-      "url": "https://bcantrill.dtrace.org/2026/09/05/the-revolt-of-the-reader/",
-      "points": 359,
-      "author": "chmaynard",
-      "created_at": 1788644269,
-      "num_comments": 149,
-      "hn_url": "https://news.ycombinator.com/item?id=49580939"
-    },
-    {
-      "id": "49576986",
-      "title": "How the Disaster of \"Forever Chemicals\" Was Kept Secret",
-      "url": "https://www.propublica.org/podcast/forever-chemicals-pfas-pfos-3m-secret-kris-hansen",
-      "points": 311,
-      "author": "stevenwoo",
-      "created_at": 1788619252,
-      "num_comments": 99,
-      "hn_url": "https://news.ycombinator.com/item?id=49576986"
-    },
-    {
-      "id": "49577975",
-      "title": "Wikimedia Foundation Workers Overwhelmingly Vote to Form Union with CWA",
-      "url": "https://wikiworkersunited.org/announcements/2026-09-04-us-wikimedia-foundation-workers-overwhelmingly-vote-to-form-union-with-cwa/",
-      "points": 280,
-      "author": "robin_reala",
-      "created_at": 1788624837,
-      "num_comments": 148,
-      "hn_url": "https://news.ycombinator.com/item?id=49577975"
-    },
-    {
-      "id": "49580164",
-      "title": "LLMs as a Cognitive Virus",
-      "url": "https://arxiv.org/abs/2609.03344",
-      "points": 272,
-      "author": "canjobear",
-      "created_at": 1788638555,
-      "num_comments": 198,
-      "hn_url": "https://news.ycombinator.com/item?id=49580164"
-    },
-    {
-      "id": "49578280",
-      "title": "Learn Programming with OCaml",
-      "url": "https://usr.lmf.cnrs.fr/lpo/",
-      "points": 255,
-      "author": "elvis70",
-      "created_at": 1788626702,
-      "num_comments": 94,
-      "hn_url": "https://news.ycombinator.com/item?id=49578280"
-    },
-    {
-      "id": "49580778",
-      "title": "South African diamond mines are closing due to weak sales and lab-grown stones",
-      "url": "https://www.wsj.com/business/diamond-mines-are-closing-and-south-africans-have-few-alternatives-fa3b8cbf",
-      "points": 156,
-      "author": "bookofjoe",
-      "created_at": 1788643020,
-      "num_comments": 134,
-      "hn_url": "https://news.ycombinator.com/item?id=49580778"
-    },
-    {
-      "id": "49586171",
-      "title": "QBittorrent breaks out of sandbox to commit crimes",
-      "url": "https://beige.party/@intransitivelie/117057396732763183",
-      "points": 1277,
-      "author": "mraniki",
-      "created_at": 1788699761,
-      "num_comments": 277,
-      "hn_url": "https://news.ycombinator.com/item?id=49586171"
-    },
-    {
       "id": "49588988",
       "title": "Nitter and XCancel resume service after legal advice",
       "url": "https://github.com/zedeus/nitter/commit/1428b4c2b4246f92a7e5b2673438e5fb39fcc4a3",
@@ -121,56 +11,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49588988"
     },
     {
-      "id": "49585644",
-      "title": "Your intellectual fly is open when you use an LLM to author a post (2025)",
-      "url": "https://bcantrill.dtrace.org/2025/12/05/your-intellectual-fly-is-open/",
-      "points": 658,
-      "author": "cyb0rg0",
-      "created_at": 1788695803,
-      "num_comments": 409,
-      "hn_url": "https://news.ycombinator.com/item?id=49585644"
-    },
-    {
-      "id": "49582000",
-      "title": "Cloud in a Bottle: making self-hosting accessible to everyone",
-      "url": "https://cloudinabottle.org/blog/launch-post",
-      "points": 621,
-      "author": "zplizzi",
-      "created_at": 1788653009,
-      "num_comments": 306,
-      "hn_url": "https://news.ycombinator.com/item?id=49582000"
-    },
-    {
-      "id": "49584083",
-      "title": "Isar Aerospace reaches orbit and deploys payloads on second flight",
-      "url": "https://isaraerospace.com/press/history-for-european-spaceflight-isar-aerospace-reaches-orbit-and-deploys-payloads-on-second-flight",
-      "points": 589,
-      "author": "mpweiher",
-      "created_at": 1788679266,
-      "num_comments": 186,
-      "hn_url": "https://news.ycombinator.com/item?id=49584083"
-    },
-    {
-      "id": "49586898",
-      "title": "A/I shuts down",
-      "url": "https://keepitfree.ai/announcements/a/i-shuts-down-stay-human/",
-      "points": 587,
-      "author": "captainmuon",
-      "created_at": 1788705274,
-      "num_comments": 484,
-      "hn_url": "https://news.ycombinator.com/item?id=49586898"
-    },
-    {
-      "id": "49586698",
-      "title": "Asahi Linux on M3",
-      "url": "https://asahilinux.org/2026/09/m2-episode-1/",
-      "points": 497,
-      "author": "mdp2021",
-      "created_at": 1788703739,
-      "num_comments": 303,
-      "hn_url": "https://news.ycombinator.com/item?id=49586698"
-    },
-    {
       "id": "49588080",
       "title": "An Alien Mind",
       "url": "https://openai.com/index/an-alien-mind/",
@@ -179,16 +19,6 @@
       "created_at": 1788712025,
       "num_comments": 377,
       "hn_url": "https://news.ycombinator.com/item?id=49588080"
-    },
-    {
-      "id": "49585627",
-      "title": "Doomscrolling ourselves to death",
-      "url": "https://www.edwest.co.uk/p/doomscrolling-ourselves-to-death",
-      "points": 396,
-      "author": "shubhamjain",
-      "created_at": 1788695620,
-      "num_comments": 294,
-      "hn_url": "https://news.ycombinator.com/item?id=49585627"
     },
     {
       "id": "49590512",
@@ -231,26 +61,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49591876"
     },
     {
-      "id": "49582582",
-      "title": "GPT-6 Astra on robot arms",
-      "url": "https://openai.robocurve.org/gpt-6-astra/",
-      "points": 234,
-      "author": "Anon84",
-      "created_at": 1788659565,
-      "num_comments": 186,
-      "hn_url": "https://news.ycombinator.com/item?id=49582582"
-    },
-    {
-      "id": "49584637",
-      "title": "You Don't Have a Right to Safe Drinking Water, US Court Rules",
-      "url": "https://www.motherjones.com/politics/2026/09/drinking-water-mississippi-lawsuit/",
-      "points": 223,
-      "author": "vrganj",
-      "created_at": 1788686062,
-      "num_comments": 174,
-      "hn_url": "https://news.ycombinator.com/item?id=49584637"
-    },
-    {
       "id": "49587217",
       "title": "Research acceleration: The view inside OpenAI",
       "url": "https://openai.com/index/research-acceleration-view-inside-openai",
@@ -269,36 +79,6 @@
       "created_at": 1788722830,
       "num_comments": 132,
       "hn_url": "https://news.ycombinator.com/item?id=49589914"
-    },
-    {
-      "id": "49587128",
-      "title": "How I feel about AI",
-      "url": "https://beza1e1.tuxen.de/ai_feelings.html",
-      "points": 158,
-      "author": "qznc",
-      "created_at": 1788706819,
-      "num_comments": 253,
-      "hn_url": "https://news.ycombinator.com/item?id=49587128"
-    },
-    {
-      "id": "49582656",
-      "title": "AI, Tools and Transformation",
-      "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
-      "points": 152,
-      "author": "firexcy",
-      "created_at": 1788660766,
-      "num_comments": 70,
-      "hn_url": "https://news.ycombinator.com/item?id=49582656"
-    },
-    {
-      "id": "49585161",
-      "title": "I changed my license",
-      "url": "https://bergie.iki.fi/blog/eupl/",
-      "points": 150,
-      "author": "jllyhill",
-      "created_at": 1788691184,
-      "num_comments": 180,
-      "hn_url": "https://news.ycombinator.com/item?id=49585161"
     },
     {
       "id": "49594878",
@@ -17679,7 +17459,207 @@
       "created_at": 1796331527,
       "num_comments": 230,
       "hn_url": "https://news.ycombinator.com/item?id=50752383"
+    },
+    {
+      "id": "50755448",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "points": 996,
+      "author": "Philpax",
+      "created_at": 1796350332,
+      "num_comments": 244,
+      "hn_url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+      "id": "50762585",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "points": 953,
+      "author": "cbeuw",
+      "created_at": 1796400011,
+      "num_comments": 639,
+      "hn_url": "https://news.ycombinator.com/item?id=50762585"
+    },
+    {
+      "id": "50754860",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "points": 855,
+      "author": "James_Stryker_D",
+      "created_at": 1796345748,
+      "num_comments": 472,
+      "hn_url": "https://news.ycombinator.com/item?id=50754860"
+    },
+    {
+      "id": "50759957",
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "points": 695,
+      "author": "DeepLogin",
+      "created_at": 1796387872,
+      "num_comments": 283,
+      "hn_url": "https://news.ycombinator.com/item?id=50759957"
+    },
+    {
+      "id": "50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "points": 630,
+      "author": "theanonymousone",
+      "created_at": 1796369084,
+      "num_comments": 420,
+      "hn_url": "https://news.ycombinator.com/item?id=50757517"
+    },
+    {
+      "id": "50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "points": 605,
+      "author": "sheep1165",
+      "created_at": 1796391338,
+      "num_comments": 341,
+      "hn_url": "https://news.ycombinator.com/item?id=50760520"
+    },
+    {
+      "id": "50761388",
+      "title": "Richest 0.01% of Americans now hold more than in 1929",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "points": 579,
+      "author": "afavour",
+      "created_at": 1796395043,
+      "num_comments": 442,
+      "hn_url": "https://news.ycombinator.com/item?id=50761388"
+    },
+    {
+      "id": "50762368",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "points": 570,
+      "author": "kls0e",
+      "created_at": 1796399069,
+      "num_comments": 190,
+      "hn_url": "https://news.ycombinator.com/item?id=50762368"
+    },
+    {
+      "id": "50764235",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "points": 547,
+      "author": "rachelshu",
+      "created_at": 1796406534,
+      "num_comments": 397,
+      "hn_url": "https://news.ycombinator.com/item?id=50764235"
+    },
+    {
+      "id": "50756729",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "points": 515,
+      "author": "arwt",
+      "created_at": 1796361416,
+      "num_comments": 281,
+      "hn_url": "https://news.ycombinator.com/item?id=50756729"
+    },
+    {
+      "id": "50767100",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "points": 480,
+      "author": "arto",
+      "created_at": 1796419529,
+      "num_comments": 212,
+      "hn_url": "https://news.ycombinator.com/item?id=50767100"
+    },
+    {
+      "id": "50757548",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "points": 479,
+      "author": "tornikeo",
+      "created_at": 1796369358,
+      "num_comments": 270,
+      "hn_url": "https://news.ycombinator.com/item?id=50757548"
+    },
+    {
+      "id": "50764475",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "points": 385,
+      "author": "speckx",
+      "created_at": 1796407399,
+      "num_comments": 227,
+      "hn_url": "https://news.ycombinator.com/item?id=50764475"
+    },
+    {
+      "id": "50756365",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "points": 364,
+      "author": "ryan_j_naughton",
+      "created_at": 1796357652,
+      "num_comments": 339,
+      "hn_url": "https://news.ycombinator.com/item?id=50756365"
+    },
+    {
+      "id": "50758376",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "points": 361,
+      "author": "hannob",
+      "created_at": 1796375731,
+      "num_comments": 77,
+      "hn_url": "https://news.ycombinator.com/item?id=50758376"
+    },
+    {
+      "id": "50760374",
+      "title": "Why aren't we working less?",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "points": 358,
+      "author": "tdermendjiev",
+      "created_at": 1796390518,
+      "num_comments": 502,
+      "hn_url": "https://news.ycombinator.com/item?id=50760374"
+    },
+    {
+      "id": "50758542",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "points": 347,
+      "author": "ingve",
+      "created_at": 1796376853,
+      "num_comments": 154,
+      "hn_url": "https://news.ycombinator.com/item?id=50758542"
+    },
+    {
+      "id": "50762554",
+      "title": "HN Jobs Trends",
+      "url": "https://hnjobs.mathieularose.com/",
+      "points": 339,
+      "author": "rzk",
+      "created_at": 1796399877,
+      "num_comments": 184,
+      "hn_url": "https://news.ycombinator.com/item?id=50762554"
+    },
+    {
+      "id": "50759568",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "points": 331,
+      "author": "owenthejumper",
+      "created_at": 1796385020,
+      "num_comments": 169,
+      "hn_url": "https://news.ycombinator.com/item?id=50759568"
+    },
+    {
+      "id": "50762625",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "points": 331,
+      "author": "deyvium",
+      "created_at": 1796400199,
+      "num_comments": 146,
+      "hn_url": "https://news.ycombinator.com/item?id=50762625"
     }
   ],
-  "last_updated": "2026-12-04T14:14:36.878668+00:00"
+  "last_updated": "2026-12-05T15:06:41.296475+00:00"
 }
