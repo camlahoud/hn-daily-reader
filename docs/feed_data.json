@@ -1,136 +1,6 @@
 {
   "posts": [
     {
-      "id": "49588988",
-      "title": "Nitter and XCancel resume service after legal advice",
-      "url": "https://github.com/zedeus/nitter/commit/1428b4c2b4246f92a7e5b2673438e5fb39fcc4a3",
-      "points": 765,
-      "author": "zImPatrick",
-      "created_at": 1788716987,
-      "num_comments": 336,
-      "hn_url": "https://news.ycombinator.com/item?id=49588988"
-    },
-    {
-      "id": "49588080",
-      "title": "An Alien Mind",
-      "url": "https://openai.com/index/an-alien-mind/",
-      "points": 419,
-      "author": "tosh",
-      "created_at": 1788712025,
-      "num_comments": 377,
-      "hn_url": "https://news.ycombinator.com/item?id=49588080"
-    },
-    {
-      "id": "49590512",
-      "title": "GrapheneOS Overhauled Default Apps and Secure Clipboard",
-      "url": "https://grapheneos.social/@GrapheneOS/117225539756835649",
-      "points": 306,
-      "author": "Cider9986",
-      "created_at": 1788726240,
-      "num_comments": 216,
-      "hn_url": "https://news.ycombinator.com/item?id=49590512"
-    },
-    {
-      "id": "49590611",
-      "title": "It took a year to ship WebAssembly in Anubis",
-      "url": "https://anubis.techaro.lol/blog/2026/anubis-wasm/",
-      "points": 285,
-      "author": "xena",
-      "created_at": 1788726758,
-      "num_comments": 136,
-      "hn_url": "https://news.ycombinator.com/item?id=49590611"
-    },
-    {
-      "id": "49589003",
-      "title": "Following legal advice, the Nitter project will continue",
-      "url": "https://github.com/zedeus/nitter",
-      "points": 266,
-      "author": "Cider9986",
-      "created_at": 1788717083,
-      "num_comments": 1,
-      "hn_url": "https://news.ycombinator.com/item?id=49589003"
-    },
-    {
-      "id": "49591876",
-      "title": "Making a Python interpreter in 1024 bytes",
-      "url": "https://austinhenley.com/blog/python1024.html",
-      "points": 243,
-      "author": "azhenley",
-      "created_at": 1788736448,
-      "num_comments": 86,
-      "hn_url": "https://news.ycombinator.com/item?id=49591876"
-    },
-    {
-      "id": "49587217",
-      "title": "Research acceleration: The view inside OpenAI",
-      "url": "https://openai.com/index/research-acceleration-view-inside-openai",
-      "points": 184,
-      "author": "iamsyr",
-      "created_at": 1788707324,
-      "num_comments": 132,
-      "hn_url": "https://news.ycombinator.com/item?id=49587217"
-    },
-    {
-      "id": "49589914",
-      "title": "Ask HN: How do you manage skills files?",
-      "url": "https://news.ycombinator.com/item?id=49589914",
-      "points": 159,
-      "author": "imadtaieber",
-      "created_at": 1788722830,
-      "num_comments": 132,
-      "hn_url": "https://news.ycombinator.com/item?id=49589914"
-    },
-    {
-      "id": "49594878",
-      "title": "LG smart TVs caught logging audio with screen off and snooping on local devices",
-      "url": "https://www.notebookcheck.net/LG-smart-TVs-caught-logging-audio-with-screen-off-and-snooping-on-local-devices.1391214.0.html",
-      "points": 1139,
-      "author": "chris_overseas",
-      "created_at": 1788764600,
-      "num_comments": 3,
-      "hn_url": "https://news.ycombinator.com/item?id=49594878"
-    },
-    {
-      "id": "49593563",
-      "title": "Keep Our Servers Running",
-      "url": "https://blog.archive.org/2026/09/01/keep-our-servers-running-your-recurring-donation-goes-3x-this-september/",
-      "points": 991,
-      "author": "sonicrocketman",
-      "created_at": 1788751791,
-      "num_comments": 257,
-      "hn_url": "https://news.ycombinator.com/item?id=49593563"
-    },
-    {
-      "id": "49592375",
-      "title": "216M Spy TVs \u2013 The LG Smart TV Problem [video]",
-      "url": "https://www.youtube.com/watch?v=6IFVTcM28KA",
-      "points": 770,
-      "author": "treve",
-      "created_at": 1788740524,
-      "num_comments": 915,
-      "hn_url": "https://news.ycombinator.com/item?id=49592375"
-    },
-    {
-      "id": "49597907",
-      "title": "De-Brainrot Vacations",
-      "url": "https://devz.cl/posts/i-spent-my-vacations-de-brainrotting/",
-      "points": 486,
-      "author": "DanielVZ",
-      "created_at": 1788786048,
-      "num_comments": 196,
-      "hn_url": "https://news.ycombinator.com/item?id=49597907"
-    },
-    {
-      "id": "49598291",
-      "title": "bzip3",
-      "url": "https://github.com/iczelia/bzip3",
-      "points": 408,
-      "author": "tosh",
-      "created_at": 1788788113,
-      "num_comments": 117,
-      "hn_url": "https://news.ycombinator.com/item?id=49598291"
-    },
-    {
       "id": "49599481",
       "title": "Bill Gates tries to install MovieMaker (2003)",
       "url": "https://www.techemails.com/p/bill-gates-tries-to-install-movie-maker",
@@ -139,26 +9,6 @@
       "created_at": 1788794823,
       "num_comments": 268,
       "hn_url": "https://news.ycombinator.com/item?id=49599481"
-    },
-    {
-      "id": "49594251",
-      "title": "Switzerland's Federal Government Is Replacing Microsoft on 3k Computers",
-      "url": "https://itsfoss.com/news/switzerland-replace-microssoft-pilot/",
-      "points": 348,
-      "author": "ivell",
-      "created_at": 1788759205,
-      "num_comments": 277,
-      "hn_url": "https://news.ycombinator.com/item?id=49594251"
-    },
-    {
-      "id": "49596119",
-      "title": "'You Can See Everything' Review: Nathan Fielder's Doc About Elizabeth Holmes",
-      "url": "https://variety.com/2026/film/reviews/nathan-fielder-surprise-film-telluride-elizabeth-holmes-1236853513/",
-      "points": 310,
-      "author": "cianmm",
-      "created_at": 1788773619,
-      "num_comments": 271,
-      "hn_url": "https://news.ycombinator.com/item?id=49596119"
     },
     {
       "id": "49601655",
@@ -171,26 +21,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49601655"
     },
     {
-      "id": "49597189",
-      "title": "Smartphone makers don't bother to comply with EU repairability requirements",
-      "url": "https://www.theregister.com/personal-tech/2026/09/07/smartphone-makers-dont-bother-to-comply-with-eu-repairability-requirements/5294532",
-      "points": 291,
-      "author": "mdp2021",
-      "created_at": 1788781597,
-      "num_comments": 193,
-      "hn_url": "https://news.ycombinator.com/item?id=49597189"
-    },
-    {
-      "id": "49596055",
-      "title": "Caltech Mathathon \u2013 first hackathon ever devoted to research level mathematics",
-      "url": "https://mathathonchallenge.com/index.html",
-      "points": 259,
-      "author": "astroanax",
-      "created_at": 1788773213,
-      "num_comments": 92,
-      "hn_url": "https://news.ycombinator.com/item?id=49596055"
-    },
-    {
       "id": "49604150",
       "title": "TALA Is Open-Source",
       "url": "https://d2lang.com/blog/tala-is-open-source/",
@@ -201,26 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49604150"
     },
     {
-      "id": "49597895",
-      "title": "Splash-free urinals (2025)",
-      "url": "https://academic.oup.com/pnasnexus/article/4/4/pgaf087/8098745?login=false",
-      "points": 225,
-      "author": "u1hcw9nx",
-      "created_at": 1788785937,
-      "num_comments": 125,
-      "hn_url": "https://news.ycombinator.com/item?id=49597895"
-    },
-    {
-      "id": "49596629",
-      "title": "Tiny $70 Xteink X3 e-reader",
-      "url": "https://www.theatlantic.com/technology/2026/09/xteink-e-reader-best-technology-years/688539/",
-      "points": 204,
-      "author": "samizdis",
-      "created_at": 1788777689,
-      "num_comments": 203,
-      "hn_url": "https://news.ycombinator.com/item?id=49596629"
-    },
-    {
       "id": "49602699",
       "title": "Leaving VMware just got harder after Broadcom pulled VDDK downloads",
       "url": "https://www.virtualizationhowto.com/2026/09/leaving-vmware-just-got-harder-after-broadcom-pulled-vddk-downloads/",
@@ -229,36 +39,6 @@
       "created_at": 1788813175,
       "num_comments": 83,
       "hn_url": "https://news.ycombinator.com/item?id=49602699"
-    },
-    {
-      "id": "49595865",
-      "title": "Live map of public transport in Belgium",
-      "url": "https://openbaarvervoerbelgie.be/",
-      "points": 193,
-      "author": "coinfused",
-      "created_at": 1788771767,
-      "num_comments": 78,
-      "hn_url": "https://news.ycombinator.com/item?id=49595865"
-    },
-    {
-      "id": "49595360",
-      "title": "Programming is Art",
-      "url": "https://orchidfiles.com/programming-is-art/",
-      "points": 188,
-      "author": "theorchid",
-      "created_at": 1788768300,
-      "num_comments": 190,
-      "hn_url": "https://news.ycombinator.com/item?id=49595360"
-    },
-    {
-      "id": "49593971",
-      "title": "TiVo to charge money for skipping commercials in your own recordings",
-      "url": "https://cordcuttersnews.com/tivo-plans-to-end-free-automatic-commercial-skipping-in-november-tests-paid-premium-replacement-service/",
-      "points": 177,
-      "author": "dmitrygr",
-      "created_at": 1788756061,
-      "num_comments": 103,
-      "hn_url": "https://news.ycombinator.com/item?id=49593971"
     },
     {
       "id": "49602582",
@@ -17659,7 +17439,207 @@
       "created_at": 1796400199,
       "num_comments": 146,
       "hn_url": "https://news.ycombinator.com/item?id=50762625"
+    },
+    {
+      "id": "50772169",
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "points": 1193,
+      "author": "tornikeo",
+      "created_at": 1796467313,
+      "num_comments": 484,
+      "hn_url": "https://news.ycombinator.com/item?id=50772169"
+    },
+    {
+      "id": "50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "points": 1170,
+      "author": "aghuang",
+      "created_at": 1796491351,
+      "num_comments": 777,
+      "hn_url": "https://news.ycombinator.com/item?id=50775641"
+    },
+    {
+      "id": "50770970",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "points": 848,
+      "author": "DeepLogin",
+      "created_at": 1796453059,
+      "num_comments": 458,
+      "hn_url": "https://news.ycombinator.com/item?id=50770970"
+    },
+    {
+      "id": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "points": 805,
+      "author": "maplet",
+      "created_at": 1796430762,
+      "num_comments": 421,
+      "hn_url": "https://news.ycombinator.com/item?id=50768834"
+    },
+    {
+      "id": "50771319",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "points": 688,
+      "author": "DeepLogin",
+      "created_at": 1796457658,
+      "num_comments": 396,
+      "hn_url": "https://news.ycombinator.com/item?id=50771319"
+    },
+    {
+      "id": "50772977",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "points": 612,
+      "author": "throw0101d",
+      "created_at": 1796475067,
+      "num_comments": 321,
+      "hn_url": "https://news.ycombinator.com/item?id=50772977"
+    },
+    {
+      "id": "50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "points": 452,
+      "author": "doener",
+      "created_at": 1796485116,
+      "num_comments": 152,
+      "hn_url": "https://news.ycombinator.com/item?id=50774578"
+    },
+    {
+      "id": "50770612",
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "points": 412,
+      "author": "jhack",
+      "created_at": 1796448580,
+      "num_comments": 196,
+      "hn_url": "https://news.ycombinator.com/item?id=50770612"
+    },
+    {
+      "id": "50778049",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "points": 388,
+      "author": "starkparker",
+      "created_at": 1796506311,
+      "num_comments": 91,
+      "hn_url": "https://news.ycombinator.com/item?id=50778049"
+    },
+    {
+      "id": "50777628",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "points": 379,
+      "author": "eatitraw",
+      "created_at": 1796503381,
+      "num_comments": 258,
+      "hn_url": "https://news.ycombinator.com/item?id=50777628"
+    },
+    {
+      "id": "50775795",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "points": 372,
+      "author": "int08h",
+      "created_at": 1796492241,
+      "num_comments": 202,
+      "hn_url": "https://news.ycombinator.com/item?id=50775795"
+    },
+    {
+      "id": "50776982",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "points": 354,
+      "author": "brazukadev",
+      "created_at": 1796499007,
+      "num_comments": 291,
+      "hn_url": "https://news.ycombinator.com/item?id=50776982"
+    },
+    {
+      "id": "50778105",
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "points": 324,
+      "author": "DeepLogin",
+      "created_at": 1796506639,
+      "num_comments": 115,
+      "hn_url": "https://news.ycombinator.com/item?id=50778105"
+    },
+    {
+      "id": "50769052",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "points": 275,
+      "author": "lukaspetersson",
+      "created_at": 1796432570,
+      "num_comments": 190,
+      "hn_url": "https://news.ycombinator.com/item?id=50769052"
+    },
+    {
+      "id": "50778976",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "points": 268,
+      "author": "oleksg",
+      "created_at": 1796512383,
+      "num_comments": 100,
+      "hn_url": "https://news.ycombinator.com/item?id=50778976"
+    },
+    {
+      "id": "50773224",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "points": 260,
+      "author": "ksec",
+      "created_at": 1796476795,
+      "num_comments": 247,
+      "hn_url": "https://news.ycombinator.com/item?id=50773224"
+    },
+    {
+      "id": "50773516",
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "points": 257,
+      "author": "thunderbong",
+      "created_at": 1796478589,
+      "num_comments": 78,
+      "hn_url": "https://news.ycombinator.com/item?id=50773516"
+    },
+    {
+      "id": "50769342",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "points": 254,
+      "author": "xhevahir",
+      "created_at": 1796435773,
+      "num_comments": 160,
+      "hn_url": "https://news.ycombinator.com/item?id=50769342"
+    },
+    {
+      "id": "50770393",
+      "title": "BetterSPICE is a free SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "points": 248,
+      "author": "zdw",
+      "created_at": 1796446369,
+      "num_comments": 100,
+      "hn_url": "https://news.ycombinator.com/item?id=50770393"
+    },
+    {
+      "id": "50772179",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "points": 241,
+      "author": "siguiriya",
+      "created_at": 1796467398,
+      "num_comments": 114,
+      "hn_url": "https://news.ycombinator.com/item?id=50772179"
     }
   ],
-  "last_updated": "2026-12-05T15:06:41.296475+00:00"
+  "last_updated": "2026-12-06T15:06:45.454052+00:00"
 }
