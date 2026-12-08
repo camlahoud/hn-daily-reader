@@ -1,46 +1,6 @@
 {
   "posts": [
     {
-      "id": "49615537",
-      "title": "Muse \u2013 Meta\u2019s personal AI agent",
-      "url": "https://ai.meta.com/muse/",
-      "points": 523,
-      "author": "yks",
-      "created_at": 1788895500,
-      "num_comments": 561,
-      "hn_url": "https://news.ycombinator.com/item?id=49615537"
-    },
-    {
-      "id": "49616968",
-      "title": "Tao: Open math problems being non-renewably mined by AI",
-      "url": "https://mathstodon.xyz/@tao/117237320796901560",
-      "points": 374,
-      "author": "_alternator_",
-      "created_at": 1788901252,
-      "num_comments": 326,
-      "hn_url": "https://news.ycombinator.com/item?id=49616968"
-    },
-    {
-      "id": "49614720",
-      "title": "ChatGPT Images 2.5",
-      "url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
-      "points": 345,
-      "author": "vertigoruntime",
-      "created_at": 1788892671,
-      "num_comments": 421,
-      "hn_url": "https://news.ycombinator.com/item?id=49614720"
-    },
-    {
-      "id": "49617255",
-      "title": "How to build a printer",
-      "url": "https://nishantjosh.dev/blogs/how-to-build-a-fking-printer/",
-      "points": 344,
-      "author": "cat-whisperer",
-      "created_at": 1788902531,
-      "num_comments": 72,
-      "hn_url": "https://news.ycombinator.com/item?id=49617255"
-    },
-    {
       "id": "49630931",
       "title": "iPhone Duo",
       "url": "https://www.apple.com/iphone-duo/",
@@ -49,46 +9,6 @@
       "created_at": 1788977743,
       "num_comments": 2136,
       "hn_url": "https://news.ycombinator.com/item?id=49630931"
-    },
-    {
-      "id": "49623754",
-      "title": "Claude, change the \u201cAdd to Cart\u201d button to blue",
-      "url": "https://opusfived.dev/",
-      "points": 1118,
-      "author": "matthieu_bl",
-      "created_at": 1788946786,
-      "num_comments": 435,
-      "hn_url": "https://news.ycombinator.com/item?id=49623754"
-    },
-    {
-      "id": "49626190",
-      "title": "Shopify acquires Tailwind",
-      "url": "https://tailwindcss.com/blog/tailwind-is-joining-shopify",
-      "points": 1043,
-      "author": "EdwinHoksberg",
-      "created_at": 1788960431,
-      "num_comments": 399,
-      "hn_url": "https://news.ycombinator.com/item?id=49626190"
-    },
-    {
-      "id": "49619227",
-      "title": "I resigned from Anthropic today",
-      "url": "https://twitter.com/hilbertspaess/status/2097476196791709843#m",
-      "points": 705,
-      "author": "yurivish",
-      "created_at": 1788914440,
-      "num_comments": 984,
-      "hn_url": "https://news.ycombinator.com/item?id=49619227"
-    },
-    {
-      "id": "49624394",
-      "title": "Flock Wants a Closely Surveilled World with No Exit",
-      "url": "https://www.newyorker.com/culture/infinite-scroll/flock-wants-a-closely-surveilled-world-with-no-exit",
-      "points": 560,
-      "author": "pseudolus",
-      "created_at": 1788951258,
-      "num_comments": 534,
-      "hn_url": "https://news.ycombinator.com/item?id=49624394"
     },
     {
       "id": "49630253",
@@ -101,76 +21,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49630253"
     },
     {
-      "id": "49624823",
-      "title": "Desert Ant Labs: local, fast models that run on device",
-      "url": "https://desertant.com/blog/introducing-desert-ant-labs/",
-      "points": 449,
-      "author": "willwhitedc",
-      "created_at": 1788953986,
-      "num_comments": 96,
-      "hn_url": "https://news.ycombinator.com/item?id=49624823"
-    },
-    {
-      "id": "49627370",
-      "title": "GPT-6 Astra, looped transformers, and hidden reasoning",
-      "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-      "points": 436,
-      "author": "ModelForge",
-      "created_at": 1788964667,
-      "num_comments": 142,
-      "hn_url": "https://news.ycombinator.com/item?id=49627370"
-    },
-    {
-      "id": "49624856",
-      "title": "How I advertise malicious software on Google Ads",
-      "url": "https://xlii.space/eng/malicious-software-on-google-ads/",
-      "points": 411,
-      "author": "xlii",
-      "created_at": 1788954201,
-      "num_comments": 247,
-      "hn_url": "https://news.ycombinator.com/item?id=49624856"
-    },
-    {
-      "id": "49624603",
-      "title": "DeepSeek launching v4.1 flash cheaper and more capable than v4 pro",
-      "url": "https://news.ycombinator.com/item?id=49624603",
-      "points": 410,
-      "author": "nickweb",
-      "created_at": 1788952766,
-      "num_comments": 214,
-      "hn_url": "https://news.ycombinator.com/item?id=49624603"
-    },
-    {
-      "id": "49628493",
-      "title": "No Man's Sky Cosmos",
-      "url": "https://www.nomanssky.com/cosmos-update/",
-      "points": 392,
-      "author": "Limb",
-      "created_at": 1788968862,
-      "num_comments": 402,
-      "hn_url": "https://news.ycombinator.com/item?id=49628493"
-    },
-    {
-      "id": "49630151",
-      "title": "iPhone 18 Pro and iPhone 18 Pro Max",
-      "url": "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
-      "points": 366,
-      "author": "meetpateltech",
-      "created_at": 1788975200,
-      "num_comments": 399,
-      "hn_url": "https://news.ycombinator.com/item?id=49630151"
-    },
-    {
-      "id": "49629886",
-      "title": "Growing proof that autonomous cars save lives",
-      "url": "https://spectrum.ieee.org/are-self-driving-cars-safe",
-      "points": 350,
-      "author": "bookofjoe",
-      "created_at": 1788974099,
-      "num_comments": 608,
-      "hn_url": "https://news.ycombinator.com/item?id=49629886"
-    },
-    {
       "id": "49630964",
       "title": "iPhone Duo",
       "url": "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
@@ -179,26 +29,6 @@
       "created_at": 1788977826,
       "num_comments": 6,
       "hn_url": "https://news.ycombinator.com/item?id=49630964"
-    },
-    {
-      "id": "49622042",
-      "title": "Copyright does more harm than good and should be abolished",
-      "url": "https://grapheneos.social/@GrapheneOS/117231186011306184",
-      "points": 304,
-      "author": "Cider9986",
-      "created_at": 1788935488,
-      "num_comments": 314,
-      "hn_url": "https://news.ycombinator.com/item?id=49622042"
-    },
-    {
-      "id": "49628704",
-      "title": "Anthropic Is Building a Predictive Surveillance System to Monitor Activists",
-      "url": "https://prospect.org/2026/09/09/anthropic-artificial-intelligence-surveillance-system-monitor-activists/",
-      "points": 292,
-      "author": "dn2k",
-      "created_at": 1788969701,
-      "num_comments": 165,
-      "hn_url": "https://news.ycombinator.com/item?id=49628704"
     },
     {
       "id": "49636283",
@@ -219,26 +49,6 @@
       "created_at": 1788976577,
       "num_comments": 322,
       "hn_url": "https://news.ycombinator.com/item?id=49630566"
-    },
-    {
-      "id": "49621697",
-      "title": "The Navier\u2013Stokes Millennium Prize Problem",
-      "url": "https://simonwillison.net/2026/Sep/8/on-navier-stokes/",
-      "points": 225,
-      "author": "tosh",
-      "created_at": 1788933339,
-      "num_comments": 234,
-      "hn_url": "https://news.ycombinator.com/item?id=49621697"
-    },
-    {
-      "id": "49621751",
-      "title": "\u201cTweet\u201d and the bird logo apparently enter the public domain",
-      "url": "https://blog.ericgoldman.org/archives/2026/09/tweet-and-the-bird-logo-apparently-enter-the-public-domain-but-x-maintains-its-grip-on-the-twitter-mark-for-now-x-v-project-bluebird.htm",
-      "points": 221,
-      "author": "progval",
-      "created_at": 1788933727,
-      "num_comments": 127,
-      "hn_url": "https://news.ycombinator.com/item?id=49621751"
     },
     {
       "id": "49643982",
@@ -17619,7 +17429,207 @@
       "created_at": 1796600732,
       "num_comments": 109,
       "hn_url": "https://news.ycombinator.com/item?id=50789142"
+    },
+    {
+      "id": "50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "points": 1223,
+      "author": "susam",
+      "created_at": 1796669169,
+      "num_comments": 147,
+      "hn_url": "https://news.ycombinator.com/item?id=50798828"
+    },
+    {
+      "id": "50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "points": 930,
+      "author": "dylanhouli",
+      "created_at": 1796665056,
+      "num_comments": 809,
+      "hn_url": "https://news.ycombinator.com/item?id=50797973"
+    },
+    {
+      "id": "50795676",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "points": 758,
+      "author": "harmoni-pet",
+      "created_at": 1796653935,
+      "num_comments": 159,
+      "hn_url": "https://news.ycombinator.com/item?id=50795676"
+    },
+    {
+      "id": "50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "points": 729,
+      "author": "acossta",
+      "created_at": 1796677586,
+      "num_comments": 167,
+      "hn_url": "https://news.ycombinator.com/item?id=50800677"
+    },
+    {
+      "id": "50790743",
+      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "points": 712,
+      "author": "FiderHi",
+      "created_at": 1796614888,
+      "num_comments": 152,
+      "hn_url": "https://news.ycombinator.com/item?id=50790743"
+    },
+    {
+      "id": "50797510",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "points": 665,
+      "author": "nathanfig",
+      "created_at": 1796662854,
+      "num_comments": 352,
+      "hn_url": "https://news.ycombinator.com/item?id=50797510"
+    },
+    {
+      "id": "50792816",
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "points": 637,
+      "author": "self",
+      "created_at": 1796633026,
+      "num_comments": 488,
+      "hn_url": "https://news.ycombinator.com/item?id=50792816"
+    },
+    {
+      "id": "50802204",
+      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "points": 598,
+      "author": "magoghm",
+      "created_at": 1796686446,
+      "num_comments": 571,
+      "hn_url": "https://news.ycombinator.com/item?id=50802204"
+    },
+    {
+      "id": "50793627",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "points": 586,
+      "author": "quintussss",
+      "created_at": 1796640380,
+      "num_comments": 193,
+      "hn_url": "https://news.ycombinator.com/item?id=50793627"
+    },
+    {
+      "id": "50795410",
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "points": 575,
+      "author": "jamesdwilson",
+      "created_at": 1796652415,
+      "num_comments": 167,
+      "hn_url": "https://news.ycombinator.com/item?id=50795410"
+    },
+    {
+      "id": "50793983",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "points": 571,
+      "author": "gaybees",
+      "created_at": 1796643317,
+      "num_comments": 157,
+      "hn_url": "https://news.ycombinator.com/item?id=50793983"
+    },
+    {
+      "id": "50790089",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "points": 502,
+      "author": "fireflysentinel",
+      "created_at": 1796608738,
+      "num_comments": 369,
+      "hn_url": "https://news.ycombinator.com/item?id=50790089"
+    },
+    {
+      "id": "50799160",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "points": 496,
+      "author": "blnkhz",
+      "created_at": 1796670684,
+      "num_comments": 102,
+      "hn_url": "https://news.ycombinator.com/item?id=50799160"
+    },
+    {
+      "id": "50794739",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "points": 475,
+      "author": "int08h",
+      "created_at": 1796648520,
+      "num_comments": 174,
+      "hn_url": "https://news.ycombinator.com/item?id=50794739"
+    },
+    {
+      "id": "50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "points": 463,
+      "author": "nonethewiser",
+      "created_at": 1796657946,
+      "num_comments": 416,
+      "hn_url": "https://news.ycombinator.com/item?id=50796504"
+    },
+    {
+      "id": "50797321",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "points": 430,
+      "author": "NaOH",
+      "created_at": 1796661874,
+      "num_comments": 251,
+      "hn_url": "https://news.ycombinator.com/item?id=50797321"
+    },
+    {
+      "id": "50799662",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "points": 417,
+      "author": "handfuloflight",
+      "created_at": 1796672994,
+      "num_comments": 119,
+      "hn_url": "https://news.ycombinator.com/item?id=50799662"
+    },
+    {
+      "id": "50794287",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "points": 369,
+      "author": "ViktorRay",
+      "created_at": 1796645530,
+      "num_comments": 600,
+      "hn_url": "https://news.ycombinator.com/item?id=50794287"
+    },
+    {
+      "id": "50800830",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "points": 345,
+      "author": "talboren",
+      "created_at": 1796678441,
+      "num_comments": 115,
+      "hn_url": "https://news.ycombinator.com/item?id=50800830"
+    },
+    {
+      "id": "50790663",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "points": 337,
+      "author": "AlenaSato",
+      "created_at": 1796614312,
+      "num_comments": 222,
+      "hn_url": "https://news.ycombinator.com/item?id=50790663"
     }
   ],
-  "last_updated": "2026-12-07T18:17:15.781187+00:00"
+  "last_updated": "2026-12-08T17:34:38.268250+00:00"
 }
