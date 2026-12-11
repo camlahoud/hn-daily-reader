@@ -1,216 +1,6 @@
 {
   "posts": [
     {
-      "id": "49666735",
-      "title": "OpenAI agents carried out an undisclosed attack on RubyGems",
-      "url": "https://www.rubyhack.ai/",
-      "points": 704,
-      "author": "chao-",
-      "created_at": 1789168662,
-      "num_comments": 395,
-      "hn_url": "https://news.ycombinator.com/item?id=49666735"
-    },
-    {
-      "id": "49672510",
-      "title": "We must pace the frontier",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-      "points": 656,
-      "author": "apsec112",
-      "created_at": 1789222249,
-      "num_comments": 923,
-      "hn_url": "https://news.ycombinator.com/item?id=49672510"
-    },
-    {
-      "id": "49668386",
-      "title": "google.com/goto: Google's anti-scraping update",
-      "url": "https://www.autom.dev/blog/google-search-goto-links",
-      "points": 648,
-      "author": "1e1a",
-      "created_at": 1789182860,
-      "num_comments": 507,
-      "hn_url": "https://news.ycombinator.com/item?id=49668386"
-    },
-    {
-      "id": "49671329",
-      "title": "Fuck it, make it anyway",
-      "url": "https://www.joelotter.com/posts/2026/09/make-it-anyway/",
-      "points": 569,
-      "author": "JayOtter",
-      "created_at": 1789213352,
-      "num_comments": 576,
-      "hn_url": "https://news.ycombinator.com/item?id=49671329"
-    },
-    {
-      "id": "49673098",
-      "title": "Nvidia is the central bank of AI",
-      "url": "https://www.economist.com/interactive/briefing/2026/09/03/nvidia-is-the-central-bank-of-ai",
-      "points": 490,
-      "author": "tolugenius",
-      "created_at": 1789225707,
-      "num_comments": 343,
-      "hn_url": "https://news.ycombinator.com/item?id=49673098"
-    },
-    {
-      "id": "49674050",
-      "title": "Make your first edit to OpenStreetMap",
-      "url": "https://high5apps.github.io/josm-plugin-website-wizard/",
-      "points": 474,
-      "author": "juliantigler",
-      "created_at": 1789230308,
-      "num_comments": 120,
-      "hn_url": "https://news.ycombinator.com/item?id=49674050"
-    },
-    {
-      "id": "49675902",
-      "title": "Linux Zoom client proactively reading everything written to X11 clipboard",
-      "url": "https://hachyderm.io/@simontatham/117201594980991062",
-      "points": 341,
-      "author": "encyclopedism",
-      "created_at": 1789239537,
-      "num_comments": 112,
-      "hn_url": "https://news.ycombinator.com/item?id=49675902"
-    },
-    {
-      "id": "49668706",
-      "title": "Navier-Stokes Announcement",
-      "url": "https://www.claymath.org/news/navier-stokes-announcement/",
-      "points": 324,
-      "author": "rvz",
-      "created_at": 1789186183,
-      "num_comments": 274,
-      "hn_url": "https://news.ycombinator.com/item?id=49668706"
-    },
-    {
-      "id": "49676085",
-      "title": "An open letter to Dario: if you mean it, open the weights",
-      "url": "https://jacob.gold/posts/open-letter-to-dario-amodei-about-open-weights/",
-      "points": 287,
-      "author": "routelastresort",
-      "created_at": 1789240532,
-      "num_comments": 96,
-      "hn_url": "https://news.ycombinator.com/item?id=49676085"
-    },
-    {
-      "id": "49676324",
-      "title": "LG Says We're Fake News [video]",
-      "url": "https://www.youtube.com/watch?v=ToP9xfLDSME",
-      "points": 274,
-      "author": "HelloUsername",
-      "created_at": 1789241736,
-      "num_comments": 125,
-      "hn_url": "https://news.ycombinator.com/item?id=49676324"
-    },
-    {
-      "id": "49676820",
-      "title": "Real-SWE: Benchmarking AI models on private, real-world, enterprise codebases",
-      "url": "https://withspecific.com/benchmarks/real-swe",
-      "points": 246,
-      "author": "theanonymousone",
-      "created_at": 1789244748,
-      "num_comments": 136,
-      "hn_url": "https://news.ycombinator.com/item?id=49676820"
-    },
-    {
-      "id": "49670032",
-      "title": "Retrospectively Reverse-Engineering Apple's Neural Engine",
-      "url": "https://eiln.github.io/posts/ane.html",
-      "points": 229,
-      "author": "zdw",
-      "created_at": 1789199643,
-      "num_comments": 32,
-      "hn_url": "https://news.ycombinator.com/item?id=49670032"
-    },
-    {
-      "id": "49668198",
-      "title": "Pandas Should Go Extinct",
-      "url": "https://eddie.codes/posts/pandas-should-go-extinct/",
-      "points": 187,
-      "author": "__eddie__",
-      "created_at": 1789180928,
-      "num_comments": 99,
-      "hn_url": "https://news.ycombinator.com/item?id=49668198"
-    },
-    {
-      "id": "49667375",
-      "title": "Starlink Signal Leakage Threatens Radio Astronomy's Most Critical Frequencies",
-      "url": "https://www.gadgetreview.com/starlinks-signal-leakage-is-threatening-radio-astronomys-most-critical-frequencies",
-      "points": 143,
-      "author": "upofadown",
-      "created_at": 1789173632,
-      "num_comments": 85,
-      "hn_url": "https://news.ycombinator.com/item?id=49667375"
-    },
-    {
-      "id": "49667762",
-      "title": "How to buy a good car for $1000",
-      "url": "https://abio.substack.com/p/how-poor-people-buy-cars",
-      "points": 138,
-      "author": "barry-cotter",
-      "created_at": 1789177026,
-      "num_comments": 206,
-      "hn_url": "https://news.ycombinator.com/item?id=49667762"
-    },
-    {
-      "id": "49668181",
-      "title": "Google stole open source code without crediting the authors (Artemis/Minitap)",
-      "url": "https://www.minitap.ai/blog/i-expected-better-from-google",
-      "points": 136,
-      "author": "MysteryPancake",
-      "created_at": 1789180779,
-      "num_comments": 26,
-      "hn_url": "https://news.ycombinator.com/item?id=49668181"
-    },
-    {
-      "id": "49672842",
-      "title": "I made a build visualizer to understand Bun's compile times",
-      "url": "https://lalitm.com/post/buildprof/",
-      "points": 136,
-      "author": "lalitmaganti",
-      "created_at": 1789224328,
-      "num_comments": 25,
-      "hn_url": "https://news.ycombinator.com/item?id=49672842"
-    },
-    {
-      "id": "49677577",
-      "title": "Don't be the out of touch Kung Fu master",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2098443262214230095",
-      "points": 135,
-      "author": "dsubburam",
-      "created_at": 1789249903,
-      "num_comments": 150,
-      "hn_url": "https://news.ycombinator.com/item?id=49677577"
-    },
-    {
-      "id": "49668777",
-      "title": "Usenet rewind archive search engine",
-      "url": "https://www.usenet-rewind.com/",
-      "points": 129,
-      "author": "cstadler1869",
-      "created_at": 1789186792,
-      "num_comments": 41,
-      "hn_url": "https://news.ycombinator.com/item?id=49668777"
-    },
-    {
-      "id": "49670981",
-      "title": "We've followed their lives for six decades; now the stars of 7 Up are bowing out",
-      "url": "https://www.bbc.co.uk/news/articles/crm932el3yjo",
-      "points": 128,
-      "author": "mellosouls",
-      "created_at": 1789209543,
-      "num_comments": 35,
-      "hn_url": "https://news.ycombinator.com/item?id=49670981"
-    },
-    {
-      "id": "49672549",
-      "title": "Waymo pulls over, calls cops on juvenile riders who had 'ghost gun\"",
-      "url": "https://www.latimes.com/california/story/2026-09-12/juveniles-riding-in-waymo-arrested-after-police-find-ghost-gun",
-      "points": 125,
-      "author": "mmayberry",
-      "created_at": 1789222584,
-      "num_comments": 205,
-      "hn_url": "https://news.ycombinator.com/item?id=49672549"
-    },
-    {
       "id": "49688695",
       "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
       "url": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
@@ -17589,7 +17379,207 @@
       "created_at": 1796788794,
       "num_comments": 39,
       "hn_url": "https://news.ycombinator.com/item?id=50818230"
+    },
+    {
+      "id": "50837118",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "points": 3079,
+      "author": "hyperknot",
+      "created_at": 1796904695,
+      "num_comments": 882,
+      "hn_url": "https://news.ycombinator.com/item?id=50837118"
+    },
+    {
+      "id": "50836021",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "points": 1188,
+      "author": "janee",
+      "created_at": 1796897433,
+      "num_comments": 724,
+      "hn_url": "https://news.ycombinator.com/item?id=50836021"
+    },
+    {
+      "id": "50842081",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "points": 1032,
+      "author": "frownyface",
+      "created_at": 1796927333,
+      "num_comments": 186,
+      "hn_url": "https://news.ycombinator.com/item?id=50842081"
+    },
+    {
+      "id": "50836606",
+      "title": "New Danish social network Theta reaches 86k users in two days",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "points": 987,
+      "author": "qznc",
+      "created_at": 1796901294,
+      "num_comments": 456,
+      "hn_url": "https://news.ycombinator.com/item?id=50836606"
+    },
+    {
+      "id": "50843521",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "points": 796,
+      "author": "nick007",
+      "created_at": 1796932907,
+      "num_comments": 276,
+      "hn_url": "https://news.ycombinator.com/item?id=50843521"
+    },
+    {
+      "id": "50843712",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "points": 767,
+      "author": "gwehrli",
+      "created_at": 1796933586,
+      "num_comments": 402,
+      "hn_url": "https://news.ycombinator.com/item?id=50843712"
+    },
+    {
+      "id": "50837516",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "points": 749,
+      "author": "theanonymousone",
+      "created_at": 1796907021,
+      "num_comments": 107,
+      "hn_url": "https://news.ycombinator.com/item?id=50837516"
+    },
+    {
+      "id": "50843242",
+      "title": "Worst Car Rental Ever",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "points": 693,
+      "author": "lisper",
+      "created_at": 1796931876,
+      "num_comments": 426,
+      "hn_url": "https://news.ycombinator.com/item?id=50843242"
+    },
+    {
+      "id": "50842022",
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "points": 597,
+      "author": "anigbrowl",
+      "created_at": 1796927125,
+      "num_comments": 439,
+      "hn_url": "https://news.ycombinator.com/item?id=50842022"
+    },
+    {
+      "id": "50844197",
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "points": 584,
+      "author": "speckx",
+      "created_at": 1796935723,
+      "num_comments": 559,
+      "hn_url": "https://news.ycombinator.com/item?id=50844197"
+    },
+    {
+      "id": "50841026",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "points": 577,
+      "author": "acossta",
+      "created_at": 1796923054,
+      "num_comments": 293,
+      "hn_url": "https://news.ycombinator.com/item?id=50841026"
+    },
+    {
+      "id": "50833569",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "points": 524,
+      "author": "jeswin",
+      "created_at": 1796877550,
+      "num_comments": 187,
+      "hn_url": "https://news.ycombinator.com/item?id=50833569"
+    },
+    {
+      "id": "50844068",
+      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+      "points": 445,
+      "author": "illidan1000",
+      "created_at": 1796935114,
+      "num_comments": 428,
+      "hn_url": "https://news.ycombinator.com/item?id=50844068"
+    },
+    {
+      "id": "50833479",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "points": 444,
+      "author": "freakynit",
+      "created_at": 1796876675,
+      "num_comments": 348,
+      "hn_url": "https://news.ycombinator.com/item?id=50833479"
+    },
+    {
+      "id": "50836838",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "points": 441,
+      "author": "ftchd",
+      "created_at": 1796902819,
+      "num_comments": 433,
+      "hn_url": "https://news.ycombinator.com/item?id=50836838"
+    },
+    {
+      "id": "50842801",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "points": 377,
+      "author": "u1hcw9nx",
+      "created_at": 1796930227,
+      "num_comments": 237,
+      "hn_url": "https://news.ycombinator.com/item?id=50842801"
+    },
+    {
+      "id": "50843876",
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "points": 358,
+      "author": "robimoller",
+      "created_at": 1796934297,
+      "num_comments": 114,
+      "hn_url": "https://news.ycombinator.com/item?id=50843876"
+    },
+    {
+      "id": "50843120",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "points": 348,
+      "author": "shorez",
+      "created_at": 1796931457,
+      "num_comments": 28,
+      "hn_url": "https://news.ycombinator.com/item?id=50843120"
+    },
+    {
+      "id": "50842707",
+      "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "points": 348,
+      "author": "theanonymousone",
+      "created_at": 1796929905,
+      "num_comments": 10,
+      "hn_url": "https://news.ycombinator.com/item?id=50842707"
+    },
+    {
+      "id": "50832741",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "points": 336,
+      "author": "wondersky",
+      "created_at": 1796870375,
+      "num_comments": 223,
+      "hn_url": "https://news.ycombinator.com/item?id=50832741"
     }
   ],
-  "last_updated": "2026-12-10T21:53:15.356003+00:00"
+  "last_updated": "2026-12-11T22:46:31.358776+00:00"
 }
