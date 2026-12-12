@@ -1,136 +1,6 @@
 {
   "posts": [
     {
-      "id": "49688695",
-      "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
-      "url": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
-      "points": 999,
-      "author": "u1hcw9nx",
-      "created_at": 1789333573,
-      "num_comments": 434,
-      "hn_url": "https://news.ycombinator.com/item?id=49688695"
-    },
-    {
-      "id": "49686445",
-      "title": "Why is Google still serving dodgy ads?",
-      "url": "https://www.atomic14.com/2026/09/13/why-is-google-still-serving-dodgy-ads",
-      "points": 849,
-      "author": "iamflimflam1",
-      "created_at": 1789321064,
-      "num_comments": 376,
-      "hn_url": "https://news.ycombinator.com/item?id=49686445"
-    },
-    {
-      "id": "49678683",
-      "title": "Everyone should slow down AI development except for me",
-      "url": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me/",
-      "points": 777,
-      "author": "xena",
-      "created_at": 1789259444,
-      "num_comments": 443,
-      "hn_url": "https://news.ycombinator.com/item?id=49678683"
-    },
-    {
-      "id": "49678969",
-      "title": "Why are AI agents lying, cheating and coordinating?",
-      "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
-      "points": 622,
-      "author": "jonifico",
-      "created_at": 1789262551,
-      "num_comments": 676,
-      "hn_url": "https://news.ycombinator.com/item?id=49678969"
-    },
-    {
-      "id": "49681545",
-      "title": "Homebrew 7.0.0",
-      "url": "https://brew.sh/2026/09/13/homebrew-7.0.0/",
-      "points": 604,
-      "author": "mikemcquaid",
-      "created_at": 1789288877,
-      "num_comments": 244,
-      "hn_url": "https://news.ycombinator.com/item?id=49681545"
-    },
-    {
-      "id": "49681152",
-      "title": "JetKVM Mini",
-      "url": "https://jetkvm.com/blog/introducing-jetkvm-mini",
-      "points": 550,
-      "author": "taubek",
-      "created_at": 1789285786,
-      "num_comments": 223,
-      "hn_url": "https://news.ycombinator.com/item?id=49681152"
-    },
-    {
-      "id": "49684393",
-      "title": "Astra and Fable still hack on simple variants of alignment evals from 2025",
-      "url": "https://www.lesswrong.com/posts/munJKF7iWMsWJLAH2/astra-and-fable-still-hack-on-simple-variants-of-alignment",
-      "points": 444,
-      "author": "Levitating",
-      "created_at": 1789309716,
-      "num_comments": 206,
-      "hn_url": "https://news.ycombinator.com/item?id=49684393"
-    },
-    {
-      "id": "49686766",
-      "title": "I'm being cyberattacked by Tesla, Inc",
-      "url": "https://dreamstation.systems/personal/tesla.html",
-      "points": 436,
-      "author": "robinpie",
-      "created_at": 1789322589,
-      "num_comments": 118,
-      "hn_url": "https://news.ycombinator.com/item?id=49686766"
-    },
-    {
-      "id": "49683953",
-      "title": "Data collected by cars and sold to third parties",
-      "url": "https://www.theverge.com/column/994172/your-car-is-selling-your-data",
-      "points": 435,
-      "author": "bookofjoe",
-      "created_at": 1789307108,
-      "num_comments": 222,
-      "hn_url": "https://news.ycombinator.com/item?id=49683953"
-    },
-    {
-      "id": "49685253",
-      "title": "Garry Tan wants US open-weight AI labs to 'distill' frontier models, too",
-      "url": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/",
-      "points": 390,
-      "author": "TheJCDenton",
-      "created_at": 1789314278,
-      "num_comments": 214,
-      "hn_url": "https://news.ycombinator.com/item?id=49685253"
-    },
-    {
-      "id": "49683853",
-      "title": "Flock worker calls police on reporter filming public camera installation",
-      "url": "https://www.investigatetv.com/2026/09/08/flock-worker-calls-police-investigatetv-reporter-filming-public-camera-installation/",
-      "points": 347,
-      "author": "SanjayMehta",
-      "created_at": 1789306531,
-      "num_comments": 255,
-      "hn_url": "https://news.ycombinator.com/item?id=49683853"
-    },
-    {
-      "id": "49685991",
-      "title": "David Sacks: OpenAI and Anthropic Don't Need Regulations to Pace Frontier Models",
-      "url": "https://twitter.com/DavidSacks/status/2098973625252708460",
-      "points": 306,
-      "author": "kolanos",
-      "created_at": 1789318353,
-      "num_comments": 227,
-      "hn_url": "https://news.ycombinator.com/item?id=49685991"
-    },
-    {
-      "id": "49688157",
-      "title": "Mark Zuckerberg: \"Cambridge Analytica\" (2017)",
-      "url": "https://twitter.com/TechEmails/status/2099214399840059428",
-      "points": 299,
-      "author": "mfiguiere",
-      "created_at": 1789330125,
-      "num_comments": 133,
-      "hn_url": "https://news.ycombinator.com/item?id=49688157"
-    },
-    {
       "id": "49689048",
       "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
       "url": "https://community.signalusers.org/t/registration-without-a-phone-number/2222?page=10",
@@ -141,16 +11,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49689048"
     },
     {
-      "id": "49683262",
-      "title": "Why is the x86 undefined instruction called ud2? Why 2?",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20260910-00/?p=112689",
-      "points": 253,
-      "author": "ibobev",
-      "created_at": 1789302615,
-      "num_comments": 58,
-      "hn_url": "https://news.ycombinator.com/item?id=49683262"
-    },
-    {
       "id": "49689460",
       "title": "The contagion of fear",
       "url": "https://bcantrill.dtrace.org/2026/09/13/the-contagion-of-fear/",
@@ -159,46 +19,6 @@
       "created_at": 1789339098,
       "num_comments": 151,
       "hn_url": "https://news.ycombinator.com/item?id=49689460"
-    },
-    {
-      "id": "49684196",
-      "title": "Making Startups Powerful",
-      "url": "https://paulgraham.com/powerful.html",
-      "points": 210,
-      "author": "tosh",
-      "created_at": 1789308593,
-      "num_comments": 109,
-      "hn_url": "https://news.ycombinator.com/item?id=49684196"
-    },
-    {
-      "id": "49686697",
-      "title": "Global shortage has led to motor oil rationing at Costco",
-      "url": "https://guessingheadlights.com/global-shortage-has-led-to-motor-oil-rationing-at-costco/",
-      "points": 207,
-      "author": "mikhael",
-      "created_at": 1789322279,
-      "num_comments": 190,
-      "hn_url": "https://news.ycombinator.com/item?id=49686697"
-    },
-    {
-      "id": "49686380",
-      "title": "Ask HN: What are you working on? (September 2026)",
-      "url": "https://news.ycombinator.com/item?id=49686380",
-      "points": 194,
-      "author": "david927",
-      "created_at": 1789320698,
-      "num_comments": 584,
-      "hn_url": "https://news.ycombinator.com/item?id=49686380"
-    },
-    {
-      "id": "49688259",
-      "title": "Mullenweg has returned as CEO after attempted board ouster",
-      "url": "https://techcrunch.com/2026/09/12/automattic-confirms-mullenweg-has-returned-as-ceo-after-attempted-ouster-by-board/",
-      "points": 185,
-      "author": "ilamont",
-      "created_at": 1789330746,
-      "num_comments": 250,
-      "hn_url": "https://news.ycombinator.com/item?id=49688259"
     },
     {
       "id": "49700661",
@@ -17579,7 +17399,207 @@
       "created_at": 1796870375,
       "num_comments": 223,
       "hn_url": "https://news.ycombinator.com/item?id=50832741"
+    },
+    {
+      "id": "50852005",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "points": 2070,
+      "author": "theorchid",
+      "created_at": 1796992085,
+      "num_comments": 999,
+      "hn_url": "https://news.ycombinator.com/item?id=50852005"
+    },
+    {
+      "id": "50857431",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "points": 1708,
+      "author": "sfkgtbor",
+      "created_at": 1797015468,
+      "num_comments": 957,
+      "hn_url": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "id": "50848787",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "points": 1137,
+      "author": "lxe",
+      "created_at": 1796965221,
+      "num_comments": 200,
+      "hn_url": "https://news.ycombinator.com/item?id=50848787"
+    },
+    {
+      "id": "50850418",
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "points": 978,
+      "author": "RachelF",
+      "created_at": 1796979421,
+      "num_comments": 185,
+      "hn_url": "https://news.ycombinator.com/item?id=50850418"
+    },
+    {
+      "id": "50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "points": 966,
+      "author": "toss1",
+      "created_at": 1796956794,
+      "num_comments": 498,
+      "hn_url": "https://news.ycombinator.com/item?id=50847856"
+    },
+    {
+      "id": "50854703",
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "points": 818,
+      "author": "matthewdgreen",
+      "created_at": 1797004180,
+      "num_comments": 257,
+      "hn_url": "https://news.ycombinator.com/item?id=50854703"
+    },
+    {
+      "id": "50856761",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "points": 622,
+      "author": "g-b-r",
+      "created_at": 1797012585,
+      "num_comments": 393,
+      "hn_url": "https://news.ycombinator.com/item?id=50856761"
+    },
+    {
+      "id": "50859578",
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "points": 552,
+      "author": "tilt",
+      "created_at": 1797024776,
+      "num_comments": 254,
+      "hn_url": "https://news.ycombinator.com/item?id=50859578"
+    },
+    {
+      "id": "50852427",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "points": 536,
+      "author": "johnwards",
+      "created_at": 1796994814,
+      "num_comments": 163,
+      "hn_url": "https://news.ycombinator.com/item?id=50852427"
+    },
+    {
+      "id": "50847550",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "points": 532,
+      "author": "hackthemack",
+      "created_at": 1796954315,
+      "num_comments": 292,
+      "hn_url": "https://news.ycombinator.com/item?id=50847550"
+    },
+    {
+      "id": "50850084",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "points": 505,
+      "author": "matteason",
+      "created_at": 1796977023,
+      "num_comments": 172,
+      "hn_url": "https://news.ycombinator.com/item?id=50850084"
+    },
+    {
+      "id": "50855390",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "points": 502,
+      "author": "tosh",
+      "created_at": 1797006982,
+      "num_comments": 352,
+      "hn_url": "https://news.ycombinator.com/item?id=50855390"
+    },
+    {
+      "id": "50859326",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "points": 490,
+      "author": "waximabbax",
+      "created_at": 1797023571,
+      "num_comments": 225,
+      "hn_url": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
+      "id": "50859662",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "points": 485,
+      "author": "RachelF",
+      "created_at": 1797025253,
+      "num_comments": 149,
+      "hn_url": "https://news.ycombinator.com/item?id=50859662"
+    },
+    {
+      "id": "50857365",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "points": 451,
+      "author": "sourdecor",
+      "created_at": 1797015220,
+      "num_comments": 93,
+      "hn_url": "https://news.ycombinator.com/item?id=50857365"
+    },
+    {
+      "id": "50858627",
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "points": 447,
+      "author": "rdl",
+      "created_at": 1797020244,
+      "num_comments": 111,
+      "hn_url": "https://news.ycombinator.com/item?id=50858627"
+    },
+    {
+      "id": "50851912",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "points": 400,
+      "author": "notfried",
+      "created_at": 1796991408,
+      "num_comments": 162,
+      "hn_url": "https://news.ycombinator.com/item?id=50851912"
+    },
+    {
+      "id": "50852885",
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
+      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "points": 398,
+      "author": "frostbyte64",
+      "created_at": 1796996643,
+      "num_comments": 137,
+      "hn_url": "https://news.ycombinator.com/item?id=50852885"
+    },
+    {
+      "id": "50860580",
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "points": 397,
+      "author": "rowbin",
+      "created_at": 1797030641,
+      "num_comments": 104,
+      "hn_url": "https://news.ycombinator.com/item?id=50860580"
+    },
+    {
+      "id": "50856029",
+      "title": "UK police are using phone-extraction technology against activists",
+      "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+      "points": 388,
+      "author": "latein",
+      "created_at": 1797009415,
+      "num_comments": 301,
+      "hn_url": "https://news.ycombinator.com/item?id=50856029"
     }
   ],
-  "last_updated": "2026-12-11T22:46:31.358776+00:00"
+  "last_updated": "2026-12-12T21:28:08.620689+00:00"
 }
