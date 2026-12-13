@@ -1,156 +1,6 @@
 {
   "posts": [
     {
-      "id": "49689048",
-      "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
-      "url": "https://community.signalusers.org/t/registration-without-a-phone-number/2222?page=10",
-      "points": 292,
-      "author": "Cider9986",
-      "created_at": 1789336024,
-      "num_comments": 145,
-      "hn_url": "https://news.ycombinator.com/item?id=49689048"
-    },
-    {
-      "id": "49689460",
-      "title": "The contagion of fear",
-      "url": "https://bcantrill.dtrace.org/2026/09/13/the-contagion-of-fear/",
-      "points": 227,
-      "author": "elffjs",
-      "created_at": 1789339098,
-      "num_comments": 151,
-      "hn_url": "https://news.ycombinator.com/item?id=49689460"
-    },
-    {
-      "id": "49700661",
-      "title": "Steam Frame starts at $1059",
-      "url": "https://store.steampowered.com/hardware/steamframe",
-      "points": 680,
-      "author": "bsimpson",
-      "created_at": 1789406875,
-      "num_comments": 524,
-      "hn_url": "https://news.ycombinator.com/item?id=49700661"
-    },
-    {
-      "id": "49694296",
-      "title": "XCancel service is suspended until further notice",
-      "url": "https://xcancel.com/#",
-      "points": 653,
-      "author": "gaganyaan",
-      "created_at": 1789379510,
-      "num_comments": 946,
-      "hn_url": "https://news.ycombinator.com/item?id=49694296"
-    },
-    {
-      "id": "49701004",
-      "title": "iOS 27, iPadOS 27, and macOS 27",
-      "url": "https://www.apple.com/newsroom/2026/09/major-updates-for-apples-software-platforms-are-now-available/",
-      "points": 618,
-      "author": "throw0101d",
-      "created_at": 1789408229,
-      "num_comments": 707,
-      "hn_url": "https://news.ycombinator.com/item?id=49701004"
-    },
-    {
-      "id": "49697893",
-      "title": "Dario, Please",
-      "url": "https://pop.rdi.sh/dario-please/",
-      "points": 551,
-      "author": "0x5FC3",
-      "created_at": 1789397432,
-      "num_comments": 261,
-      "hn_url": "https://news.ycombinator.com/item?id=49697893"
-    },
-    {
-      "id": "49695876",
-      "title": "OpenAI bots knew about the RubyGems caching vulnerability",
-      "url": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
-      "points": 469,
-      "author": "gregnavis",
-      "created_at": 1789389657,
-      "num_comments": 377,
-      "hn_url": "https://news.ycombinator.com/item?id=49695876"
-    },
-    {
-      "id": "49700477",
-      "title": "Pion, an agent designed to run any company autonomously",
-      "url": "https://andonlabs.com/blog/why-we-built-pion",
-      "points": 417,
-      "author": "lukaspetersson",
-      "created_at": 1789406166,
-      "num_comments": 517,
-      "hn_url": "https://news.ycombinator.com/item?id=49700477"
-    },
-    {
-      "id": "49690174",
-      "title": "Apple's Dimensional Drawings",
-      "url": "https://developer.apple.com/accessories/dimensional-drawings/",
-      "points": 390,
-      "author": "herbertl",
-      "created_at": 1789344681,
-      "num_comments": 129,
-      "hn_url": "https://news.ycombinator.com/item?id=49690174"
-    },
-    {
-      "id": "49696125",
-      "title": "How to write an effective software design document",
-      "url": "https://refactoringenglish.com/excerpts/write-an-effective-design-doc/",
-      "points": 333,
-      "author": "fagnerbrack",
-      "created_at": 1789390846,
-      "num_comments": 136,
-      "hn_url": "https://news.ycombinator.com/item?id=49696125"
-    },
-    {
-      "id": "49699158",
-      "title": "Distributed Systems Classics (2017)",
-      "url": "https://nvartolomei.com/dist-sys-classics/",
-      "points": 310,
-      "author": "grep_it",
-      "created_at": 1789401721,
-      "num_comments": 68,
-      "hn_url": "https://news.ycombinator.com/item?id=49699158"
-    },
-    {
-      "id": "49691343",
-      "title": "Nike exits the S&P 100 after 18 years and a $200B market-cap wipeout",
-      "url": "https://fortune.com/2026/09/08/nike-stock-plummets-sp500-market-cap-index/",
-      "points": 301,
-      "author": "andsoitis",
-      "created_at": 1789354240,
-      "num_comments": 420,
-      "hn_url": "https://news.ycombinator.com/item?id=49691343"
-    },
-    {
-      "id": "49695459",
-      "title": "XCancel suspended \"due to a new development in the ongoing legal proceedings\"",
-      "url": "https://xcancel.com/twitter",
-      "points": 271,
-      "author": "unfocso",
-      "created_at": 1789387552,
-      "num_comments": 1,
-      "hn_url": "https://news.ycombinator.com/item?id=49695459"
-    },
-    {
-      "id": "49690554",
-      "title": "The case against JPEG XL",
-      "url": "https://giannirosato.com/blog/post/case-against-jxl/",
-      "points": 270,
-      "author": "contact9879",
-      "created_at": 1789347757,
-      "num_comments": 363,
-      "hn_url": "https://news.ycombinator.com/item?id=49690554"
-    },
-    {
-      "id": "49699297",
-      "title": "Microsoft patches Windows and Excel \u2013 breaks audio, remote access, and paste",
-      "url": "https://www.theregister.com/os-platforms/2026/09/14/microsoft-patches-windows-and-excel-breaks-audio-remote-access-and-paste/5296085",
-      "points": 244,
-      "author": "Alephinitesimal",
-      "created_at": 1789402185,
-      "num_comments": 157,
-      "hn_url": "https://news.ycombinator.com/item?id=49699297"
-    },
-    {
       "id": "49704246",
       "title": "Charts built for Chat",
       "url": "https://dbtcharts.com/blog/charts-built-for-chat/",
@@ -159,66 +9,6 @@
       "created_at": 1789420974,
       "num_comments": 74,
       "hn_url": "https://news.ycombinator.com/item?id=49704246"
-    },
-    {
-      "id": "49698699",
-      "title": "A beginning for mathematics",
-      "url": "https://www.daniellitt.com/blog/2026/9/13/a-beginning-for-mathematics/",
-      "points": 228,
-      "author": "robinhouston",
-      "created_at": 1789399987,
-      "num_comments": 126,
-      "hn_url": "https://news.ycombinator.com/item?id=49698699"
-    },
-    {
-      "id": "49695409",
-      "title": "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows",
-      "url": "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude/",
-      "points": 222,
-      "author": "tosh",
-      "created_at": 1789387292,
-      "num_comments": 157,
-      "hn_url": "https://news.ycombinator.com/item?id=49695409"
-    },
-    {
-      "id": "49693610",
-      "title": "EuroBirdPortal \u2013 Live bird movements across Europe",
-      "url": "https://www.eurobirdportal.org/ebp/en/",
-      "points": 222,
-      "author": "NKosmatos",
-      "created_at": 1789374347,
-      "num_comments": 63,
-      "hn_url": "https://news.ycombinator.com/item?id=49693610"
-    },
-    {
-      "id": "49698607",
-      "title": "Principles for Fast Tokio Applications",
-      "url": "https://dial9-rs.github.io/blog/principles-for-fast-tokio-applications/",
-      "points": 218,
-      "author": "carllerche",
-      "created_at": 1789399676,
-      "num_comments": 53,
-      "hn_url": "https://news.ycombinator.com/item?id=49698607"
-    },
-    {
-      "id": "49699489",
-      "title": "How my e-reader lost its stripes",
-      "url": "https://www.serpentine.com/posts/2026/x3-stripes/",
-      "points": 212,
-      "author": "simonmic",
-      "created_at": 1789402996,
-      "num_comments": 40,
-      "hn_url": "https://news.ycombinator.com/item?id=49699489"
-    },
-    {
-      "id": "49693613",
-      "title": "A 386 PC for Your RP2350",
-      "url": "https://github.com/rh1tech/frank-386",
-      "points": 211,
-      "author": "SamuraiLion",
-      "created_at": 1789374357,
-      "num_comments": 79,
-      "hn_url": "https://news.ycombinator.com/item?id=49693613"
     },
     {
       "id": "49711544",
@@ -17599,7 +17389,207 @@
       "created_at": 1797009415,
       "num_comments": 301,
       "hn_url": "https://news.ycombinator.com/item?id=50856029"
+    },
+    {
+      "id": "50861500",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "points": 872,
+      "author": "jdjxicndkso",
+      "created_at": 1797037744,
+      "num_comments": 205,
+      "hn_url": "https://news.ycombinator.com/item?id=50861500"
+    },
+    {
+      "id": "50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "points": 756,
+      "author": "LatentFox",
+      "created_at": 1797055761,
+      "num_comments": 212,
+      "hn_url": "https://news.ycombinator.com/item?id=50863065"
+    },
+    {
+      "id": "50870018",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "points": 684,
+      "author": "momentmaker",
+      "created_at": 1797111888,
+      "num_comments": 311,
+      "hn_url": "https://news.ycombinator.com/item?id=50870018"
+    },
+    {
+      "id": "50867875",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "points": 609,
+      "author": "asdfologist",
+      "created_at": 1797099074,
+      "num_comments": 571,
+      "hn_url": "https://news.ycombinator.com/item?id=50867875"
+    },
+    {
+      "id": "50869171",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "points": 487,
+      "author": "cainxinth",
+      "created_at": 1797106767,
+      "num_comments": 145,
+      "hn_url": "https://news.ycombinator.com/item?id=50869171"
+    },
+    {
+      "id": "50864336",
+      "title": "Apple Store subscription trial sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "points": 486,
+      "author": "DeepLogin",
+      "created_at": 1797070456,
+      "num_comments": 288,
+      "hn_url": "https://news.ycombinator.com/item?id=50864336"
+    },
+    {
+      "id": "50870672",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "points": 458,
+      "author": "pelican0",
+      "created_at": 1797115726,
+      "num_comments": 273,
+      "hn_url": "https://news.ycombinator.com/item?id=50870672"
+    },
+    {
+      "id": "50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "points": 452,
+      "author": "Rocka24",
+      "created_at": 1797085154,
+      "num_comments": 502,
+      "hn_url": "https://news.ycombinator.com/item?id=50865757"
+    },
+    {
+      "id": "50867196",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "points": 399,
+      "author": "coconutrandom",
+      "created_at": 1797094970,
+      "num_comments": 84,
+      "hn_url": "https://news.ycombinator.com/item?id=50867196"
+    },
+    {
+      "id": "50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "points": 390,
+      "author": "throwaway887228",
+      "created_at": 1797097367,
+      "num_comments": 119,
+      "hn_url": "https://news.ycombinator.com/item?id=50867581"
+    },
+    {
+      "id": "50862859",
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "points": 350,
+      "author": "neil_macintyre",
+      "created_at": 1797052614,
+      "num_comments": 147,
+      "hn_url": "https://news.ycombinator.com/item?id=50862859"
+    },
+    {
+      "id": "50861722",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "points": 275,
+      "author": "ninjascotsman",
+      "created_at": 1797039888,
+      "num_comments": 74,
+      "hn_url": "https://news.ycombinator.com/item?id=50861722"
+    },
+    {
+      "id": "50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "points": 272,
+      "author": "coryalthoff",
+      "created_at": 1797095095,
+      "num_comments": 175,
+      "hn_url": "https://news.ycombinator.com/item?id=50867211"
+    },
+    {
+      "id": "50864434",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "points": 229,
+      "author": "plainprince",
+      "created_at": 1797071710,
+      "num_comments": 146,
+      "hn_url": "https://news.ycombinator.com/item?id=50864434"
+    },
+    {
+      "id": "50866496",
+      "title": "Southern Ocean nears shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "points": 211,
+      "author": "pseudolus",
+      "created_at": 1797090261,
+      "num_comments": 227,
+      "hn_url": "https://news.ycombinator.com/item?id=50866496"
+    },
+    {
+      "id": "50866224",
+      "title": "Where we live, and where we don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "points": 203,
+      "author": "jonbaer",
+      "created_at": 1797088230,
+      "num_comments": 70,
+      "hn_url": "https://news.ycombinator.com/item?id=50866224"
+    },
+    {
+      "id": "50869544",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "points": 202,
+      "author": "serdemozkan",
+      "created_at": 1797109202,
+      "num_comments": 164,
+      "hn_url": "https://news.ycombinator.com/item?id=50869544"
+    },
+    {
+      "id": "50865101",
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "points": 193,
+      "author": "LeoStehlik",
+      "created_at": 1797078880,
+      "num_comments": 129,
+      "hn_url": "https://news.ycombinator.com/item?id=50865101"
+    },
+    {
+      "id": "50863491",
+      "title": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "points": 187,
+      "author": "SamuraiLion",
+      "created_at": 1797061611,
+      "num_comments": 193,
+      "hn_url": "https://news.ycombinator.com/item?id=50863491"
+    },
+    {
+      "id": "50867684",
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "points": 180,
+      "author": "ingve",
+      "created_at": 1797097928,
+      "num_comments": 77,
+      "hn_url": "https://news.ycombinator.com/item?id=50867684"
     }
   ],
-  "last_updated": "2026-12-12T21:28:08.620689+00:00"
+  "last_updated": "2026-12-13T20:49:06.363803+00:00"
 }
