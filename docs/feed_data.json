@@ -1,216 +1,6 @@
 {
   "posts": [
     {
-      "id": "49704246",
-      "title": "Charts built for Chat",
-      "url": "https://dbtcharts.com/blog/charts-built-for-chat/",
-      "points": 235,
-      "author": "thingsilearned",
-      "created_at": 1789420974,
-      "num_comments": 74,
-      "hn_url": "https://news.ycombinator.com/item?id=49704246"
-    },
-    {
-      "id": "49711544",
-      "title": "Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations",
-      "url": "https://github.com/arnegiacomo/fugleramme",
-      "points": 1678,
-      "author": "arnemunthekaas",
-      "created_at": 1789475470,
-      "num_comments": 209,
-      "hn_url": "https://news.ycombinator.com/item?id=49711544"
-    },
-    {
-      "id": "49717558",
-      "title": "Introducing System One Models and Jev",
-      "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
-      "points": 1438,
-      "author": "albelfio",
-      "created_at": 1789500303,
-      "num_comments": 406,
-      "hn_url": "https://news.ycombinator.com/item?id=49717558"
-    },
-    {
-      "id": "49708431",
-      "title": "I can't stop thinking about Papua New Guinea",
-      "url": "https://notnottalmud.substack.com/p/why-i-cant-stop-thinking-about-papua",
-      "points": 1068,
-      "author": "networked",
-      "created_at": 1789452984,
-      "num_comments": 448,
-      "hn_url": "https://news.ycombinator.com/item?id=49708431"
-    },
-    {
-      "id": "49710883",
-      "title": "25 years of mass surveillance is enough",
-      "url": "https://www.schneier.com/blog/archives/2026/09/25-years-of-mass-surveillance-is-enough.html",
-      "points": 859,
-      "author": "iamnothere",
-      "created_at": 1789471608,
-      "num_comments": 317,
-      "hn_url": "https://news.ycombinator.com/item?id=49710883"
-    },
-    {
-      "id": "49716176",
-      "title": "An update on Wayback Machine access",
-      "url": "https://blog.archive.org/2026/09/15/an-update-on-wayback-machine-access/",
-      "points": 546,
-      "author": "ChrisArchitect",
-      "created_at": 1789494738,
-      "num_comments": 274,
-      "hn_url": "https://news.ycombinator.com/item?id=49716176"
-    },
-    {
-      "id": "49710253",
-      "title": "Suspected sabotage causes major Netherlands rail disruption",
-      "url": "https://www.bbc.com/news/articles/c8ly49w9g1edo",
-      "points": 496,
-      "author": "choult",
-      "created_at": 1789467766,
-      "num_comments": 439,
-      "hn_url": "https://news.ycombinator.com/item?id=49710253"
-    },
-    {
-      "id": "49707473",
-      "title": "US confirms for first time it has deployed space weapons",
-      "url": "https://www.bbc.com/news/articles/ck790xg41ygro",
-      "points": 463,
-      "author": "harporoeder",
-      "created_at": 1789444076,
-      "num_comments": 332,
-      "hn_url": "https://news.ycombinator.com/item?id=49707473"
-    },
-    {
-      "id": "49715947",
-      "title": "Gemini 3.8 Live and 3.8 Live Extended Thinking",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
-      "points": 424,
-      "author": "leumon",
-      "created_at": 1789493898,
-      "num_comments": 273,
-      "hn_url": "https://news.ycombinator.com/item?id=49715947"
-    },
-    {
-      "id": "49710109",
-      "title": "Let's make quality the norm again",
-      "url": "https://www.forbrukerradet.no/short-life/",
-      "points": 400,
-      "author": "ingve",
-      "created_at": 1789466416,
-      "num_comments": 414,
-      "hn_url": "https://news.ycombinator.com/item?id=49710109"
-    },
-    {
-      "id": "49707627",
-      "title": "Linux from Scratch",
-      "url": "https://www.linuxfromscratch.org/",
-      "points": 370,
-      "author": "sippingabonedry",
-      "created_at": 1789445723,
-      "num_comments": 109,
-      "hn_url": "https://news.ycombinator.com/item?id=49707627"
-    },
-    {
-      "id": "49712041",
-      "title": "Java 27",
-      "url": "https://mail.openjdk.org/archives/list/announce@openjdk.org/thread/ORGGLMN75HFEWP7YL3ZLGHLYHVIBJDYT/",
-      "points": 337,
-      "author": "mkurz",
-      "created_at": 1789478023,
-      "num_comments": 349,
-      "hn_url": "https://news.ycombinator.com/item?id=49712041"
-    },
-    {
-      "id": "49717638",
-      "title": "Building a Linux GPU Driver for the M4 Mac Mini in One Month",
-      "url": "https://codyho.dev/blog/gpu-driver/",
-      "points": 335,
-      "author": "ADevWithAnIdea",
-      "created_at": 1789500603,
-      "num_comments": 192,
-      "hn_url": "https://news.ycombinator.com/item?id=49717638"
-    },
-    {
-      "id": "49712278",
-      "title": "Show HN: Capsule \u2013 Single-file web apps that save their data into SQLite",
-      "url": "https://withcapsule.app/",
-      "points": 333,
-      "author": "bashtian",
-      "created_at": 1789479100,
-      "num_comments": 141,
-      "hn_url": "https://news.ycombinator.com/item?id=49712278"
-    },
-    {
-      "id": "49714547",
-      "title": "America's Driver's License Breach Is a National Security Disaster",
-      "url": "https://www.lawfaremedia.org/article/america%27s-drivers-licence-breach-is-a-national-security-disaster",
-      "points": 293,
-      "author": "hn_acker",
-      "created_at": 1789487928,
-      "num_comments": 177,
-      "hn_url": "https://news.ycombinator.com/item?id=49714547"
-    },
-    {
-      "id": "49713468",
-      "title": "Israeli Minister Threatens Filmmakers' Citizenship over Gaza Documentary",
-      "url": "https://www.reutersconnect.com/item/israeli-minister-threatens-filmmakers-citizenship-over-gaza-documentary/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQ1ZNQzQ0NjcxMC1WSURFTw",
-      "points": 293,
-      "author": "Markoff",
-      "created_at": 1789483934,
-      "num_comments": 77,
-      "hn_url": "https://news.ycombinator.com/item?id=49713468"
-    },
-    {
-      "id": "49716476",
-      "title": "We got admin access to Baseten's production GitHub",
-      "url": "https://www.strix.ai/blog/baseten-harbor-github-pat-takeover",
-      "points": 285,
-      "author": "bearsyankees",
-      "created_at": 1789495884,
-      "num_comments": 159,
-      "hn_url": "https://news.ycombinator.com/item?id=49716476"
-    },
-    {
-      "id": "49709381",
-      "title": "Alternatives to MinIO for single-node local S3",
-      "url": "https://rmoff.net/2026/01/14/alternatives-to-minio-for-single-node-local-s3/",
-      "points": 257,
-      "author": "rmoff",
-      "created_at": 1789460487,
-      "num_comments": 101,
-      "hn_url": "https://news.ycombinator.com/item?id=49709381"
-    },
-    {
-      "id": "49708993",
-      "title": "CSS-Tricks in Limbo",
-      "url": "https://vale.rocks/micros/20260915-0135",
-      "points": 255,
-      "author": "edent",
-      "created_at": 1789457266,
-      "num_comments": 118,
-      "hn_url": "https://news.ycombinator.com/item?id=49708993"
-    },
-    {
-      "id": "49715927",
-      "title": "Why I'm still bearish on LLMs after Navier-Stokes",
-      "url": "https://dank.systems/posts/2026-09-15-ai-bear.html",
-      "points": 240,
-      "author": "jaykru",
-      "created_at": 1789493832,
-      "num_comments": 270,
-      "hn_url": "https://news.ycombinator.com/item?id=49715927"
-    },
-    {
-      "id": "49706223",
-      "title": "Ex-FTC boss Khan: break out the handcuffs for AI CEOs, citing 1934 precedent",
-      "url": "https://www.theregister.com/ai-and-ml/2026/09/14/ex-ftc-boss-khan-urges-uncle-sam-to-break-out-the-handcuffs-for-ai-ceos-citing-1934-precedent/5296325",
-      "points": 224,
-      "author": "throwworhtthrow",
-      "created_at": 1789432814,
-      "num_comments": 135,
-      "hn_url": "https://news.ycombinator.com/item?id=49706223"
-    },
-    {
       "id": "49724881",
       "title": "Nvidia announces native GPU programming in Rust",
       "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/",
@@ -17589,7 +17379,207 @@
       "created_at": 1797097928,
       "num_comments": 77,
       "hn_url": "https://news.ycombinator.com/item?id=50867684"
+    },
+    {
+      "id": "50889013",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "points": 1820,
+      "author": "dares2573",
+      "created_at": 1797252017,
+      "num_comments": 789,
+      "hn_url": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "id": "50888574",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "points": 1648,
+      "author": "tadhglewis",
+      "created_at": 1797249151,
+      "num_comments": 258,
+      "hn_url": "https://news.ycombinator.com/item?id=50888574"
+    },
+    {
+      "id": "50895017",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "points": 940,
+      "author": "amima",
+      "created_at": 1797274964,
+      "num_comments": 894,
+      "hn_url": "https://news.ycombinator.com/item?id=50895017"
+    },
+    {
+      "id": "50894458",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "points": 655,
+      "author": "tech234a",
+      "created_at": 1797272929,
+      "num_comments": 78,
+      "hn_url": "https://news.ycombinator.com/item?id=50894458"
+    },
+    {
+      "id": "50883914",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "points": 566,
+      "author": "randycupertino",
+      "created_at": 1797212248,
+      "num_comments": 786,
+      "hn_url": "https://news.ycombinator.com/item?id=50883914"
+    },
+    {
+      "id": "50889233",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "points": 537,
+      "author": "Atreiden",
+      "created_at": 1797253139,
+      "num_comments": 326,
+      "hn_url": "https://news.ycombinator.com/item?id=50889233"
+    },
+    {
+      "id": "50890747",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "points": 499,
+      "author": "JacquesLRB",
+      "created_at": 1797259812,
+      "num_comments": 626,
+      "hn_url": "https://news.ycombinator.com/item?id=50890747"
+    },
+    {
+      "id": "50888073",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "points": 480,
+      "author": "paulgdp",
+      "created_at": 1797244824,
+      "num_comments": 203,
+      "hn_url": "https://news.ycombinator.com/item?id=50888073"
+    },
+    {
+      "id": "50892409",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "points": 415,
+      "author": "bilsbie",
+      "created_at": 1797265937,
+      "num_comments": 80,
+      "hn_url": "https://news.ycombinator.com/item?id=50892409"
+    },
+    {
+      "id": "50893169",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "points": 375,
+      "author": "asdfologist",
+      "created_at": 1797268351,
+      "num_comments": 201,
+      "hn_url": "https://news.ycombinator.com/item?id=50893169"
+    },
+    {
+      "id": "50883369",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "points": 323,
+      "author": "cyphar",
+      "created_at": 1797208281,
+      "num_comments": 112,
+      "hn_url": "https://news.ycombinator.com/item?id=50883369"
+    },
+    {
+      "id": "50894248",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "points": 282,
+      "author": "mikhael",
+      "created_at": 1797272113,
+      "num_comments": 106,
+      "hn_url": "https://news.ycombinator.com/item?id=50894248"
+    },
+    {
+      "id": "50891222",
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "points": 250,
+      "author": "rmedaer",
+      "created_at": 1797261689,
+      "num_comments": 105,
+      "hn_url": "https://news.ycombinator.com/item?id=50891222"
+    },
+    {
+      "id": "50893962",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "points": 239,
+      "author": "ohy",
+      "created_at": 1797271233,
+      "num_comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=50893962"
+    },
+    {
+      "id": "50893491",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "points": 201,
+      "author": "bhrlady",
+      "created_at": 1797269431,
+      "num_comments": 21,
+      "hn_url": "https://news.ycombinator.com/item?id=50893491"
+    },
+    {
+      "id": "50890140",
+      "title": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "points": 187,
+      "author": "twoquestions",
+      "created_at": 1797257076,
+      "num_comments": 46,
+      "hn_url": "https://news.ycombinator.com/item?id=50890140"
+    },
+    {
+      "id": "50890044",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "points": 165,
+      "author": "adamisnotroman",
+      "created_at": 1797256758,
+      "num_comments": 58,
+      "hn_url": "https://news.ycombinator.com/item?id=50890044"
+    },
+    {
+      "id": "50891230",
+      "title": "Algorithmic wage experiments destabilize nursing",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "points": 163,
+      "author": "50kIters",
+      "created_at": 1797261721,
+      "num_comments": 180,
+      "hn_url": "https://news.ycombinator.com/item?id=50891230"
+    },
+    {
+      "id": "50883376",
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "points": 147,
+      "author": "dherbst",
+      "created_at": 1797208386,
+      "num_comments": 48,
+      "hn_url": "https://news.ycombinator.com/item?id=50883376"
+    },
+    {
+      "id": "50893397",
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "points": 146,
+      "author": "james_impliu",
+      "created_at": 1797269106,
+      "num_comments": 15,
+      "hn_url": "https://news.ycombinator.com/item?id=50893397"
     }
   ],
-  "last_updated": "2026-12-13T20:49:06.363803+00:00"
+  "last_updated": "2026-12-15T00:18:50.735486+00:00"
 }
