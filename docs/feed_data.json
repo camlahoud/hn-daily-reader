@@ -1,76 +1,6 @@
 {
   "posts": [
     {
-      "id": "49745940",
-      "title": "Astra for Law",
-      "url": "https://openai.com/index/astra-for-law/",
-      "points": 496,
-      "author": "vertigoruntime",
-      "created_at": 1789676268,
-      "num_comments": 567,
-      "hn_url": "https://news.ycombinator.com/item?id=49745940"
-    },
-    {
-      "id": "49746163",
-      "title": "Bend \u2013 A language that blocks AI mistakes via proof, on CPU and GPU",
-      "url": "https://bend-lang.com/",
-      "points": 474,
-      "author": "nicolas-siplis",
-      "created_at": 1789677373,
-      "num_comments": 222,
-      "hn_url": "https://news.ycombinator.com/item?id=49746163"
-    },
-    {
-      "id": "49746618",
-      "title": "Bonsai 2 27B: Near-Lossless Compression in a 9x Smaller Footprint",
-      "url": "https://prismml.com/news/bonsai-2-27b",
-      "points": 458,
-      "author": "JonSchneider",
-      "created_at": 1789679611,
-      "num_comments": 133,
-      "hn_url": "https://news.ycombinator.com/item?id=49746618"
-    },
-    {
-      "id": "49745570",
-      "title": "Everybody's Lost Their Minds",
-      "url": "https://www.netmeister.org/blog/everybodys-lost-their-minds.html",
-      "points": 327,
-      "author": "ibobev",
-      "created_at": 1789674214,
-      "num_comments": 276,
-      "hn_url": "https://news.ycombinator.com/item?id=49745570"
-    },
-    {
-      "id": "49747925",
-      "title": "Qwen 3.8 Omni Flash",
-      "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
-      "points": 226,
-      "author": "jjcm",
-      "created_at": 1789686348,
-      "num_comments": 82,
-      "hn_url": "https://news.ycombinator.com/item?id=49747925"
-    },
-    {
-      "id": "49746654",
-      "title": "Sex, AI, and the Apocalypse",
-      "url": "https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse/",
-      "points": 210,
-      "author": "Anon84",
-      "created_at": 1789679752,
-      "num_comments": 207,
-      "hn_url": "https://news.ycombinator.com/item?id=49746654"
-    },
-    {
-      "id": "49752056",
-      "title": "Microsoft exec called AI scraping 'the largest theft of labor in human history'",
-      "url": "https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/",
-      "points": 891,
-      "author": "pluc",
-      "created_at": 1789724707,
-      "num_comments": 785,
-      "hn_url": "https://news.ycombinator.com/item?id=49752056"
-    },
-    {
       "id": "49758736",
       "title": "Android 17 is the first since 3.x to add new APIs without releasing to the AOSP",
       "url": "https://grapheneos.social/@GrapheneOS/117282080803799576",
@@ -79,16 +9,6 @@
       "created_at": 1789758189,
       "num_comments": 414,
       "hn_url": "https://news.ycombinator.com/item?id=49758736"
-    },
-    {
-      "id": "49753211",
-      "title": "I don't like passkeys",
-      "url": "https://hawksley.dev/blog/i-dont-like-passkeys",
-      "points": 774,
-      "author": "ethanhawksley",
-      "created_at": 1789733210,
-      "num_comments": 765,
-      "hn_url": "https://news.ycombinator.com/item?id=49753211"
     },
     {
       "id": "49754785",
@@ -111,26 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49760187"
     },
     {
-      "id": "49752041",
-      "title": "OpenJev",
-      "url": "https://openjev.com/",
-      "points": 628,
-      "author": "ilreb",
-      "created_at": 1789724542,
-      "num_comments": 265,
-      "hn_url": "https://news.ycombinator.com/item?id=49752041"
-    },
-    {
-      "id": "49749656",
-      "title": "A heap overflow and SSO misconfiguration to compromise OpenAI internal repos",
-      "url": "https://www.hacktron.ai/blog/hacking-openai",
-      "points": 477,
-      "author": "Handy-Man",
-      "created_at": 1789699644,
-      "num_comments": 200,
-      "hn_url": "https://news.ycombinator.com/item?id=49749656"
-    },
-    {
       "id": "49757520",
       "title": "US Military had close call after using AI for hallucinated intelligence report",
       "url": "https://www.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship",
@@ -151,26 +51,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49758580"
     },
     {
-      "id": "49750152",
-      "title": "Jemalloc 5.4.0",
-      "url": "https://github.com/jemalloc/jemalloc/releases/tag/5.4.0",
-      "points": 330,
-      "author": "gkfasdfasdf",
-      "created_at": 1789705224,
-      "num_comments": 94,
-      "hn_url": "https://news.ycombinator.com/item?id=49750152"
-    },
-    {
-      "id": "49753179",
-      "title": "Bend 2 and the Vibe-Coding Trap",
-      "url": "https://blog.liampwll.com/posts/bend_vibe_coding/",
-      "points": 320,
-      "author": "LiamPowell",
-      "created_at": 1789733035,
-      "num_comments": 231,
-      "hn_url": "https://news.ycombinator.com/item?id=49753179"
-    },
-    {
       "id": "49759466",
       "title": "Korea raises data breach fines to 10% of revenue",
       "url": "https://www.koreajoongangdaily.com/business/korea-raises-data-breach-fines-to-10-of-revenue/12869899",
@@ -179,56 +59,6 @@
       "created_at": 1789761774,
       "num_comments": 103,
       "hn_url": "https://news.ycombinator.com/item?id=49759466"
-    },
-    {
-      "id": "49752614",
-      "title": "Warren Buffett Steps Down as Berkshire Chairman, Names Son to Replace Him",
-      "url": "https://www.nytimes.com/2026/09/18/business/warren-buffett-berkshire-chairman.html",
-      "points": 307,
-      "author": "saimiam",
-      "created_at": 1789729304,
-      "num_comments": 200,
-      "hn_url": "https://news.ycombinator.com/item?id=49752614"
-    },
-    {
-      "id": "49750694",
-      "title": "Inside ZCode: Silently uploading your Git history to the cloud",
-      "url": "https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/",
-      "points": 300,
-      "author": "csmantle",
-      "created_at": 1789711877,
-      "num_comments": 100,
-      "hn_url": "https://news.ycombinator.com/item?id=49750694"
-    },
-    {
-      "id": "49749369",
-      "title": "Minimal Phone 2",
-      "url": "https://minimalcompany.com/",
-      "points": 282,
-      "author": "nashashmi",
-      "created_at": 1789696825,
-      "num_comments": 228,
-      "hn_url": "https://news.ycombinator.com/item?id=49749369"
-    },
-    {
-      "id": "49750094",
-      "title": "The scourge of x86 emulation",
-      "url": "https://fex-emu.com/Scourge-of-emulation/",
-      "points": 281,
-      "author": "dagmx",
-      "created_at": 1789704588,
-      "num_comments": 89,
-      "hn_url": "https://news.ycombinator.com/item?id=49750094"
-    },
-    {
-      "id": "49752422",
-      "title": "ZCode, the GLM coding agent, silently uploads your Git history",
-      "url": "https://tokenstead.ai/guides/zcode-silent-git-history-upload",
-      "points": 259,
-      "author": "cdnsteve",
-      "created_at": 1789727728,
-      "num_comments": 14,
-      "hn_url": "https://news.ycombinator.com/item?id=49752422"
     },
     {
       "id": "49755024",
@@ -17469,7 +17299,207 @@
       "created_at": 1797352373,
       "num_comments": 91,
       "hn_url": "https://news.ycombinator.com/item?id=50906969"
+    },
+    {
+      "id": "50924202",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "points": 3387,
+      "author": "jarboot",
+      "created_at": 1797447520,
+      "num_comments": 817,
+      "hn_url": "https://news.ycombinator.com/item?id=50924202"
+    },
+    {
+      "id": "50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "points": 1763,
+      "author": "slopinthebag",
+      "created_at": 1797464686,
+      "num_comments": 678,
+      "hn_url": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "id": "50927814",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "points": 1607,
+      "author": "pupppet",
+      "created_at": 1797463720,
+      "num_comments": 729,
+      "hn_url": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+      "id": "50925154",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "points": 1352,
+      "author": "todsacerdoti",
+      "created_at": 1797451105,
+      "num_comments": 366,
+      "hn_url": "https://news.ycombinator.com/item?id=50925154"
+    },
+    {
+      "id": "50913048",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "points": 1195,
+      "author": "blueSky1989",
+      "created_at": 1797381417,
+      "num_comments": 400,
+      "hn_url": "https://news.ycombinator.com/item?id=50913048"
+    },
+    {
+      "id": "50912948",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "points": 1013,
+      "author": "zdw",
+      "created_at": 1797380819,
+      "num_comments": 328,
+      "hn_url": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "id": "50921547",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "points": 713,
+      "author": "acossta",
+      "created_at": 1797437008,
+      "num_comments": 328,
+      "hn_url": "https://news.ycombinator.com/item?id=50921547"
+    },
+    {
+      "id": "50915069",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "points": 649,
+      "author": "SLHamlet",
+      "created_at": 1797396840,
+      "num_comments": 511,
+      "hn_url": "https://news.ycombinator.com/item?id=50915069"
+    },
+    {
+      "id": "50924121",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "points": 628,
+      "author": "bergie",
+      "created_at": 1797447227,
+      "num_comments": 136,
+      "hn_url": "https://news.ycombinator.com/item?id=50924121"
+    },
+    {
+      "id": "50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "points": 600,
+      "author": "malshe",
+      "created_at": 1797436499,
+      "num_comments": 235,
+      "hn_url": "https://news.ycombinator.com/item?id=50921426"
+    },
+    {
+      "id": "50917761",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "points": 571,
+      "author": "mbekhit",
+      "created_at": 1797418952,
+      "num_comments": 344,
+      "hn_url": "https://news.ycombinator.com/item?id=50917761"
+    },
+    {
+      "id": "50920909",
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "points": 534,
+      "author": "alfanick",
+      "created_at": 1797434346,
+      "num_comments": 139,
+      "hn_url": "https://news.ycombinator.com/item?id=50920909"
+    },
+    {
+      "id": "50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "points": 530,
+      "author": "eigenBasis",
+      "created_at": 1797438197,
+      "num_comments": 220,
+      "hn_url": "https://news.ycombinator.com/item?id=50921804"
+    },
+    {
+      "id": "50926931",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "points": 512,
+      "author": "sdko",
+      "created_at": 1797458748,
+      "num_comments": 98,
+      "hn_url": "https://news.ycombinator.com/item?id=50926931"
+    },
+    {
+      "id": "50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "points": 510,
+      "author": "deroe",
+      "created_at": 1797438123,
+      "num_comments": 380,
+      "hn_url": "https://news.ycombinator.com/item?id=50921788"
+    },
+    {
+      "id": "50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "points": 506,
+      "author": "notfried",
+      "created_at": 1797391599,
+      "num_comments": 294,
+      "hn_url": "https://news.ycombinator.com/item?id=50914441"
+    },
+    {
+      "id": "50924548",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "points": 493,
+      "author": "MrFinch",
+      "created_at": 1797448780,
+      "num_comments": 136,
+      "hn_url": "https://news.ycombinator.com/item?id=50924548"
+    },
+    {
+      "id": "50920167",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "points": 490,
+      "author": "frizlab",
+      "created_at": 1797431354,
+      "num_comments": 234,
+      "hn_url": "https://news.ycombinator.com/item?id=50920167"
+    },
+    {
+      "id": "50917360",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "points": 472,
+      "author": "Ericuka",
+      "created_at": 1797416061,
+      "num_comments": 92,
+      "hn_url": "https://news.ycombinator.com/item?id=50917360"
+    },
+    {
+      "id": "50918608",
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "points": 418,
+      "author": "haebom",
+      "created_at": 1797424014,
+      "num_comments": 418,
+      "hn_url": "https://news.ycombinator.com/item?id=50918608"
     }
   ],
-  "last_updated": "2026-12-16T16:38:12.013976+00:00"
+  "last_updated": "2026-12-17T12:16:03.117680+00:00"
 }
