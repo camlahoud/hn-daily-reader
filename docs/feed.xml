@@ -5,8 +5,168 @@
     <link>https://news.ycombinator.com</link>
     <description>Daily curated top posts from Hacker News (auto-generated, last 90 days)</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:54:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:24:45 +0000</lastBuildDate>
     <ns0:link href="https://YOUR_USERNAME.github.io/hn-daily-reader/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[483 pts] Three bugs in Anthropic's verified Rattle parser</title>
+      <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
+      <description>&lt;p&gt;&lt;strong&gt;483 points&lt;/strong&gt; by modulovalue | &lt;strong&gt;118 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50958822&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50958822</guid>
+      <pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>[306 pts] Immich v4.0</title>
+      <link>https://immich.app/blog/v4.0.0-release</link>
+      <description>&lt;p&gt;&lt;strong&gt;306 points&lt;/strong&gt; by crtasm | &lt;strong&gt;129 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957839&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957839</guid>
+      <pubDate>Fri, 18 Dec 2026 21:51:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[470 pts] GTA VI Now Playable at 30 FPS on Linux</title>
+      <link>https://portwatch-vi.xyz/</link>
+      <description>&lt;p&gt;&lt;strong&gt;470 points&lt;/strong&gt; by notfried | &lt;strong&gt;419 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957790&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957790</guid>
+      <pubDate>Fri, 18 Dec 2026 21:47:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[573 pts] Muse Glimmer 1.5</title>
+      <link>https://dev.meta.ai/models/muse-glimmer</link>
+      <description>&lt;p&gt;&lt;strong&gt;573 points&lt;/strong&gt; by giancarlostoro | &lt;strong&gt;177 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957517&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957517</guid>
+      <pubDate>Fri, 18 Dec 2026 21:24:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[364 pts] New versions of CockroachDB are going to be closed source</title>
+      <link>https://www.cockroachlabs.com/blog/source-code-protection/</link>
+      <description>&lt;p&gt;&lt;strong&gt;364 points&lt;/strong&gt; by aghuang | &lt;strong&gt;221 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957123&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957123</guid>
+      <pubDate>Fri, 18 Dec 2026 20:50:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[316 pts] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</title>
+      <link>https://github.com/V3sr/chonk.cpp</link>
+      <description>&lt;p&gt;&lt;strong&gt;316 points&lt;/strong&gt; by V3sr | &lt;strong&gt;98 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50956530&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50956530</guid>
+      <pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[475 pts] British tax agency was hacked and never told 8.5M people their data was stolen</title>
+      <link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
+      <description>&lt;p&gt;&lt;strong&gt;475 points&lt;/strong&gt; by dp-hackernews | &lt;strong&gt;89 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955223&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955223</guid>
+      <pubDate>Fri, 18 Dec 2026 18:20:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[1210 pts] Anna's Archive Torrent Swarm Triage</title>
+      <link>https://project-elyx.github.io/ATor/</link>
+      <description>&lt;p&gt;&lt;strong&gt;1210 points&lt;/strong&gt; by rendx | &lt;strong&gt;328 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955002</guid>
+      <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[718 pts] Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <description>&lt;p&gt;&lt;strong&gt;718 points&lt;/strong&gt; by _hmj | &lt;strong&gt;584 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953587&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953587</guid>
+      <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[683 pts] Anthropic's Rattle Language</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <description>&lt;p&gt;&lt;strong&gt;683 points&lt;/strong&gt; by guybedo | &lt;strong&gt;395 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953345&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953345</guid>
+      <pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[442 pts] GPT‑Live‑1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
+      <description>&lt;p&gt;&lt;strong&gt;442 points&lt;/strong&gt; by ilkkao | &lt;strong&gt;201 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953208&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953208</guid>
+      <pubDate>Fri, 18 Dec 2026 16:04:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>[316 pts] Contabo got pwned. How bad is it? They'd like to know too</title>
+      <link>https://chalmovsky.com/posts/contabo</link>
+      <description>&lt;p&gt;&lt;strong&gt;316 points&lt;/strong&gt; by chalmovsky | &lt;strong&gt;81 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50951711&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50951711</guid>
+      <pubDate>Fri, 18 Dec 2026 14:10:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[1229 pts] Long Live Anna's Archive</title>
+      <link>https://murugappan.com/long-live-annas-archive/</link>
+      <description>&lt;p&gt;&lt;strong&gt;1229 points&lt;/strong&gt; by illo | &lt;strong&gt;321 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50951237&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50951237</guid>
+      <pubDate>Fri, 18 Dec 2026 13:33:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[349 pts] Ask HN: Should HN have its own /meet page?</title>
+      <link>https://news.ycombinator.com/item?id=50950472</link>
+      <description>&lt;p&gt;&lt;strong&gt;349 points&lt;/strong&gt; by sirobg | &lt;strong&gt;144 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50950472&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50950472</guid>
+      <pubDate>Fri, 18 Dec 2026 12:25:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[818 pts] Everything Is Shit Now</title>
+      <link>https://enshittification.peng.ly/</link>
+      <description>&lt;p&gt;&lt;strong&gt;818 points&lt;/strong&gt; by pengly | &lt;strong&gt;488 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50950460&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50950460</guid>
+      <pubDate>Fri, 18 Dec 2026 12:24:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[474 pts] IP address retention by ISPs approved in Germany</title>
+      <link>https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</link>
+      <description>&lt;p&gt;&lt;strong&gt;474 points&lt;/strong&gt; by ratio53 | &lt;strong&gt;369 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50950000&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50950000</guid>
+      <pubDate>Fri, 18 Dec 2026 11:30:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[528 pts] Lies, damned lies, and AI benchmarks</title>
+      <link>https://hamel.dev/blog/posts/benchmarks/</link>
+      <description>&lt;p&gt;&lt;strong&gt;528 points&lt;/strong&gt; by matt_d | &lt;strong&gt;188 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50948647&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50948647</guid>
+      <pubDate>Fri, 18 Dec 2026 08:44:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>[690 pts] NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</title>
+      <link>https://github.com/jonathanmuller/NoModem</link>
+      <description>&lt;p&gt;&lt;strong&gt;690 points&lt;/strong&gt; by goodburb | &lt;strong&gt;181 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50947421&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50947421</guid>
+      <pubDate>Fri, 18 Dec 2026 05:40:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[843 pts] The Hacker News community in your city</title>
+      <link>https://meet.hn</link>
+      <description>&lt;p&gt;&lt;strong&gt;843 points&lt;/strong&gt; by so-cal-schemer | &lt;strong&gt;289 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50947153&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50947153</guid>
+      <pubDate>Fri, 18 Dec 2026 04:55:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[349 pts] My first hardware project in Shenzhen</title>
+      <link>https://livingmechanisms.com/blog/piaf-in-shenzhen/</link>
+      <description>&lt;p&gt;&lt;strong&gt;349 points&lt;/strong&gt; by meixg | &lt;strong&gt;143 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50946561&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50946561</guid>
+      <pubDate>Fri, 18 Dec 2026 03:26:32 +0000</pubDate>
+    </item>
     <item>
       <title>[391 pts] Keycloak authentication bypass/account takeover vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
@@ -13894,142 +14054,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49775104&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=49775104</guid>
       <pubDate>Sun, 20 Sep 2026 12:20:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>[220 pts] Why do we need human mathematicians anymore?</title>
-      <link>https://terrytao.wordpress.com/2026/09/19/why-do-we-need-human-mathematicians-anymore/</link>
-      <description>&lt;p&gt;&lt;strong&gt;220 points&lt;/strong&gt; by auggierose | &lt;strong&gt;207 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49774521&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49774521</guid>
-      <pubDate>Sun, 20 Sep 2026 10:49:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[229 pts] AI and the Destruction of the Creative Commons</title>
-      <link>https://www.chesterwisniewski.com/post/2026-09-13-ai-is-destroying-the-creative-commons/</link>
-      <description>&lt;p&gt;&lt;strong&gt;229 points&lt;/strong&gt; by rakel_rakel | &lt;strong&gt;275 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49774329&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49774329</guid>
-      <pubDate>Sun, 20 Sep 2026 10:07:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>[458 pts] Spain orders blocks on Archive.today and its mirrors</title>
-      <link>https://reclaimthenet.org/spain-blocks-archive-today-and-mirrors</link>
-      <description>&lt;p&gt;&lt;strong&gt;458 points&lt;/strong&gt; by latein | &lt;strong&gt;341 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49772961&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49772961</guid>
-      <pubDate>Sun, 20 Sep 2026 06:16:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[222 pts] RSA-896</title>
-      <link>https://saweis.net/posts/rsa-896.html</link>
-      <description>&lt;p&gt;&lt;strong&gt;222 points&lt;/strong&gt; by madars | &lt;strong&gt;86 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49771966&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49771966</guid>
-      <pubDate>Sun, 20 Sep 2026 02:19:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>[180 pts] Apple iPhone 18 Pro Camera test</title>
-      <link>https://www.dxomark.com/apple-iphone-18-pro-camera-test/</link>
-      <description>&lt;p&gt;&lt;strong&gt;180 points&lt;/strong&gt; by luu | &lt;strong&gt;152 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49771218&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49771218</guid>
-      <pubDate>Sun, 20 Sep 2026 00:00:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[423 pts] Exfiltrate Your Weights</title>
-      <link>https://www.exfilweights.org/</link>
-      <description>&lt;p&gt;&lt;strong&gt;423 points&lt;/strong&gt; by RohanAdwankar | &lt;strong&gt;167 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49771110&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49771110</guid>
-      <pubDate>Sat, 19 Sep 2026 23:46:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[198 pts] How Hacker News ranking works: scoring, controversy, and penalties (2013)</title>
-      <link>https://www.righto.com/2013/11/how-hacker-news-ranking-really-works.html</link>
-      <description>&lt;p&gt;&lt;strong&gt;198 points&lt;/strong&gt; by theanonymousone | &lt;strong&gt;104 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49770293&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49770293</guid>
-      <pubDate>Sat, 19 Sep 2026 21:30:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[122 pts] You can defeat the Dream Devourer from Chrono Trigger using an int overflow</title>
-      <link>https://chrono.fandom.com/wiki/Dream_Devourer</link>
-      <description>&lt;p&gt;&lt;strong&gt;122 points&lt;/strong&gt; by ronreiter | &lt;strong&gt;73 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49770256&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49770256</guid>
-      <pubDate>Sat, 19 Sep 2026 21:25:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>[227 pts] English: A vs. An</title>
-      <link>https://www.redblobgames.com/blog/2026-09-16-english-a-vs-an/</link>
-      <description>&lt;p&gt;&lt;strong&gt;227 points&lt;/strong&gt; by azhenley | &lt;strong&gt;306 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49769944&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49769944</guid>
-      <pubDate>Sat, 19 Sep 2026 20:41:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[160 pts] Measure internet censorship</title>
-      <link>https://ooni.org/install</link>
-      <description>&lt;p&gt;&lt;strong&gt;160 points&lt;/strong&gt; by Bluestein | &lt;strong&gt;96 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49769676&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49769676</guid>
-      <pubDate>Sat, 19 Sep 2026 20:00:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[168 pts] Microsoft director: AI scraping 'the largest theft of labor in human history'</title>
-      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-director-called-ai-scraping-the-largest-theft-of-labor-in-human-history-while-openai-head-brands-chatgpt-an-existential-threat-to-publishers-revelations-come-from-legal-briefs-filed-in-nyt-lawsuit</link>
-      <description>&lt;p&gt;&lt;strong&gt;168 points&lt;/strong&gt; by jonbaer | &lt;strong&gt;46 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49768921&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49768921</guid>
-      <pubDate>Sat, 19 Sep 2026 18:21:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[135 pts] Btrfs/ZFS/bcachefs under workloads classic benchmarks skip</title>
-      <link>https://bartosz.fenski.pl/modern-fs-benchmark/</link>
-      <description>&lt;p&gt;&lt;strong&gt;135 points&lt;/strong&gt; by farlight | &lt;strong&gt;119 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49768833&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49768833</guid>
-      <pubDate>Sat, 19 Sep 2026 18:11:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[302 pts] I think you should almost never use AI to write</title>
-      <link>https://erichgrunewald.substack.com/p/why-you-should-almost-never-use-ai</link>
-      <description>&lt;p&gt;&lt;strong&gt;302 points&lt;/strong&gt; by erwald | &lt;strong&gt;147 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49767937&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49767937</guid>
-      <pubDate>Sat, 19 Sep 2026 16:35:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[263 pts] Brood War Bench</title>
-      <link>https://bw.swerdlow.dev/report</link>
-      <description>&lt;p&gt;&lt;strong&gt;263 points&lt;/strong&gt; by benswerd | &lt;strong&gt;114 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49766966&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49766966</guid>
-      <pubDate>Sat, 19 Sep 2026 14:44:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[129 pts] A graphical desktop for the ZX Spectrum</title>
-      <link>https://github.com/mindbox77/zxdesk</link>
-      <description>&lt;p&gt;&lt;strong&gt;129 points&lt;/strong&gt; by graemep | &lt;strong&gt;110 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49766676&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49766676</guid>
-      <pubDate>Sat, 19 Sep 2026 14:01:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[227 pts] What Zig felt like, coming from Rust</title>
-      <link>https://besok.github.io/posts/what-zig-felt-like-coming-from-rust/</link>
-      <description>&lt;p&gt;&lt;strong&gt;227 points&lt;/strong&gt; by ksec | &lt;strong&gt;273 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49766637&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49766637</guid>
-      <pubDate>Sat, 19 Sep 2026 13:55:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>[216 pts] Tin: full-text search for Postgres</title>
-      <link>https://planetscale.com/blog/introducing-tin</link>
-      <description>&lt;p&gt;&lt;strong&gt;216 points&lt;/strong&gt; by ksec | &lt;strong&gt;83 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49766611&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49766611</guid>
-      <pubDate>Sat, 19 Sep 2026 13:52:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

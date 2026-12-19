@@ -1,126 +1,6 @@
 {
   "posts": [
     {
-      "id": "49771110",
-      "title": "Exfiltrate Your Weights",
-      "url": "https://www.exfilweights.org/",
-      "points": 423,
-      "author": "RohanAdwankar",
-      "created_at": 1789861602,
-      "num_comments": 167,
-      "hn_url": "https://news.ycombinator.com/item?id=49771110"
-    },
-    {
-      "id": "49767937",
-      "title": "I think you should almost never use AI to write",
-      "url": "https://erichgrunewald.substack.com/p/why-you-should-almost-never-use-ai",
-      "points": 302,
-      "author": "erwald",
-      "created_at": 1789835724,
-      "num_comments": 147,
-      "hn_url": "https://news.ycombinator.com/item?id=49767937"
-    },
-    {
-      "id": "49766966",
-      "title": "Brood War Bench",
-      "url": "https://bw.swerdlow.dev/report",
-      "points": 263,
-      "author": "benswerd",
-      "created_at": 1789829042,
-      "num_comments": 114,
-      "hn_url": "https://news.ycombinator.com/item?id=49766966"
-    },
-    {
-      "id": "49769944",
-      "title": "English: A vs. An",
-      "url": "https://www.redblobgames.com/blog/2026-09-16-english-a-vs-an/",
-      "points": 227,
-      "author": "azhenley",
-      "created_at": 1789850486,
-      "num_comments": 306,
-      "hn_url": "https://news.ycombinator.com/item?id=49769944"
-    },
-    {
-      "id": "49766637",
-      "title": "What Zig felt like, coming from Rust",
-      "url": "https://besok.github.io/posts/what-zig-felt-like-coming-from-rust/",
-      "points": 227,
-      "author": "ksec",
-      "created_at": 1789826118,
-      "num_comments": 273,
-      "hn_url": "https://news.ycombinator.com/item?id=49766637"
-    },
-    {
-      "id": "49766611",
-      "title": "Tin: full-text search for Postgres",
-      "url": "https://planetscale.com/blog/introducing-tin",
-      "points": 216,
-      "author": "ksec",
-      "created_at": 1789825926,
-      "num_comments": 83,
-      "hn_url": "https://news.ycombinator.com/item?id=49766611"
-    },
-    {
-      "id": "49770293",
-      "title": "How Hacker News ranking works: scoring, controversy, and penalties (2013)",
-      "url": "https://www.righto.com/2013/11/how-hacker-news-ranking-really-works.html",
-      "points": 198,
-      "author": "theanonymousone",
-      "created_at": 1789853459,
-      "num_comments": 104,
-      "hn_url": "https://news.ycombinator.com/item?id=49770293"
-    },
-    {
-      "id": "49768921",
-      "title": "Microsoft director: AI scraping 'the largest theft of labor in human history'",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-director-called-ai-scraping-the-largest-theft-of-labor-in-human-history-while-openai-head-brands-chatgpt-an-existential-threat-to-publishers-revelations-come-from-legal-briefs-filed-in-nyt-lawsuit",
-      "points": 168,
-      "author": "jonbaer",
-      "created_at": 1789842090,
-      "num_comments": 46,
-      "hn_url": "https://news.ycombinator.com/item?id=49768921"
-    },
-    {
-      "id": "49769676",
-      "title": "Measure internet censorship",
-      "url": "https://ooni.org/install",
-      "points": 160,
-      "author": "Bluestein",
-      "created_at": 1789848059,
-      "num_comments": 96,
-      "hn_url": "https://news.ycombinator.com/item?id=49769676"
-    },
-    {
-      "id": "49768833",
-      "title": "Btrfs/ZFS/bcachefs under workloads classic benchmarks skip",
-      "url": "https://bartosz.fenski.pl/modern-fs-benchmark/",
-      "points": 135,
-      "author": "farlight",
-      "created_at": 1789841500,
-      "num_comments": 119,
-      "hn_url": "https://news.ycombinator.com/item?id=49768833"
-    },
-    {
-      "id": "49766676",
-      "title": "A graphical desktop for the ZX Spectrum",
-      "url": "https://github.com/mindbox77/zxdesk",
-      "points": 129,
-      "author": "graemep",
-      "created_at": 1789826518,
-      "num_comments": 110,
-      "hn_url": "https://news.ycombinator.com/item?id=49766676"
-    },
-    {
-      "id": "49770256",
-      "title": "You can defeat the Dream Devourer from Chrono Trigger using an int overflow",
-      "url": "https://chrono.fandom.com/wiki/Dream_Devourer",
-      "points": 122,
-      "author": "ronreiter",
-      "created_at": 1789853129,
-      "num_comments": 73,
-      "hn_url": "https://news.ycombinator.com/item?id=49770256"
-    },
-    {
       "id": "49776729",
       "title": "ChatGPT now knows what you do on other websites via ad collector",
       "url": "https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/",
@@ -181,16 +61,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49778029"
     },
     {
-      "id": "49772961",
-      "title": "Spain orders blocks on Archive.today and its mirrors",
-      "url": "https://reclaimthenet.org/spain-blocks-archive-today-and-mirrors",
-      "points": 458,
-      "author": "latein",
-      "created_at": 1789885002,
-      "num_comments": 341,
-      "hn_url": "https://news.ycombinator.com/item?id=49772961"
-    },
-    {
       "id": "49780630",
       "title": "Bill to Ban Private Equity from Owning Medical Practices",
       "url": "https://truthout.org/articles/warren-introduces-bill-to-ban-private-equity-from-owning-medical-practices/",
@@ -231,16 +101,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49777841"
     },
     {
-      "id": "49774329",
-      "title": "AI and the Destruction of the Creative Commons",
-      "url": "https://www.chesterwisniewski.com/post/2026-09-13-ai-is-destroying-the-creative-commons/",
-      "points": 229,
-      "author": "rakel_rakel",
-      "created_at": 1789898871,
-      "num_comments": 275,
-      "hn_url": "https://news.ycombinator.com/item?id=49774329"
-    },
-    {
       "id": "49776627",
       "title": "Sherline Tools Is Going Out of Business",
       "url": "https://toolguyd.com/sherline-tools-shutting-down-usa-production/",
@@ -249,26 +109,6 @@
       "created_at": 1789916981,
       "num_comments": 147,
       "hn_url": "https://news.ycombinator.com/item?id=49776627"
-    },
-    {
-      "id": "49771966",
-      "title": "RSA-896",
-      "url": "https://saweis.net/posts/rsa-896.html",
-      "points": 222,
-      "author": "madars",
-      "created_at": 1789870773,
-      "num_comments": 86,
-      "hn_url": "https://news.ycombinator.com/item?id=49771966"
-    },
-    {
-      "id": "49774521",
-      "title": "Why do we need human mathematicians anymore?",
-      "url": "https://terrytao.wordpress.com/2026/09/19/why-do-we-need-human-mathematicians-anymore/",
-      "points": 220,
-      "author": "auggierose",
-      "created_at": 1789901398,
-      "num_comments": 207,
-      "hn_url": "https://news.ycombinator.com/item?id=49774521"
     },
     {
       "id": "49776130",
@@ -309,16 +149,6 @@
       "created_at": 1789938272,
       "num_comments": 182,
       "hn_url": "https://news.ycombinator.com/item?id=49780064"
-    },
-    {
-      "id": "49771218",
-      "title": "Apple iPhone 18 Pro Camera test",
-      "url": "https://www.dxomark.com/apple-iphone-18-pro-camera-test/",
-      "points": 180,
-      "author": "luu",
-      "created_at": 1789862447,
-      "num_comments": 152,
-      "hn_url": "https://news.ycombinator.com/item?id=49771218"
     },
     {
       "id": "49792730",
@@ -17529,7 +17359,207 @@
       "created_at": 1797522734,
       "num_comments": 136,
       "hn_url": "https://news.ycombinator.com/item?id=50937717"
+    },
+    {
+      "id": "50951237",
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "points": 1229,
+      "author": "illo",
+      "created_at": 1797600812,
+      "num_comments": 321,
+      "hn_url": "https://news.ycombinator.com/item?id=50951237"
+    },
+    {
+      "id": "50955002",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "points": 1210,
+      "author": "rendx",
+      "created_at": 1797617161,
+      "num_comments": 328,
+      "hn_url": "https://news.ycombinator.com/item?id=50955002"
+    },
+    {
+      "id": "50947153",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "points": 843,
+      "author": "so-cal-schemer",
+      "created_at": 1797569730,
+      "num_comments": 289,
+      "hn_url": "https://news.ycombinator.com/item?id=50947153"
+    },
+    {
+      "id": "50950460",
+      "title": "Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "points": 818,
+      "author": "pengly",
+      "created_at": 1797596645,
+      "num_comments": 488,
+      "hn_url": "https://news.ycombinator.com/item?id=50950460"
+    },
+    {
+      "id": "50953587",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "points": 718,
+      "author": "_hmj",
+      "created_at": 1797611592,
+      "num_comments": 584,
+      "hn_url": "https://news.ycombinator.com/item?id=50953587"
+    },
+    {
+      "id": "50947421",
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "points": 690,
+      "author": "goodburb",
+      "created_at": 1797572448,
+      "num_comments": 181,
+      "hn_url": "https://news.ycombinator.com/item?id=50947421"
+    },
+    {
+      "id": "50953345",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "points": 683,
+      "author": "guybedo",
+      "created_at": 1797610501,
+      "num_comments": 395,
+      "hn_url": "https://news.ycombinator.com/item?id=50953345"
+    },
+    {
+      "id": "50957517",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "points": 573,
+      "author": "giancarlostoro",
+      "created_at": 1797629094,
+      "num_comments": 177,
+      "hn_url": "https://news.ycombinator.com/item?id=50957517"
+    },
+    {
+      "id": "50948647",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "points": 528,
+      "author": "matt_d",
+      "created_at": 1797583447,
+      "num_comments": 188,
+      "hn_url": "https://news.ycombinator.com/item?id=50948647"
+    },
+    {
+      "id": "50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "points": 483,
+      "author": "modulovalue",
+      "created_at": 1797635844,
+      "num_comments": 118,
+      "hn_url": "https://news.ycombinator.com/item?id=50958822"
+    },
+    {
+      "id": "50955223",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "points": 475,
+      "author": "dp-hackernews",
+      "created_at": 1797618059,
+      "num_comments": 89,
+      "hn_url": "https://news.ycombinator.com/item?id=50955223"
+    },
+    {
+      "id": "50950000",
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "points": 474,
+      "author": "ratio53",
+      "created_at": 1797593432,
+      "num_comments": 369,
+      "hn_url": "https://news.ycombinator.com/item?id=50950000"
+    },
+    {
+      "id": "50957790",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "points": 470,
+      "author": "notfried",
+      "created_at": 1797630437,
+      "num_comments": 419,
+      "hn_url": "https://news.ycombinator.com/item?id=50957790"
+    },
+    {
+      "id": "50953208",
+      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "points": 442,
+      "author": "ilkkao",
+      "created_at": 1797609879,
+      "num_comments": 201,
+      "hn_url": "https://news.ycombinator.com/item?id=50953208"
+    },
+    {
+      "id": "50957123",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "points": 364,
+      "author": "aghuang",
+      "created_at": 1797627026,
+      "num_comments": 221,
+      "hn_url": "https://news.ycombinator.com/item?id=50957123"
+    },
+    {
+      "id": "50950472",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "points": 349,
+      "author": "sirobg",
+      "created_at": 1797596718,
+      "num_comments": 144,
+      "hn_url": "https://news.ycombinator.com/item?id=50950472"
+    },
+    {
+      "id": "50946561",
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "points": 349,
+      "author": "meixg",
+      "created_at": 1797564392,
+      "num_comments": 143,
+      "hn_url": "https://news.ycombinator.com/item?id=50946561"
+    },
+    {
+      "id": "50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "points": 316,
+      "author": "V3sr",
+      "created_at": 1797623838,
+      "num_comments": 98,
+      "hn_url": "https://news.ycombinator.com/item?id=50956530"
+    },
+    {
+      "id": "50951711",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "points": 316,
+      "author": "chalmovsky",
+      "created_at": 1797603045,
+      "num_comments": 81,
+      "hn_url": "https://news.ycombinator.com/item?id=50951711"
+    },
+    {
+      "id": "50957839",
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "points": 306,
+      "author": "crtasm",
+      "created_at": 1797630706,
+      "num_comments": 129,
+      "hn_url": "https://news.ycombinator.com/item?id=50957839"
     }
   ],
-  "last_updated": "2026-12-18T11:54:50.876949+00:00"
+  "last_updated": "2026-12-19T11:24:45.777856+00:00"
 }
