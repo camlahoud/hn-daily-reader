@@ -1,156 +1,6 @@
 {
   "posts": [
     {
-      "id": "49776729",
-      "title": "ChatGPT now knows what you do on other websites via ad collector",
-      "url": "https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/",
-      "points": 722,
-      "author": "lmbbuchodi",
-      "created_at": 1789917524,
-      "num_comments": 386,
-      "hn_url": "https://news.ycombinator.com/item?id=49776729"
-    },
-    {
-      "id": "49775499",
-      "title": "Qwen Image 2.1",
-      "url": "https://qwen.ai/blog?id=qwen-image-2.1",
-      "points": 661,
-      "author": "jmillikin",
-      "created_at": 1789909765,
-      "num_comments": 183,
-      "hn_url": "https://news.ycombinator.com/item?id=49775499"
-    },
-    {
-      "id": "49776699",
-      "title": "Pirate Face Rescues LLM Models from Deletion",
-      "url": "https://pirateface.co/",
-      "points": 537,
-      "author": "skepticalgenius",
-      "created_at": 1789917367,
-      "num_comments": 143,
-      "hn_url": "https://news.ycombinator.com/item?id=49776699"
-    },
-    {
-      "id": "49780797",
-      "title": "AX \u2013 Google\u2019s Open Agentic Orchestrator",
-      "url": "https://agentexecutor.io",
-      "points": 530,
-      "author": "blazarquasar",
-      "created_at": 1789943563,
-      "num_comments": 232,
-      "hn_url": "https://news.ycombinator.com/item?id=49780797"
-    },
-    {
-      "id": "49780820",
-      "title": "What happened to the Snowden archive",
-      "url": "https://libroot.org/posts/what-happened-to-the-snowden-archive",
-      "points": 500,
-      "author": "EXHades",
-      "created_at": 1789943749,
-      "num_comments": 342,
-      "hn_url": "https://news.ycombinator.com/item?id=49780820"
-    },
-    {
-      "id": "49778029",
-      "title": "Samsung is expected to more than double output of its HBM4 and HBM4E DRAM",
-      "url": "https://en.sedaily.com/finance/2026/09/20/samsung-to-double-hbm4-output-next-year-sources-say",
-      "points": 491,
-      "author": "giuliomagnifico",
-      "created_at": 1789925930,
-      "num_comments": 342,
-      "hn_url": "https://news.ycombinator.com/item?id=49778029"
-    },
-    {
-      "id": "49780630",
-      "title": "Bill to Ban Private Equity from Owning Medical Practices",
-      "url": "https://truthout.org/articles/warren-introduces-bill-to-ban-private-equity-from-owning-medical-practices/",
-      "points": 449,
-      "author": "paimapi",
-      "created_at": 1789942426,
-      "num_comments": 317,
-      "hn_url": "https://news.ycombinator.com/item?id=49780630"
-    },
-    {
-      "id": "49777467",
-      "title": "I am often wrong",
-      "url": "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html",
-      "points": 256,
-      "author": "bcherny",
-      "created_at": 1789922506,
-      "num_comments": 186,
-      "hn_url": "https://news.ycombinator.com/item?id=49777467"
-    },
-    {
-      "id": "49776717",
-      "title": "Singapore\u2019s National Library Board offers micropayments to build reading habits",
-      "url": "https://www.gadgetreview.com/singapore-is-paying-people-to-put-down-their-phones-and-read-books",
-      "points": 254,
-      "author": "geox",
-      "created_at": 1789917485,
-      "num_comments": 114,
-      "hn_url": "https://news.ycombinator.com/item?id=49776717"
-    },
-    {
-      "id": "49777841",
-      "title": "US Revokes Limits on Power Plants' Climate Pollution",
-      "url": "https://text.hrw.org/news/2026/09/17/us-revokes-limits-on-power-plants-climate-pollution",
-      "points": 241,
-      "author": "DeepLogin",
-      "created_at": 1789924792,
-      "num_comments": 249,
-      "hn_url": "https://news.ycombinator.com/item?id=49777841"
-    },
-    {
-      "id": "49776627",
-      "title": "Sherline Tools Is Going Out of Business",
-      "url": "https://toolguyd.com/sherline-tools-shutting-down-usa-production/",
-      "points": 225,
-      "author": "tliltocatl",
-      "created_at": 1789916981,
-      "num_comments": 147,
-      "hn_url": "https://news.ycombinator.com/item?id=49776627"
-    },
-    {
-      "id": "49776130",
-      "title": "The senior engineer death spiral",
-      "url": "https://sunilpai.dev/posts/the-senior-engineer-death-spiral/",
-      "points": 200,
-      "author": "nsavage",
-      "created_at": 1789913774,
-      "num_comments": 109,
-      "hn_url": "https://news.ycombinator.com/item?id=49776130"
-    },
-    {
-      "id": "49775104",
-      "title": "The LLMentalist Effect (2023)",
-      "url": "https://softwarecrisis.dev/letters/llmentalist/",
-      "points": 199,
-      "author": "jalev",
-      "created_at": 1789906813,
-      "num_comments": 274,
-      "hn_url": "https://news.ycombinator.com/item?id=49775104"
-    },
-    {
-      "id": "49779329",
-      "title": "MCP was always a bad idea?",
-      "url": "https://maharship.com/blog/why-mcp-was-always-a-bad-idea/",
-      "points": 190,
-      "author": "maharshi365",
-      "created_at": 1789933480,
-      "num_comments": 148,
-      "hn_url": "https://news.ycombinator.com/item?id=49779329"
-    },
-    {
-      "id": "49780064",
-      "title": "Nobody pays for FOSS, we can force them to",
-      "url": "https://seldo.com/posts/nobody-pays-for-open-source-we-can-force-them-to/",
-      "points": 184,
-      "author": "Muhammad523",
-      "created_at": 1789938272,
-      "num_comments": 182,
-      "hn_url": "https://news.ycombinator.com/item?id=49780064"
-    },
-    {
       "id": "49792730",
       "title": "MiMo v2.6",
       "url": "https://mimo.xiaomi.com/mimo-v2-6",
@@ -181,16 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49794330"
     },
     {
-      "id": "49785429",
-      "title": "ZuckOff Know when a camera is in the room",
-      "url": "https://zuckoff.app/",
-      "points": 599,
-      "author": "Bluestein",
-      "created_at": 1789986794,
-      "num_comments": 4,
-      "hn_url": "https://news.ycombinator.com/item?id=49785429"
-    },
-    {
       "id": "49787436",
       "title": "What Sun got wrong",
       "url": "https://bcantrill.dtrace.org/2026/09/20/what-sun-got-wrong/",
@@ -211,16 +51,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49788838"
     },
     {
-      "id": "49784336",
-      "title": "Disney+: New user agreement allows ads before movies in all subscriptions",
-      "url": "https://consumerrights.wiki/w/Disney%2B_ad_policy_change",
-      "points": 499,
-      "author": "DeepLogin",
-      "created_at": 1789977328,
-      "num_comments": 354,
-      "hn_url": "https://news.ycombinator.com/item?id=49784336"
-    },
-    {
       "id": "49794615",
       "title": "Spymarks, Not Watermarks",
       "url": "https://brand.io/article/spymarks/",
@@ -229,16 +59,6 @@
       "created_at": 1790031829,
       "num_comments": 117,
       "hn_url": "https://news.ycombinator.com/item?id=49794615"
-    },
-    {
-      "id": "49783999",
-      "title": "Kev: Tiny Jev-like family of decision models built on top of Qwen3.5",
-      "url": "https://github.com/jaredpalmer/kev/tree/main",
-      "points": 438,
-      "author": "tosh",
-      "created_at": 1789974715,
-      "num_comments": 196,
-      "hn_url": "https://news.ycombinator.com/item?id=49783999"
     },
     {
       "id": "49792342",
@@ -271,26 +91,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49789224"
     },
     {
-      "id": "49785397",
-      "title": "ZuckOff is a free app that sees Meta glasses before they see you",
-      "url": "https://www.wired.me/story/meta-smart-glasses-detector-app-zuckoff",
-      "points": 390,
-      "author": "choult",
-      "created_at": 1789986470,
-      "num_comments": 342,
-      "hn_url": "https://news.ycombinator.com/item?id=49785397"
-    },
-    {
-      "id": "49783495",
-      "title": "Grim Fandango Puzzle Document (1996) [pdf]",
-      "url": "http://gameshelf.jmac.org/2008/11/13/GrimPuzzleDoc_small.pdf",
-      "points": 369,
-      "author": "kelseyfrog",
-      "created_at": 1789970122,
-      "num_comments": 95,
-      "hn_url": "https://news.ycombinator.com/item?id=49783495"
-    },
-    {
       "id": "49790409",
       "title": "Turn off and restrict access to Apple Intelligence features on Mac",
       "url": "https://support.apple.com/guide/mac-help/turn-restrict-access-apple-intelligence-mchlb2e44f94/mac",
@@ -299,26 +99,6 @@
       "created_at": 1790011821,
       "num_comments": 199,
       "hn_url": "https://news.ycombinator.com/item?id=49790409"
-    },
-    {
-      "id": "49783133",
-      "title": "Show HN: Mini-AGI \u2013 Dynamic continual learning model trained on 8GB VRAM",
-      "url": "https://github.com/volotat/mini-AGI/",
-      "points": 263,
-      "author": "volotat",
-      "created_at": 1789965757,
-      "num_comments": 60,
-      "hn_url": "https://news.ycombinator.com/item?id=49783133"
-    },
-    {
-      "id": "49783101",
-      "title": "Heretic removes restrictions from language models",
-      "url": "https://heretic-project.org/",
-      "points": 252,
-      "author": "Bluestein",
-      "created_at": 1789965322,
-      "num_comments": 107,
-      "hn_url": "https://news.ycombinator.com/item?id=49783101"
     },
     {
       "id": "49787313",
@@ -17559,7 +17339,207 @@
       "created_at": 1797630706,
       "num_comments": 129,
       "hn_url": "https://news.ycombinator.com/item?id=50957839"
+    },
+    {
+      "id": "50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "points": 2501,
+      "author": "fauigerzigerk",
+      "created_at": 1797689184,
+      "num_comments": 848,
+      "hn_url": "https://news.ycombinator.com/item?id=50965083"
+    },
+    {
+      "id": "50966598",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "points": 1943,
+      "author": "grej",
+      "created_at": 1797696891,
+      "num_comments": 450,
+      "hn_url": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
+      "id": "50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "points": 1511,
+      "author": "f6v",
+      "created_at": 1797704970,
+      "num_comments": 472,
+      "hn_url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "id": "50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "points": 1137,
+      "author": "0-day",
+      "created_at": 1797667499,
+      "num_comments": 362,
+      "hn_url": "https://news.ycombinator.com/item?id=50962809"
+    },
+    {
+      "id": "50971112",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "points": 804,
+      "author": "lukasschwab",
+      "created_at": 1797720427,
+      "num_comments": 368,
+      "hn_url": "https://news.ycombinator.com/item?id=50971112"
+    },
+    {
+      "id": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "points": 783,
+      "author": "surprisetalk",
+      "created_at": 1797644719,
+      "num_comments": 798,
+      "hn_url": "https://news.ycombinator.com/item?id=50960304"
+    },
+    {
+      "id": "50968901",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "points": 712,
+      "author": "neya",
+      "created_at": 1797707901,
+      "num_comments": 123,
+      "hn_url": "https://news.ycombinator.com/item?id=50968901"
+    },
+    {
+      "id": "50964784",
+      "title": "The wastefulness of tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "points": 439,
+      "author": "ExMachina73",
+      "created_at": 1797687002,
+      "num_comments": 294,
+      "hn_url": "https://news.ycombinator.com/item?id=50964784"
+    },
+    {
+      "id": "50960211",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "points": 432,
+      "author": "cwaffles",
+      "created_at": 1797643904,
+      "num_comments": 269,
+      "hn_url": "https://news.ycombinator.com/item?id=50960211"
+    },
+    {
+      "id": "50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "points": 419,
+      "author": "qwertyforce",
+      "created_at": 1797649638,
+      "num_comments": 157,
+      "hn_url": "https://news.ycombinator.com/item?id=50960937"
+    },
+    {
+      "id": "50965110",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "points": 391,
+      "author": "mwcampbell",
+      "created_at": 1797689405,
+      "num_comments": 44,
+      "hn_url": "https://news.ycombinator.com/item?id=50965110"
+    },
+    {
+      "id": "50965782",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "points": 383,
+      "author": "taubek",
+      "created_at": 1797693345,
+      "num_comments": 349,
+      "hn_url": "https://news.ycombinator.com/item?id=50965782"
+    },
+    {
+      "id": "50961743",
+      "title": "\u201cReject all\u201d didn\u2019t stop tracking on popular websites where the click worked",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "points": 369,
+      "author": "ravipatib",
+      "created_at": 1797657430,
+      "num_comments": 189,
+      "hn_url": "https://news.ycombinator.com/item?id=50961743"
+    },
+    {
+      "id": "50961166",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "points": 356,
+      "author": "thunderbong",
+      "created_at": 1797652115,
+      "num_comments": 180,
+      "hn_url": "https://news.ycombinator.com/item?id=50961166"
+    },
+    {
+      "id": "50964854",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "points": 338,
+      "author": "pseudolus",
+      "created_at": 1797687562,
+      "num_comments": 216,
+      "hn_url": "https://news.ycombinator.com/item?id=50964854"
+    },
+    {
+      "id": "50966333",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "points": 336,
+      "author": "ohy",
+      "created_at": 1797695913,
+      "num_comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=50966333"
+    },
+    {
+      "id": "50961089",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "points": 303,
+      "author": "kuahyeow",
+      "created_at": 1797651147,
+      "num_comments": 42,
+      "hn_url": "https://news.ycombinator.com/item?id=50961089"
+    },
+    {
+      "id": "50970379",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "points": 263,
+      "author": "xains",
+      "created_at": 1797715761,
+      "num_comments": 63,
+      "hn_url": "https://news.ycombinator.com/item?id=50970379"
+    },
+    {
+      "id": "50968279",
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "points": 240,
+      "author": "ivewonyoung",
+      "created_at": 1797704610,
+      "num_comments": 121,
+      "hn_url": "https://news.ycombinator.com/item?id=50968279"
+    },
+    {
+      "id": "50968602",
+      "title": "It's Time to Declaude",
+      "url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "points": 181,
+      "author": "airstrike",
+      "created_at": 1797706274,
+      "num_comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=50968602"
     }
   ],
-  "last_updated": "2026-12-19T11:24:45.777856+00:00"
+  "last_updated": "2026-12-20T11:32:03.964465+00:00"
 }
