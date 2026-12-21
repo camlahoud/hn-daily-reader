@@ -1,136 +1,6 @@
 {
   "posts": [
     {
-      "id": "49792730",
-      "title": "MiMo v2.6",
-      "url": "https://mimo.xiaomi.com/mimo-v2-6",
-      "points": 919,
-      "author": "volf_",
-      "created_at": 1790021532,
-      "num_comments": 412,
-      "hn_url": "https://news.ycombinator.com/item?id=49792730"
-    },
-    {
-      "id": "49787726",
-      "title": "Attention is all you have",
-      "url": "https://alicegg.tech/2026/09/21/attention",
-      "points": 827,
-      "author": "zer0tonin",
-      "created_at": 1790000816,
-      "num_comments": 246,
-      "hn_url": "https://news.ycombinator.com/item?id=49787726"
-    },
-    {
-      "id": "49794330",
-      "title": "I don't want to read what you didn't write",
-      "url": "https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/",
-      "points": 707,
-      "author": "mooreds",
-      "created_at": 1790029841,
-      "num_comments": 289,
-      "hn_url": "https://news.ycombinator.com/item?id=49794330"
-    },
-    {
-      "id": "49787436",
-      "title": "What Sun got wrong",
-      "url": "https://bcantrill.dtrace.org/2026/09/20/what-sun-got-wrong/",
-      "points": 596,
-      "author": "chmaynard",
-      "created_at": 1789999398,
-      "num_comments": 346,
-      "hn_url": "https://news.ycombinator.com/item?id=49787436"
-    },
-    {
-      "id": "49788838",
-      "title": "Grok 4.7",
-      "url": "https://x.ai/news/grok-4-7",
-      "points": 580,
-      "author": "meetpateltech",
-      "created_at": 1790005815,
-      "num_comments": 489,
-      "hn_url": "https://news.ycombinator.com/item?id=49788838"
-    },
-    {
-      "id": "49794615",
-      "title": "Spymarks, Not Watermarks",
-      "url": "https://brand.io/article/spymarks/",
-      "points": 460,
-      "author": "possibilistic",
-      "created_at": 1790031829,
-      "num_comments": 117,
-      "hn_url": "https://news.ycombinator.com/item?id=49794615"
-    },
-    {
-      "id": "49792342",
-      "title": "Transformers Explained Visually",
-      "url": "https://poloclub.github.io/transformer-explainer/",
-      "points": 430,
-      "author": "aray07",
-      "created_at": 1790019829,
-      "num_comments": 66,
-      "hn_url": "https://news.ycombinator.com/item?id=49792342"
-    },
-    {
-      "id": "49791939",
-      "title": "NASA\u2019s Mars Sample Return mission is dead",
-      "url": "https://www.science.org/content/article/nasa-s-mars-sample-return-mission-dead",
-      "points": 392,
-      "author": "Muhammad523",
-      "created_at": 1790018052,
-      "num_comments": 333,
-      "hn_url": "https://news.ycombinator.com/item?id=49791939"
-    },
-    {
-      "id": "49789224",
-      "title": "Fable 5 \u2013 Median thinking declined in August",
-      "url": "https://twitter.com/Lon/status/2101793422487204027",
-      "points": 391,
-      "author": "espeed",
-      "created_at": 1790007237,
-      "num_comments": 278,
-      "hn_url": "https://news.ycombinator.com/item?id=49789224"
-    },
-    {
-      "id": "49790409",
-      "title": "Turn off and restrict access to Apple Intelligence features on Mac",
-      "url": "https://support.apple.com/guide/mac-help/turn-restrict-access-apple-intelligence-mchlb2e44f94/mac",
-      "points": 321,
-      "author": "alwillis",
-      "created_at": 1790011821,
-      "num_comments": 199,
-      "hn_url": "https://news.ycombinator.com/item?id=49790409"
-    },
-    {
-      "id": "49787313",
-      "title": "M5 Ultra Mac Studio Review",
-      "url": "https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/",
-      "points": 250,
-      "author": "piotrgrabowski",
-      "created_at": 1789998807,
-      "num_comments": 248,
-      "hn_url": "https://news.ycombinator.com/item?id=49787313"
-    },
-    {
-      "id": "49792067",
-      "title": "AI coding has made CI a bottleneck, so we reworked ours to keep up",
-      "url": "https://linear.app/now/ci-bottleneck-reworked",
-      "points": 248,
-      "author": "julian_digital",
-      "created_at": 1790018613,
-      "num_comments": 280,
-      "hn_url": "https://news.ycombinator.com/item?id=49792067"
-    },
-    {
-      "id": "49786689",
-      "title": "Raspberry Pi blocks changing RAM chips",
-      "url": "https://forums.raspberrypi.com/viewtopic.php?p=2380887#p2380888",
-      "points": 243,
-      "author": "edandersen",
-      "created_at": 1789995264,
-      "num_comments": 194,
-      "hn_url": "https://news.ycombinator.com/item?id=49786689"
-    },
-    {
       "id": "49803892",
       "title": "Claude Opus 5.5",
       "url": "https://www.anthropic.com/claude-opus-5-5",
@@ -149,16 +19,6 @@
       "created_at": 1790100034,
       "num_comments": 746,
       "hn_url": "https://news.ycombinator.com/item?id=49805509"
-    },
-    {
-      "id": "49797982",
-      "title": "I said no and Apple said yes",
-      "url": "https://dbushell.com/2026/09/22/apple-intelligence/",
-      "points": 827,
-      "author": "thatslast",
-      "created_at": 1790064295,
-      "num_comments": 669,
-      "hn_url": "https://news.ycombinator.com/item?id=49797982"
     },
     {
       "id": "49801939",
@@ -181,16 +41,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49806430"
     },
     {
-      "id": "49801324",
-      "title": "OpenAI GPT\u20136 Astra breaks Enigma message that has resisted solution since 2005",
-      "url": "https://www.cryptocellar.org/bgac/the-mvueh-break.html",
-      "points": 663,
-      "author": "sohkamyung",
-      "created_at": 1790085135,
-      "num_comments": 387,
-      "hn_url": "https://news.ycombinator.com/item?id=49801324"
-    },
-    {
       "id": "49805278",
       "title": "'We hacked the FBI:' Hackers say they have data on all FBI employees",
       "url": "https://www.404media.co/we-hacked-the-fbi-hackers-say-they-have-data-on-all-fbi-employees/",
@@ -199,26 +49,6 @@
       "created_at": 1790099162,
       "num_comments": 450,
       "hn_url": "https://news.ycombinator.com/item?id=49805278"
-    },
-    {
-      "id": "49797323",
-      "title": "Can gzip be a language model?",
-      "url": "https://nathan.rs/posts/gzip-lm/",
-      "points": 390,
-      "author": "networked",
-      "created_at": 1790057319,
-      "num_comments": 154,
-      "hn_url": "https://news.ycombinator.com/item?id=49797323"
-    },
-    {
-      "id": "49799965",
-      "title": "AI Has No Wisdom and Neither Will You",
-      "url": "https://alexn.org/blog/2026/09/22/ai-has-no-wisdom-and-neither-will-you/",
-      "points": 377,
-      "author": "dimonomid",
-      "created_at": 1790079069,
-      "num_comments": 528,
-      "hn_url": "https://news.ycombinator.com/item?id=49799965"
     },
     {
       "id": "49808023",
@@ -281,16 +111,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49803863"
     },
     {
-      "id": "49798204",
-      "title": "AMD's random number generator can't generate a 0?",
-      "url": "https://board.flatassembler.net/topic.php?t=24261",
-      "points": 262,
-      "author": "BruceEel",
-      "created_at": 1790066383,
-      "num_comments": 199,
-      "hn_url": "https://news.ycombinator.com/item?id=49798204"
-    },
-    {
       "id": "49806335",
       "title": "SAML: A fractal of bad design",
       "url": "https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/",
@@ -301,16 +121,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49806335"
     },
     {
-      "id": "49796379",
-      "title": "What California is learning from solar panels built over irrigation canals",
-      "url": "https://www.kqed.org/science/2002033/heres-what-california-is-learning-from-solar-panels-built-over-irrigation-canals",
-      "points": 220,
-      "author": "Jtsummers",
-      "created_at": 1790046605,
-      "num_comments": 394,
-      "hn_url": "https://news.ycombinator.com/item?id=49796379"
-    },
-    {
       "id": "49803959",
       "title": "WordPress: Unauthenticated path traversal leading to conditional RCE",
       "url": "https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-7hp8-65ch-5whp",
@@ -319,16 +129,6 @@
       "created_at": 1790094825,
       "num_comments": 100,
       "hn_url": "https://news.ycombinator.com/item?id=49803959"
-    },
-    {
-      "id": "49795686",
-      "title": "People hooked on vapes try a new way to quit: cigarettes",
-      "url": "https://www.bloomberg.com/news/articles/2026-09-18/to-quit-vaping-some-are-starting-to-smoke",
-      "points": 191,
-      "author": "alephnerd",
-      "created_at": 1790040080,
-      "num_comments": 217,
-      "hn_url": "https://news.ycombinator.com/item?id=49795686"
     },
     {
       "id": "49819221",
@@ -17539,7 +17339,207 @@
       "created_at": 1797706274,
       "num_comments": 7,
       "hn_url": "https://news.ycombinator.com/item?id=50968602"
+    },
+    {
+      "id": "50976255",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "points": 1594,
+      "author": "ashbreaker",
+      "created_at": 1797770243,
+      "num_comments": 643,
+      "hn_url": "https://news.ycombinator.com/item?id=50976255"
+    },
+    {
+      "id": "50983207",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "points": 1572,
+      "author": "v_e_r_n_e",
+      "created_at": 1797810636,
+      "num_comments": 792,
+      "hn_url": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "id": "50978627",
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "points": 853,
+      "author": "aghuang",
+      "created_at": 1797784860,
+      "num_comments": 779,
+      "hn_url": "https://news.ycombinator.com/item?id=50978627"
+    },
+    {
+      "id": "50980867",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "points": 817,
+      "author": "sdko",
+      "created_at": 1797796325,
+      "num_comments": 218,
+      "hn_url": "https://news.ycombinator.com/item?id=50980867"
+    },
+    {
+      "id": "50975635",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "points": 754,
+      "author": "ferfumarma",
+      "created_at": 1797765195,
+      "num_comments": 374,
+      "hn_url": "https://news.ycombinator.com/item?id=50975635"
+    },
+    {
+      "id": "50977627",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "points": 671,
+      "author": "csomar",
+      "created_at": 1797779161,
+      "num_comments": 1382,
+      "hn_url": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+      "id": "50974454",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "points": 567,
+      "author": "colinmcd",
+      "created_at": 1797752929,
+      "num_comments": 150,
+      "hn_url": "https://news.ycombinator.com/item?id=50974454"
+    },
+    {
+      "id": "50975131",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "points": 473,
+      "author": "johndamaia",
+      "created_at": 1797760206,
+      "num_comments": 207,
+      "hn_url": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "id": "50972876",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "points": 470,
+      "author": "ethicsNotFound",
+      "created_at": 1797734661,
+      "num_comments": 232,
+      "hn_url": "https://news.ycombinator.com/item?id=50972876"
+    },
+    {
+      "id": "50982847",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "points": 444,
+      "author": "hatgfx",
+      "created_at": 1797807607,
+      "num_comments": 456,
+      "hn_url": "https://news.ycombinator.com/item?id=50982847"
+    },
+    {
+      "id": "50972693",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "points": 389,
+      "author": "brian-bfz",
+      "created_at": 1797732993,
+      "num_comments": 73,
+      "hn_url": "https://news.ycombinator.com/item?id=50972693"
+    },
+    {
+      "id": "50972208",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "points": 384,
+      "author": "aghuang",
+      "created_at": 1797728355,
+      "num_comments": 291,
+      "hn_url": "https://news.ycombinator.com/item?id=50972208"
+    },
+    {
+      "id": "50975457",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "points": 364,
+      "author": "vrganj",
+      "created_at": 1797763451,
+      "num_comments": 192,
+      "hn_url": "https://news.ycombinator.com/item?id=50975457"
+    },
+    {
+      "id": "50979897",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "points": 287,
+      "author": "anigbrowl",
+      "created_at": 1797790976,
+      "num_comments": 61,
+      "hn_url": "https://news.ycombinator.com/item?id=50979897"
+    },
+    {
+      "id": "50975293",
+      "title": "40C3 \u2013 Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "points": 274,
+      "author": "qwertox",
+      "created_at": 1797762000,
+      "num_comments": 63,
+      "hn_url": "https://news.ycombinator.com/item?id=50975293"
+    },
+    {
+      "id": "50978800",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "points": 256,
+      "author": "giuliomagnifico",
+      "created_at": 1797785870,
+      "num_comments": 84,
+      "hn_url": "https://news.ycombinator.com/item?id=50978800"
+    },
+    {
+      "id": "50979750",
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "points": 237,
+      "author": "todsacerdoti",
+      "created_at": 1797790276,
+      "num_comments": 29,
+      "hn_url": "https://news.ycombinator.com/item?id=50979750"
+    },
+    {
+      "id": "50982994",
+      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "points": 232,
+      "author": "p-s-v",
+      "created_at": 1797808717,
+      "num_comments": 111,
+      "hn_url": "https://news.ycombinator.com/item?id=50982994"
+    },
+    {
+      "id": "50977135",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "points": 178,
+      "author": "Mahdiii",
+      "created_at": 1797775958,
+      "num_comments": 391,
+      "hn_url": "https://news.ycombinator.com/item?id=50977135"
+    },
+    {
+      "id": "50979538",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "points": 160,
+      "author": "kordlessagain",
+      "created_at": 1797789264,
+      "num_comments": 22,
+      "hn_url": "https://news.ycombinator.com/item?id=50979538"
     }
   ],
-  "last_updated": "2026-12-20T11:32:03.964465+00:00"
+  "last_updated": "2026-12-21T14:03:59.903566+00:00"
 }
