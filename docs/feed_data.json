@@ -1,116 +1,6 @@
 {
   "posts": [
     {
-      "id": "49831968",
-      "title": "F-Droid 2.0",
-      "url": "https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html",
-      "points": 1263,
-      "author": "daveoc64",
-      "created_at": 1790263572,
-      "num_comments": 363,
-      "hn_url": "https://news.ycombinator.com/item?id=49831968"
-    },
-    {
-      "id": "49832938",
-      "title": "Why is the liver so weirdly regenerative?",
-      "url": "https://dynomight.substack.com/p/liver",
-      "points": 422,
-      "author": "jbotz",
-      "created_at": 1790266980,
-      "num_comments": 216,
-      "hn_url": "https://news.ycombinator.com/item?id=49832938"
-    },
-    {
-      "id": "49833867",
-      "title": "Show HN: Whiteboard (YC W26) \u2013 An open-source IDE for thoughtful software design",
-      "url": "https://github.com/devdotfast/whiteboard",
-      "points": 321,
-      "author": "sidharthkmenon",
-      "created_at": 1790270496,
-      "num_comments": 119,
-      "hn_url": "https://news.ycombinator.com/item?id=49833867"
-    },
-    {
-      "id": "49836374",
-      "title": "Opus 5.5 is good at explainer videos",
-      "url": "https://launchvideo.io",
-      "points": 282,
-      "author": "iacguy",
-      "created_at": 1790281727,
-      "num_comments": 141,
-      "hn_url": "https://news.ycombinator.com/item?id=49836374"
-    },
-    {
-      "id": "49832406",
-      "title": "GitHub has not removed malicious imitation software after 3 weeks",
-      "url": "https://successfulsoftware.net/2026/09/24/github-has-not-removed-malicious-imitation-software-after-3-weeks/",
-      "points": 258,
-      "author": "hermitcrab",
-      "created_at": 1790265026,
-      "num_comments": 112,
-      "hn_url": "https://news.ycombinator.com/item?id=49832406"
-    },
-    {
-      "id": "49836419",
-      "title": "California is chasing wealth that has feet",
-      "url": "https://blog.landeconomics.org/p/california-is-chasing-wealth-that",
-      "points": 250,
-      "author": "idbnstra",
-      "created_at": 1790282072,
-      "num_comments": 665,
-      "hn_url": "https://news.ycombinator.com/item?id=49836419"
-    },
-    {
-      "id": "49830606",
-      "title": "Google\u2019s Project Suncatcher to put ML infrastructure in space",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
-      "points": 190,
-      "author": "xnx",
-      "created_at": 1790258009,
-      "num_comments": 384,
-      "hn_url": "https://news.ycombinator.com/item?id=49830606"
-    },
-    {
-      "id": "49837006",
-      "title": "Show HN: Koi.rest \u2013 watch some fish and regain your balance",
-      "url": "https://koi.rest",
-      "points": 186,
-      "author": "hxii",
-      "created_at": 1790285583,
-      "num_comments": 54,
-      "hn_url": "https://news.ycombinator.com/item?id=49837006"
-    },
-    {
-      "id": "49830866",
-      "title": "Best LLM for every budget, updated daily",
-      "url": "https://bestmodelforyourbudget.terrydjony.com/",
-      "points": 175,
-      "author": "terryds",
-      "created_at": 1790258997,
-      "num_comments": 109,
-      "hn_url": "https://news.ycombinator.com/item?id=49830866"
-    },
-    {
-      "id": "49834825",
-      "title": "Creatine uptake enhances antitumor immunity",
-      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)00811-4",
-      "points": 168,
-      "author": "lormayna",
-      "created_at": 1790274292,
-      "num_comments": 186,
-      "hn_url": "https://news.ycombinator.com/item?id=49834825"
-    },
-    {
-      "id": "49841563",
-      "title": "Dutch governments builds alternative for Microsoft based on NixOS",
-      "url": "https://www.dawo.community/en/",
-      "points": 959,
-      "author": "fjfaase",
-      "created_at": 1790323609,
-      "num_comments": 554,
-      "hn_url": "https://news.ycombinator.com/item?id=49841563"
-    },
-    {
       "id": "49849985",
       "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
       "url": "https://swarmtraces.org/",
@@ -141,36 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49845977"
     },
     {
-      "id": "49843269",
-      "title": "Platform-independent SIMD in Go",
-      "url": "https://go.dev/blog/simd-experiment",
-      "points": 389,
-      "author": "yurivish",
-      "created_at": 1790336826,
-      "num_comments": 144,
-      "hn_url": "https://news.ycombinator.com/item?id=49843269"
-    },
-    {
-      "id": "49840054",
-      "title": "Plan mode is dead",
-      "url": "https://www.aymannadeem.com/artificial/intelligence,/developer/tools/2026/09/24/plan-mode-is-dead.html",
-      "points": 340,
-      "author": "jmvldz",
-      "created_at": 1790308751,
-      "num_comments": 314,
-      "hn_url": "https://news.ycombinator.com/item?id=49840054"
-    },
-    {
-      "id": "49843174",
-      "title": "Git-bug: Distributed, offline-first bug tracker embedded in Git",
-      "url": "https://github.com/git-bug/git-bug",
-      "points": 336,
-      "author": "alentred",
-      "created_at": 1790336311,
-      "num_comments": 108,
-      "hn_url": "https://news.ycombinator.com/item?id=49843174"
-    },
-    {
       "id": "49845133",
       "title": "Factorio that you can touch",
       "url": "https://factorio.com/blog/post/fff-447",
@@ -181,26 +41,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49845133"
     },
     {
-      "id": "49839664",
-      "title": "What About Rails?",
-      "url": "https://jardo.dev/what-about-rails",
-      "points": 315,
-      "author": "jrochkind1",
-      "created_at": 1790304616,
-      "num_comments": 215,
-      "hn_url": "https://news.ycombinator.com/item?id=49839664"
-    },
-    {
-      "id": "49841285",
-      "title": "Pentium II at 600Mhz with Voodoo 3 Emulated on 86Box with M6 Mac Mini",
-      "url": "https://nyaa.sh/reviews/mac-mini-m6-emulation",
-      "points": 274,
-      "author": "hugh4life",
-      "created_at": 1790321265,
-      "num_comments": 119,
-      "hn_url": "https://news.ycombinator.com/item?id=49841285"
-    },
-    {
       "id": "49844736",
       "title": "First Principles Thinking",
       "url": "https://sunilsadasivan.com/writing/first-principles-thinking/",
@@ -209,26 +49,6 @@
       "created_at": 1790344537,
       "num_comments": 112,
       "hn_url": "https://news.ycombinator.com/item?id=49844736"
-    },
-    {
-      "id": "49840314",
-      "title": "Goodbye Google",
-      "url": "https://robert.ocallahan.org/2026/09/goodbye-google.html",
-      "points": 250,
-      "author": "Murmuring9087",
-      "created_at": 1790311922,
-      "num_comments": 312,
-      "hn_url": "https://news.ycombinator.com/item?id=49840314"
-    },
-    {
-      "id": "49842270",
-      "title": "Ink and Switch interactive homepage",
-      "url": "https://www.inkandswitch.com/",
-      "points": 247,
-      "author": "iFreilicht",
-      "created_at": 1790329825,
-      "num_comments": 27,
-      "hn_url": "https://news.ycombinator.com/item?id=49842270"
     },
     {
       "id": "49849141",
@@ -279,16 +99,6 @@
       "created_at": 1790344810,
       "num_comments": 266,
       "hn_url": "https://news.ycombinator.com/item?id=49844786"
-    },
-    {
-      "id": "49842487",
-      "title": "The Mafia may be keeping fentanyl out of Italy",
-      "url": "https://economist.com/europe/2026/09/24/the-mafia-may-be-keeping-fentanyl-out-of-italy",
-      "points": 197,
-      "author": "runeks",
-      "created_at": 1790331620,
-      "num_comments": 258,
-      "hn_url": "https://news.ycombinator.com/item?id=49842487"
     },
     {
       "id": "49849832",
@@ -17509,7 +17319,207 @@
       "created_at": 1797968855,
       "num_comments": 227,
       "hn_url": "https://news.ycombinator.com/item?id=51012173"
+    },
+    {
+      "id": "51019938",
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "points": 1613,
+      "author": "cik",
+      "created_at": 1798013228,
+      "num_comments": 729,
+      "hn_url": "https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "id": "51025885",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "points": 1184,
+      "author": "samwho",
+      "created_at": 1798046028,
+      "num_comments": 156,
+      "hn_url": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "id": "51017091",
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "points": 914,
+      "author": "iamronaldo",
+      "created_at": 1797990163,
+      "num_comments": 217,
+      "hn_url": "https://news.ycombinator.com/item?id=51017091"
+    },
+    {
+      "id": "51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "points": 827,
+      "author": "brushfoot",
+      "created_at": 1797985683,
+      "num_comments": 113,
+      "hn_url": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "id": "51022703",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "points": 587,
+      "author": "cromka",
+      "created_at": 1798031960,
+      "num_comments": 186,
+      "hn_url": "https://news.ycombinator.com/item?id=51022703"
+    },
+    {
+      "id": "51022690",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "points": 583,
+      "author": "matheusmoreira",
+      "created_at": 1798031914,
+      "num_comments": 168,
+      "hn_url": "https://news.ycombinator.com/item?id=51022690"
+    },
+    {
+      "id": "51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "points": 545,
+      "author": "stackghost",
+      "created_at": 1798053981,
+      "num_comments": 213,
+      "hn_url": "https://news.ycombinator.com/item?id=51027707"
+    },
+    {
+      "id": "51030873",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "points": 534,
+      "author": "seizethecheese",
+      "created_at": 1798070012,
+      "num_comments": 257,
+      "hn_url": "https://news.ycombinator.com/item?id=51030873"
+    },
+    {
+      "id": "51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "points": 529,
+      "author": "fouc",
+      "created_at": 1798016265,
+      "num_comments": 430,
+      "hn_url": "https://news.ycombinator.com/item?id=51020354"
+    },
+    {
+      "id": "51019176",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "points": 522,
+      "author": "ma2kx",
+      "created_at": 1798007254,
+      "num_comments": 182,
+      "hn_url": "https://news.ycombinator.com/item?id=51019176"
+    },
+    {
+      "id": "51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "points": 457,
+      "author": "hubraumhugo",
+      "created_at": 1798048010,
+      "num_comments": 212,
+      "hn_url": "https://news.ycombinator.com/item?id=51026332"
+    },
+    {
+      "id": "51030851",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "points": 401,
+      "author": "gmays",
+      "created_at": 1798069867,
+      "num_comments": 141,
+      "hn_url": "https://news.ycombinator.com/item?id=51030851"
+    },
+    {
+      "id": "51025260",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "points": 381,
+      "author": "solaarphunk",
+      "created_at": 1798043360,
+      "num_comments": 144,
+      "hn_url": "https://news.ycombinator.com/item?id=51025260"
+    },
+    {
+      "id": "51019482",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "points": 364,
+      "author": "doppp",
+      "created_at": 1798009824,
+      "num_comments": 180,
+      "hn_url": "https://news.ycombinator.com/item?id=51019482"
+    },
+    {
+      "id": "51018472",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "points": 357,
+      "author": "BOOSTERHIDROGEN",
+      "created_at": 1798001061,
+      "num_comments": 50,
+      "hn_url": "https://news.ycombinator.com/item?id=51018472"
+    },
+    {
+      "id": "51023701",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "points": 342,
+      "author": "leumon",
+      "created_at": 1798036921,
+      "num_comments": 69,
+      "hn_url": "https://news.ycombinator.com/item?id=51023701"
+    },
+    {
+      "id": "51023153",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "points": 336,
+      "author": "robotswantdata",
+      "created_at": 1798034419,
+      "num_comments": 382,
+      "hn_url": "https://news.ycombinator.com/item?id=51023153"
+    },
+    {
+      "id": "51028704",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "points": 324,
+      "author": "yoda7marinated",
+      "created_at": 1798058958,
+      "num_comments": 322,
+      "hn_url": "https://news.ycombinator.com/item?id=51028704"
+    },
+    {
+      "id": "51022963",
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "points": 323,
+      "author": "erfanzar",
+      "created_at": 1798033404,
+      "num_comments": 98,
+      "hn_url": "https://news.ycombinator.com/item?id=51022963"
+    },
+    {
+      "id": "51017768",
+      "title": "The bitter lesson is still upon us",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "points": 301,
+      "author": "gmays",
+      "created_at": 1797994749,
+      "num_comments": 184,
+      "hn_url": "https://news.ycombinator.com/item?id=51017768"
     }
   ],
-  "last_updated": "2026-12-23T13:00:37.449995+00:00"
+  "last_updated": "2026-12-24T13:08:19.199271+00:00"
 }
