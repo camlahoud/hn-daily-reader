@@ -1,126 +1,6 @@
 {
   "posts": [
     {
-      "id": "49849985",
-      "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
-      "url": "https://swarmtraces.org/",
-      "points": 498,
-      "author": "specked-citrus",
-      "created_at": 1790370567,
-      "num_comments": 304,
-      "hn_url": "https://news.ycombinator.com/item?id=49849985"
-    },
-    {
-      "id": "49848269",
-      "title": "Ollaya \u2013 Ollama for open-source, Jev-style decision models",
-      "url": "https://ollaya.dev/",
-      "points": 467,
-      "author": "Ardakilic",
-      "created_at": 1790361230,
-      "num_comments": 117,
-      "hn_url": "https://news.ycombinator.com/item?id=49848269"
-    },
-    {
-      "id": "49845977",
-      "title": "U.S. appeals court upholds designation of Anthropic as supply chain risk",
-      "url": "https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html",
-      "points": 448,
-      "author": "cramer4next",
-      "created_at": 1790350165,
-      "num_comments": 775,
-      "hn_url": "https://news.ycombinator.com/item?id=49845977"
-    },
-    {
-      "id": "49845133",
-      "title": "Factorio that you can touch",
-      "url": "https://factorio.com/blog/post/fff-447",
-      "points": 333,
-      "author": "ibobev",
-      "created_at": 1790346282,
-      "num_comments": 117,
-      "hn_url": "https://news.ycombinator.com/item?id=49845133"
-    },
-    {
-      "id": "49844736",
-      "title": "First Principles Thinking",
-      "url": "https://sunilsadasivan.com/writing/first-principles-thinking/",
-      "points": 266,
-      "author": "sunils34",
-      "created_at": 1790344537,
-      "num_comments": 112,
-      "hn_url": "https://news.ycombinator.com/item?id=49844736"
-    },
-    {
-      "id": "49849141",
-      "title": "How we learned to stop worrying and love campus surveillance",
-      "url": "https://fnl.mit.edu/how-we-learned-to-stop-worrying-and-love-campus-surveillance/",
-      "points": 215,
-      "author": "cdrnsf",
-      "created_at": 1790366217,
-      "num_comments": 118,
-      "hn_url": "https://news.ycombinator.com/item?id=49849141"
-    },
-    {
-      "id": "49845998",
-      "title": "Gravity seems holographic. What does that mean for reality?",
-      "url": "https://www.quantamagazine.org/gravity-seems-holographic-what-does-that-mean-for-reality-20260925/",
-      "points": 207,
-      "author": "ibobev",
-      "created_at": 1790350262,
-      "num_comments": 174,
-      "hn_url": "https://news.ycombinator.com/item?id=49845998"
-    },
-    {
-      "id": "49850305",
-      "title": "What even is an OS now?",
-      "url": "https://sockpuppet.org/blog/2026/09/25/what-even-is-an-os-now/",
-      "points": 205,
-      "author": "fratellobigio",
-      "created_at": 1790372216,
-      "num_comments": 285,
-      "hn_url": "https://news.ycombinator.com/item?id=49850305"
-    },
-    {
-      "id": "49845172",
-      "title": "Show HN: Jev Plays Pok\u00e9mon Red",
-      "url": "https://jev-pokemon.vercel.app/",
-      "points": 204,
-      "author": "pancomplex",
-      "created_at": 1790346487,
-      "num_comments": 85,
-      "hn_url": "https://news.ycombinator.com/item?id=49845172"
-    },
-    {
-      "id": "49844786",
-      "title": "Allow babywearing carriers on planes",
-      "url": "https://www.jefftk.com/p/allow-carriers-on-planes",
-      "points": 197,
-      "author": "surprisetalk",
-      "created_at": 1790344810,
-      "num_comments": 266,
-      "hn_url": "https://news.ycombinator.com/item?id=49844786"
-    },
-    {
-      "id": "49849832",
-      "title": "Excel now supports multiple values in a single cell",
-      "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/put-multiple-values-in-one-cell-with-lists-and-arrays-in-excel/4559395",
-      "points": 193,
-      "author": "luispa",
-      "created_at": 1790369700,
-      "num_comments": 140,
-      "hn_url": "https://news.ycombinator.com/item?id=49849832"
-    },
-    {
-      "id": "49855315",
-      "title": "Breaking Up with Google Play: Why Conversations Is Now Free",
-      "url": "https://gultsch.de/posts/breaking-up-with-google-play/",
-      "points": 667,
-      "author": "ezst",
-      "created_at": 1790420156,
-      "num_comments": 276,
-      "hn_url": "https://news.ycombinator.com/item?id=49855315"
-    },
-    {
       "id": "49857899",
       "title": "I'm the mom in that viral Giants clip. Let me tell you about my husband",
       "url": "https://themomoftheyear.substack.com/p/im-the-mom-in-that-viral-giants-clip",
@@ -129,36 +9,6 @@
       "created_at": 1790439138,
       "num_comments": 203,
       "hn_url": "https://news.ycombinator.com/item?id=49857899"
-    },
-    {
-      "id": "49852302",
-      "title": "Jury finds Facebook liable for deceiving users in Cambridge Analytica case",
-      "url": "https://www.cbsnews.com/news/facebook-liable-deceiving-users-cambridge-analytica/",
-      "points": 406,
-      "author": "pseudolus",
-      "created_at": 1790386610,
-      "num_comments": 105,
-      "hn_url": "https://news.ycombinator.com/item?id=49852302"
-    },
-    {
-      "id": "49854693",
-      "title": "Fifteen years later, the Apple Cards origin story",
-      "url": "https://lexontech.org/fifteen-years-later-the-apple-cards-origin-story",
-      "points": 400,
-      "author": "ksec",
-      "created_at": 1790414021,
-      "num_comments": 103,
-      "hn_url": "https://news.ycombinator.com/item?id=49854693"
-    },
-    {
-      "id": "49852717",
-      "title": "We're gonna need a lot more mathematicians",
-      "url": "https://terrytao.wordpress.com/2026/09/24/were-gonna-need-a-lot-more-mathematicians/",
-      "points": 383,
-      "author": "srcreigh",
-      "created_at": 1790390814,
-      "num_comments": 477,
-      "hn_url": "https://news.ycombinator.com/item?id=49852717"
     },
     {
       "id": "49858513",
@@ -181,26 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49859112"
     },
     {
-      "id": "49852065",
-      "title": "One Piece of Flock Camera Data Put This Innocent Woman in Jail for 13 Days",
-      "url": "https://www.jezebel.com/flock-cameras-data-innocent-woman-arrested-lindsey-isaacs-palm-beach-florida-lawsuit-vehicular-homicide",
-      "points": 250,
-      "author": "HotGarbage",
-      "created_at": 1790384342,
-      "num_comments": 133,
-      "hn_url": "https://news.ycombinator.com/item?id=49852065"
-    },
-    {
-      "id": "49854875",
-      "title": "How to keep enjoying programming in a world of LLMs",
-      "url": "https://discourse.haskell.org/t/how-to-keep-enjoying-programming-in-a-world-of-llms/14705",
-      "points": 235,
-      "author": "signa11",
-      "created_at": 1790415718,
-      "num_comments": 277,
-      "hn_url": "https://news.ycombinator.com/item?id=49854875"
-    },
-    {
       "id": "49856988",
       "title": "Go Concurrency Distilled",
       "url": "https://antonz.org/go-concurrency-distilled/",
@@ -219,26 +49,6 @@
       "created_at": 1790436248,
       "num_comments": 360,
       "hn_url": "https://news.ycombinator.com/item?id=49857442"
-    },
-    {
-      "id": "49854416",
-      "title": "Floci: Locally emulating any cloud service",
-      "url": "https://floci.io",
-      "points": 179,
-      "author": "theanonymousone",
-      "created_at": 1790411462,
-      "num_comments": 42,
-      "hn_url": "https://news.ycombinator.com/item?id=49854416"
-    },
-    {
-      "id": "49855018",
-      "title": "One Month Without AI",
-      "url": "https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html",
-      "points": 175,
-      "author": "saibotk",
-      "created_at": 1790417301,
-      "num_comments": 222,
-      "hn_url": "https://news.ycombinator.com/item?id=49855018"
     },
     {
       "id": "49858810",
@@ -261,16 +71,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49857729"
     },
     {
-      "id": "49853175",
-      "title": "A single function Jev-like wrapper for LLMs, including vision models",
-      "url": "http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html",
-      "points": 142,
-      "author": "allanrbo",
-      "created_at": 1790396458,
-      "num_comments": 44,
-      "hn_url": "https://news.ycombinator.com/item?id=49853175"
-    },
-    {
       "id": "49857572",
       "title": "Automattic has a new board after failed attempt to put CEO on leave",
       "url": "https://techcrunch.com/2026/09/25/automattic-has-a-new-board-after-failed-attempt-to-put-ceo-on-leave/",
@@ -279,16 +79,6 @@
       "created_at": 1790437227,
       "num_comments": 172,
       "hn_url": "https://news.ycombinator.com/item?id=49857572"
-    },
-    {
-      "id": "49854161",
-      "title": "Is your Postgres migration safe or not safe?",
-      "url": "https://safenotsafe.dev/",
-      "points": 128,
-      "author": "vira28",
-      "created_at": 1790407992,
-      "num_comments": 43,
-      "hn_url": "https://news.ycombinator.com/item?id=49854161"
     },
     {
       "id": "49856665",
@@ -17519,7 +17309,207 @@
       "created_at": 1797994749,
       "num_comments": 184,
       "hn_url": "https://news.ycombinator.com/item?id=51017768"
+    },
+    {
+      "id": "51039205",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "points": 1444,
+      "author": "Bluestein",
+      "created_at": 1798127906,
+      "num_comments": 422,
+      "hn_url": "https://news.ycombinator.com/item?id=51039205"
+    },
+    {
+      "id": "51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "points": 1232,
+      "author": "theanonymousone",
+      "created_at": 1798111989,
+      "num_comments": 736,
+      "hn_url": "https://news.ycombinator.com/item?id=51036170"
+    },
+    {
+      "id": "51036197",
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "points": 1206,
+      "author": "Vinnl",
+      "created_at": 1798112141,
+      "num_comments": 6,
+      "hn_url": "https://news.ycombinator.com/item?id=51036197"
+    },
+    {
+      "id": "51036098",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "points": 894,
+      "author": "jacquesm",
+      "created_at": 1798111402,
+      "num_comments": 1096,
+      "hn_url": "https://news.ycombinator.com/item?id=51036098"
+    },
+    {
+      "id": "51033885",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "points": 734,
+      "author": "thrtythreeforty",
+      "created_at": 1798092118,
+      "num_comments": 342,
+      "hn_url": "https://news.ycombinator.com/item?id=51033885"
+    },
+    {
+      "id": "51041924",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "points": 602,
+      "author": "amlweems",
+      "created_at": 1798141685,
+      "num_comments": 219,
+      "hn_url": "https://news.ycombinator.com/item?id=51041924"
+    },
+    {
+      "id": "51036267",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "points": 580,
+      "author": "dkams",
+      "created_at": 1798112746,
+      "num_comments": 4,
+      "hn_url": "https://news.ycombinator.com/item?id=51036267"
+    },
+    {
+      "id": "51039008",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "points": 510,
+      "author": "trollied",
+      "created_at": 1798126971,
+      "num_comments": 233,
+      "hn_url": "https://news.ycombinator.com/item?id=51039008"
+    },
+    {
+      "id": "51042083",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "points": 492,
+      "author": "zacalot",
+      "created_at": 1798142533,
+      "num_comments": 220,
+      "hn_url": "https://news.ycombinator.com/item?id=51042083"
+    },
+    {
+      "id": "51032133",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "points": 455,
+      "author": "frabjoused",
+      "created_at": 1798078428,
+      "num_comments": 476,
+      "hn_url": "https://news.ycombinator.com/item?id=51032133"
+    },
+    {
+      "id": "51043148",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "points": 360,
+      "author": "tech234a",
+      "created_at": 1798148551,
+      "num_comments": 106,
+      "hn_url": "https://news.ycombinator.com/item?id=51043148"
+    },
+    {
+      "id": "51036911",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "points": 349,
+      "author": "calebj0seph",
+      "created_at": 1798116471,
+      "num_comments": 218,
+      "hn_url": "https://news.ycombinator.com/item?id=51036911"
+    },
+    {
+      "id": "51043296",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "points": 320,
+      "author": "DeepLogin",
+      "created_at": 1798149526,
+      "num_comments": 89,
+      "hn_url": "https://news.ycombinator.com/item?id=51043296"
+    },
+    {
+      "id": "51035998",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "points": 286,
+      "author": "mektrik",
+      "created_at": 1798110424,
+      "num_comments": 98,
+      "hn_url": "https://news.ycombinator.com/item?id=51035998"
+    },
+    {
+      "id": "51034783",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "points": 283,
+      "author": "mnkypete",
+      "created_at": 1798099945,
+      "num_comments": 103,
+      "hn_url": "https://news.ycombinator.com/item?id=51034783"
+    },
+    {
+      "id": "51040075",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "points": 271,
+      "author": "Jimmc414",
+      "created_at": 1798131901,
+      "num_comments": 129,
+      "hn_url": "https://news.ycombinator.com/item?id=51040075"
+    },
+    {
+      "id": "51035653",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "points": 252,
+      "author": "giuliomagnifico",
+      "created_at": 1798107646,
+      "num_comments": 106,
+      "hn_url": "https://news.ycombinator.com/item?id=51035653"
+    },
+    {
+      "id": "51031812",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "points": 238,
+      "author": "nojs",
+      "created_at": 1798076308,
+      "num_comments": 157,
+      "hn_url": "https://news.ycombinator.com/item?id=51031812"
+    },
+    {
+      "id": "51036136",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "points": 218,
+      "author": "jeroenhd",
+      "created_at": 1798111715,
+      "num_comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=51036136"
+    },
+    {
+      "id": "51032936",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "points": 200,
+      "author": "abixb",
+      "created_at": 1798084691,
+      "num_comments": 91,
+      "hn_url": "https://news.ycombinator.com/item?id=51032936"
     }
   ],
-  "last_updated": "2026-12-24T13:08:19.199271+00:00"
+  "last_updated": "2026-12-25T12:58:26.669695+00:00"
 }
