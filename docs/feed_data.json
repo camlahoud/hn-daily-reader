@@ -1,106 +1,6 @@
 {
   "posts": [
     {
-      "id": "49857899",
-      "title": "I'm the mom in that viral Giants clip. Let me tell you about my husband",
-      "url": "https://themomoftheyear.substack.com/p/im-the-mom-in-that-viral-giants-clip",
-      "points": 520,
-      "author": "minimaxir",
-      "created_at": 1790439138,
-      "num_comments": 203,
-      "hn_url": "https://news.ycombinator.com/item?id=49857899"
-    },
-    {
-      "id": "49858513",
-      "title": "Show HN: Reladraw \u2013 A diagram language where you decide where to place things",
-      "url": "https://github.com/reladraw/reladraw",
-      "points": 320,
-      "author": "jpwalsh234",
-      "created_at": 1790442640,
-      "num_comments": 86,
-      "hn_url": "https://news.ycombinator.com/item?id=49858513"
-    },
-    {
-      "id": "49859112",
-      "title": "DeepSeek Elastic Compute (DSec)",
-      "url": "https://arxiv.org/abs/2609.22978",
-      "points": 255,
-      "author": "shenli3514",
-      "created_at": 1790446961,
-      "num_comments": 85,
-      "hn_url": "https://news.ycombinator.com/item?id=49859112"
-    },
-    {
-      "id": "49856988",
-      "title": "Go Concurrency Distilled",
-      "url": "https://antonz.org/go-concurrency-distilled/",
-      "points": 232,
-      "author": "chmaynard",
-      "created_at": 1790433289,
-      "num_comments": 92,
-      "hn_url": "https://news.ycombinator.com/item?id=49856988"
-    },
-    {
-      "id": "49857442",
-      "title": "Plunging test scores are a slow-moving catastrophe",
-      "url": "https://www.economist.com/leaders/2026/09/10/plunging-test-scores-are-a-slow-moving-catastrophe",
-      "points": 187,
-      "author": "vinni2",
-      "created_at": 1790436248,
-      "num_comments": 360,
-      "hn_url": "https://news.ycombinator.com/item?id=49857442"
-    },
-    {
-      "id": "49858810",
-      "title": "Japan moves to tighten rules for foreigners",
-      "url": "https://www.aljazeera.com/economy/2026/9/25/japan-moves-to-tighten-rules-for-foreigners-throwing-futures-into-doubt",
-      "points": 173,
-      "author": "mikhael",
-      "created_at": 1790444591,
-      "num_comments": 487,
-      "hn_url": "https://news.ycombinator.com/item?id=49858810"
-    },
-    {
-      "id": "49857729",
-      "title": "Drawgent: Coding agent on a live Excalidraw canvas",
-      "url": "https://tangled.org/yanndegat.tngl.sh/drawgent",
-      "points": 157,
-      "author": "parasitid",
-      "created_at": 1790438194,
-      "num_comments": 42,
-      "hn_url": "https://news.ycombinator.com/item?id=49857729"
-    },
-    {
-      "id": "49857572",
-      "title": "Automattic has a new board after failed attempt to put CEO on leave",
-      "url": "https://techcrunch.com/2026/09/25/automattic-has-a-new-board-after-failed-attempt-to-put-ceo-on-leave/",
-      "points": 140,
-      "author": "ilamont",
-      "created_at": 1790437227,
-      "num_comments": 172,
-      "hn_url": "https://news.ycombinator.com/item?id=49857572"
-    },
-    {
-      "id": "49856665",
-      "title": "OpenAI bots meddled with multiple US Government agency sites",
-      "url": "https://www.bbc.com/news/articles/cw62jje658dlo",
-      "points": 118,
-      "author": "Betelbuddy",
-      "created_at": 1790431434,
-      "num_comments": 179,
-      "hn_url": "https://news.ycombinator.com/item?id=49856665"
-    },
-    {
-      "id": "49857651",
-      "title": "Banks and Credit Unions to Team Up Against Apple Pay Fees",
-      "url": "https://www.macrumors.com/2026/09/25/apple-pay-antitrust-lawsuit-advances/",
-      "points": 118,
-      "author": "Brajeshwar",
-      "created_at": 1790437698,
-      "num_comments": 119,
-      "hn_url": "https://news.ycombinator.com/item?id=49857651"
-    },
-    {
       "id": "49870367",
       "title": "When did Google get so weird?",
       "url": "https://sancho.bearblog.dev/google-weird/",
@@ -111,16 +11,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49870367"
     },
     {
-      "id": "49863864",
-      "title": "Unsealed Briefs in Authors\u2019 Case v. Microsoft/OpenAI",
-      "url": "https://authorsguild.org/news/ag-v-openai-top-execs-knew-mass-book-piracy-was-illegal/",
-      "points": 618,
-      "author": "papergirl",
-      "created_at": 1790489973,
-      "num_comments": 606,
-      "hn_url": "https://news.ycombinator.com/item?id=49863864"
-    },
-    {
       "id": "49868830",
       "title": "Ember-1",
       "url": "https://fireworks.ai/blog/ember-1",
@@ -129,16 +19,6 @@
       "created_at": 1790530313,
       "num_comments": 225,
       "hn_url": "https://news.ycombinator.com/item?id=49868830"
-    },
-    {
-      "id": "49864642",
-      "title": "Meta Blocks President Lula's Facebook Page, Campaign Ads 2 Weeks from Election",
-      "url": "https://www.reddit.com/r/worldnews/comments/1wr3id3/meta_blocks_president_lulas_facebook_page_and/",
-      "points": 446,
-      "author": "rbanffy",
-      "created_at": 1790498644,
-      "num_comments": 297,
-      "hn_url": "https://news.ycombinator.com/item?id=49864642"
     },
     {
       "id": "49867067",
@@ -211,16 +91,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49866951"
     },
     {
-      "id": "49862809",
-      "title": "What is the size of Yemen? (2024)",
-      "url": "https://theborys.substack.com/p/what-is-the-size-of-yemen",
-      "points": 255,
-      "author": "kspacewalk2",
-      "created_at": 1790476826,
-      "num_comments": 78,
-      "hn_url": "https://news.ycombinator.com/item?id=49862809"
-    },
-    {
       "id": "49870295",
       "title": "Self-Hosting on the Dark Web",
       "url": "https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/",
@@ -229,16 +99,6 @@
       "created_at": 1790539416,
       "num_comments": 92,
       "hn_url": "https://news.ycombinator.com/item?id=49870295"
-    },
-    {
-      "id": "49863062",
-      "title": "If we do not stop to help each other, what do we become?",
-      "url": "https://blog.codinghorror.com/if-we-do-not-stop-to-help-each-other-what-do-we-become/",
-      "points": 205,
-      "author": "signa11",
-      "created_at": 1790479246,
-      "num_comments": 89,
-      "hn_url": "https://news.ycombinator.com/item?id=49863062"
     },
     {
       "id": "49868831",
@@ -289,16 +149,6 @@
       "created_at": 1790515983,
       "num_comments": 42,
       "hn_url": "https://news.ycombinator.com/item?id=49866534"
-    },
-    {
-      "id": "49863600",
-      "title": "The internet discovers TLA+. Now what?",
-      "url": "https://reasonable.io/blog/tla-tutorial/",
-      "points": 124,
-      "author": "matt_d",
-      "created_at": 1790486775,
-      "num_comments": 62,
-      "hn_url": "https://news.ycombinator.com/item?id=49863600"
     },
     {
       "id": "49872723",
@@ -17509,7 +17359,207 @@
       "created_at": 1798084691,
       "num_comments": 91,
       "hn_url": "https://news.ycombinator.com/item?id=51032936"
+    },
+    {
+      "id": "51046440",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "points": 1465,
+      "author": "pr337h4m",
+      "created_at": 1798176878,
+      "num_comments": 468,
+      "hn_url": "https://news.ycombinator.com/item?id=51046440"
+    },
+    {
+      "id": "51052051",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "points": 1212,
+      "author": "theanonymousone",
+      "created_at": 1798221716,
+      "num_comments": 422,
+      "hn_url": "https://news.ycombinator.com/item?id=51052051"
+    },
+    {
+      "id": "51048937",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "points": 874,
+      "author": "kyzo",
+      "created_at": 1798202718,
+      "num_comments": 391,
+      "hn_url": "https://news.ycombinator.com/item?id=51048937"
+    },
+    {
+      "id": "51049398",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "points": 679,
+      "author": "tosh",
+      "created_at": 1798205744,
+      "num_comments": 209,
+      "hn_url": "https://news.ycombinator.com/item?id=51049398"
+    },
+    {
+      "id": "51050196",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "points": 610,
+      "author": "aendruk",
+      "created_at": 1798210750,
+      "num_comments": 482,
+      "hn_url": "https://news.ycombinator.com/item?id=51050196"
+    },
+    {
+      "id": "51054158",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "points": 520,
+      "author": "czottmann",
+      "created_at": 1798234197,
+      "num_comments": 458,
+      "hn_url": "https://news.ycombinator.com/item?id=51054158"
+    },
+    {
+      "id": "51053147",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "points": 461,
+      "author": "floweronthehill",
+      "created_at": 1798228400,
+      "num_comments": 705,
+      "hn_url": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
+      "id": "51053188",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "points": 408,
+      "author": "enraged_camel",
+      "created_at": 1798228711,
+      "num_comments": 261,
+      "hn_url": "https://news.ycombinator.com/item?id=51053188"
+    },
+    {
+      "id": "51050669",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "points": 387,
+      "author": "ntnsndr",
+      "created_at": 1798213794,
+      "num_comments": 131,
+      "hn_url": "https://news.ycombinator.com/item?id=51050669"
+    },
+    {
+      "id": "51048515",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "points": 356,
+      "author": "Sami_Lehtinen",
+      "created_at": 1798199044,
+      "num_comments": 553,
+      "hn_url": "https://news.ycombinator.com/item?id=51048515"
+    },
+    {
+      "id": "51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "points": 322,
+      "author": "dmitriisn",
+      "created_at": 1798212861,
+      "num_comments": 218,
+      "hn_url": "https://news.ycombinator.com/item?id=51050528"
+    },
+    {
+      "id": "51049880",
+      "title": "Coinbase Hack \u2013 $80M+ Stolen",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "points": 292,
+      "author": "frostbyte64",
+      "created_at": 1798208683,
+      "num_comments": 115,
+      "hn_url": "https://news.ycombinator.com/item?id=51049880"
+    },
+    {
+      "id": "51045657",
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "points": 278,
+      "author": "todsacerdoti",
+      "created_at": 1798167917,
+      "num_comments": 178,
+      "hn_url": "https://news.ycombinator.com/item?id=51045657"
+    },
+    {
+      "id": "51045612",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "points": 276,
+      "author": "nithinbekal",
+      "created_at": 1798167534,
+      "num_comments": 144,
+      "hn_url": "https://news.ycombinator.com/item?id=51045612"
+    },
+    {
+      "id": "51048325",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "points": 253,
+      "author": "frostbyte64",
+      "created_at": 1798197132,
+      "num_comments": 178,
+      "hn_url": "https://news.ycombinator.com/item?id=51048325"
+    },
+    {
+      "id": "51046184",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "points": 251,
+      "author": "luyu_wu",
+      "created_at": 1798173501,
+      "num_comments": 123,
+      "hn_url": "https://news.ycombinator.com/item?id=51046184"
+    },
+    {
+      "id": "51047663",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "points": 230,
+      "author": "CTOSian",
+      "created_at": 1798189955,
+      "num_comments": 72,
+      "hn_url": "https://news.ycombinator.com/item?id=51047663"
+    },
+    {
+      "id": "51054983",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "points": 220,
+      "author": "crab2",
+      "created_at": 1798240627,
+      "num_comments": 134,
+      "hn_url": "https://news.ycombinator.com/item?id=51054983"
+    },
+    {
+      "id": "51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "points": 213,
+      "author": "azhenley",
+      "created_at": 1798223187,
+      "num_comments": 99,
+      "hn_url": "https://news.ycombinator.com/item?id=51052301"
+    },
+    {
+      "id": "51045551",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "points": 199,
+      "author": "deepspace",
+      "created_at": 1798166967,
+      "num_comments": 80,
+      "hn_url": "https://news.ycombinator.com/item?id=51045551"
     }
   ],
-  "last_updated": "2026-12-25T12:58:26.669695+00:00"
+  "last_updated": "2026-12-26T12:20:02.159070+00:00"
 }
