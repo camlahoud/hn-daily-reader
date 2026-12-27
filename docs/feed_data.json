@@ -1,166 +1,6 @@
 {
   "posts": [
     {
-      "id": "49870367",
-      "title": "When did Google get so weird?",
-      "url": "https://sancho.bearblog.dev/google-weird/",
-      "points": 1441,
-      "author": "sancho-panza",
-      "created_at": 1790539974,
-      "num_comments": 768,
-      "hn_url": "https://news.ycombinator.com/item?id=49870367"
-    },
-    {
-      "id": "49868830",
-      "title": "Ember-1",
-      "url": "https://fireworks.ai/blog/ember-1",
-      "points": 502,
-      "author": "gmays",
-      "created_at": 1790530313,
-      "num_comments": 225,
-      "hn_url": "https://news.ycombinator.com/item?id=49868830"
-    },
-    {
-      "id": "49867067",
-      "title": "On caring for user data: NeoVim caused Vim undo files to be deleted",
-      "url": "https://unsung.aresluna.org/they-had-no-concept-of-a-duty-of-care-to-their-users/",
-      "points": 376,
-      "author": "jandeboevrie",
-      "created_at": 1790520307,
-      "num_comments": 330,
-      "hn_url": "https://news.ycombinator.com/item?id=49867067"
-    },
-    {
-      "id": "49868083",
-      "title": "There are no \"rogue\" AI agents",
-      "url": "https://eoinhiggins.substack.com/p/there-are-no-rogue-ai-agents",
-      "points": 371,
-      "author": "zzzeek",
-      "created_at": 1790525986,
-      "num_comments": 254,
-      "hn_url": "https://news.ycombinator.com/item?id=49868083"
-    },
-    {
-      "id": "49867038",
-      "title": "Tells of a Slop UI",
-      "url": "https://hereticpleb.vercel.app/blog/10-tells-of-slop",
-      "points": 370,
-      "author": "theanonymousone",
-      "created_at": 1790520086,
-      "num_comments": 234,
-      "hn_url": "https://news.ycombinator.com/item?id=49867038"
-    },
-    {
-      "id": "49869574",
-      "title": "Show HN: Lofi Cities \u2013 Pixel-art city nights with browser-generated lofi",
-      "url": "https://loficities.com/",
-      "points": 273,
-      "author": "safaelmali",
-      "created_at": 1790534670,
-      "num_comments": 113,
-      "hn_url": "https://news.ycombinator.com/item?id=49869574"
-    },
-    {
-      "id": "49868404",
-      "title": "Don't couple your Go code to GitHub",
-      "url": "https://iain.rocks/blog/dont-couple-your-go-code-to-github",
-      "points": 270,
-      "author": "birdculture",
-      "created_at": 1790527858,
-      "num_comments": 131,
-      "hn_url": "https://news.ycombinator.com/item?id=49868404"
-    },
-    {
-      "id": "49867486",
-      "title": "The Normalization of Inexplicable Failures",
-      "url": "https://www.ihatethefuture.com/2026/09/the-normalization-of-inexplicable.html",
-      "points": 268,
-      "author": "pxx",
-      "created_at": 1790522800,
-      "num_comments": 114,
-      "hn_url": "https://news.ycombinator.com/item?id=49867486"
-    },
-    {
-      "id": "49866951",
-      "title": "In an $80 motel room, a discovery to shed light on the origins of life",
-      "url": "https://www.nytimes.com/2026/09/26/science/motel-science-discovery.html",
-      "points": 261,
-      "author": "danso",
-      "created_at": 1790519455,
-      "num_comments": 96,
-      "hn_url": "https://news.ycombinator.com/item?id=49866951"
-    },
-    {
-      "id": "49870295",
-      "title": "Self-Hosting on the Dark Web",
-      "url": "https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/",
-      "points": 241,
-      "author": "mooreds",
-      "created_at": 1790539416,
-      "num_comments": 92,
-      "hn_url": "https://news.ycombinator.com/item?id=49870295"
-    },
-    {
-      "id": "49868831",
-      "title": "SNL Weekend Update: Anthropic CEO Dario Amodei on A.I.'S Threat to Humanity [video]",
-      "url": "https://www.youtube.com/watch?v=-Nvne3LzBls",
-      "points": 185,
-      "author": "CharlesW",
-      "created_at": 1790530322,
-      "num_comments": 99,
-      "hn_url": "https://news.ycombinator.com/item?id=49868831"
-    },
-    {
-      "id": "49866515",
-      "title": "Replacing the old battery on rechargeable bike lights",
-      "url": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
-      "points": 183,
-      "author": "surprisetalk",
-      "created_at": 1790515811,
-      "num_comments": 103,
-      "hn_url": "https://news.ycombinator.com/item?id=49866515"
-    },
-    {
-      "id": "49867553",
-      "title": "PostmarketOS is rebranding as Nura",
-      "url": "https://nura.eco/blog/2026/09/27/nura-rename/",
-      "points": 182,
-      "author": "HotGarbage",
-      "created_at": 1790523075,
-      "num_comments": 55,
-      "hn_url": "https://news.ycombinator.com/item?id=49867553"
-    },
-    {
-      "id": "49870070",
-      "title": "Alan Kay's answer to \u201cDid the ENIAC have a BIOS\u201d?",
-      "url": "https://www.quora.com/Did-the-ENIAC-have-a-BIOS/answer/Alan-Kay-11",
-      "points": 153,
-      "author": "midnightfish",
-      "created_at": 1790537825,
-      "num_comments": 42,
-      "hn_url": "https://news.ycombinator.com/item?id=49870070"
-    },
-    {
-      "id": "49866534",
-      "title": "Ten lines of code that changed my world",
-      "url": "https://pixelambacht.nl/2026/ten-lines-of-code/",
-      "points": 135,
-      "author": "dimonomid",
-      "created_at": 1790515983,
-      "num_comments": 42,
-      "hn_url": "https://news.ycombinator.com/item?id=49866534"
-    },
-    {
-      "id": "49872723",
-      "title": "Owed a billion dollars in Nvidia stock",
-      "url": "https://colo.to/nvidia-stock-narrative.html",
-      "points": 1070,
-      "author": "Eric_Gullichsen",
-      "created_at": 1790561113,
-      "num_comments": 447,
-      "hn_url": "https://news.ycombinator.com/item?id=49872723"
-    },
-    {
       "id": "49881850",
       "title": "Sonnet 5.5",
       "url": "https://www.anthropic.com/claude-sonnet-5-5",
@@ -231,16 +71,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49881747"
     },
     {
-      "id": "49875148",
-      "title": "AI companies in race to demonstrate their model most threatening to humanity",
-      "url": "https://thecivilian.co.nz/2026/09/27/ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity/",
-      "points": 432,
-      "author": "ljewalsh",
-      "created_at": 1790584540,
-      "num_comments": 390,
-      "hn_url": "https://news.ycombinator.com/item?id=49875148"
-    },
-    {
       "id": "49879697",
       "title": "Kids turned low-traffic NPR Spotify comments into a secret group chat",
       "url": "https://www.thisamericanlife.org/897/transcript",
@@ -269,26 +99,6 @@
       "created_at": 1790607261,
       "num_comments": 285,
       "hn_url": "https://news.ycombinator.com/item?id=49879000"
-    },
-    {
-      "id": "49875913",
-      "title": "Parley: Federated, decentralised chat that speaks plain IRC",
-      "url": "https://git.mills.io/prologic/parley",
-      "points": 317,
-      "author": "davidcollantes",
-      "created_at": 1790591454,
-      "num_comments": 184,
-      "hn_url": "https://news.ycombinator.com/item?id=49875913"
-    },
-    {
-      "id": "49875411",
-      "title": "SpaceX's Starship launching to orbit for first time ever today",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-megarocket-launching-to-orbit-for-1st-time-ever-on-sept-28-watch-it-live",
-      "points": 300,
-      "author": "geox",
-      "created_at": 1790586904,
-      "num_comments": 352,
-      "hn_url": "https://news.ycombinator.com/item?id=49875411"
     },
     {
       "id": "49883760",
@@ -17559,7 +17369,207 @@
       "created_at": 1798166967,
       "num_comments": 80,
       "hn_url": "https://news.ycombinator.com/item?id=51045551"
+    },
+    {
+      "id": "51061881",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "points": 1705,
+      "author": "thelamer",
+      "created_at": 1798297846,
+      "num_comments": 1223,
+      "hn_url": "https://news.ycombinator.com/item?id=51061881"
+    },
+    {
+      "id": "51062875",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "points": 1075,
+      "author": "ksec",
+      "created_at": 1798301959,
+      "num_comments": 418,
+      "hn_url": "https://news.ycombinator.com/item?id=51062875"
+    },
+    {
+      "id": "51062162",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "points": 596,
+      "author": "Betelbuddy",
+      "created_at": 1798299182,
+      "num_comments": 305,
+      "hn_url": "https://news.ycombinator.com/item?id=51062162"
+    },
+    {
+      "id": "51061657",
+      "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "points": 413,
+      "author": "JohnHammersley",
+      "created_at": 1798296699,
+      "num_comments": 418,
+      "hn_url": "https://news.ycombinator.com/item?id=51061657"
+    },
+    {
+      "id": "51065904",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "points": 375,
+      "author": "ndr",
+      "created_at": 1798315282,
+      "num_comments": 30,
+      "hn_url": "https://news.ycombinator.com/item?id=51065904"
+    },
+    {
+      "id": "51060641",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "points": 354,
+      "author": "kunnbb",
+      "created_at": 1798290490,
+      "num_comments": 189,
+      "hn_url": "https://news.ycombinator.com/item?id=51060641"
+    },
+    {
+      "id": "51055663",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "points": 330,
+      "author": "geox",
+      "created_at": 1798245097,
+      "num_comments": 77,
+      "hn_url": "https://news.ycombinator.com/item?id=51055663"
+    },
+    {
+      "id": "51060623",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "points": 325,
+      "author": "paulnpace",
+      "created_at": 1798290359,
+      "num_comments": 349,
+      "hn_url": "https://news.ycombinator.com/item?id=51060623"
+    },
+    {
+      "id": "51063238",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "points": 316,
+      "author": "pacarvalho",
+      "created_at": 1798303337,
+      "num_comments": 302,
+      "hn_url": "https://news.ycombinator.com/item?id=51063238"
+    },
+    {
+      "id": "51062008",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "points": 259,
+      "author": "_tk_",
+      "created_at": 1798298423,
+      "num_comments": 146,
+      "hn_url": "https://news.ycombinator.com/item?id=51062008"
+    },
+    {
+      "id": "51059526",
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "points": 243,
+      "author": "tuct",
+      "created_at": 1798280778,
+      "num_comments": 65,
+      "hn_url": "https://news.ycombinator.com/item?id=51059526"
+    },
+    {
+      "id": "51062125",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "points": 238,
+      "author": "Bluestein",
+      "created_at": 1798298970,
+      "num_comments": 152,
+      "hn_url": "https://news.ycombinator.com/item?id=51062125"
+    },
+    {
+      "id": "51057952",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "points": 238,
+      "author": "geox",
+      "created_at": 1798265268,
+      "num_comments": 71,
+      "hn_url": "https://news.ycombinator.com/item?id=51057952"
+    },
+    {
+      "id": "51058031",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "points": 213,
+      "author": "surprisetalk",
+      "created_at": 1798266069,
+      "num_comments": 215,
+      "hn_url": "https://news.ycombinator.com/item?id=51058031"
+    },
+    {
+      "id": "51063954",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "points": 206,
+      "author": "acossta",
+      "created_at": 1798306531,
+      "num_comments": 85,
+      "hn_url": "https://news.ycombinator.com/item?id=51063954"
+    },
+    {
+      "id": "51066416",
+      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "points": 202,
+      "author": "rdmuser",
+      "created_at": 1798317860,
+      "num_comments": 61,
+      "hn_url": "https://news.ycombinator.com/item?id=51066416"
+    },
+    {
+      "id": "51063812",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "points": 195,
+      "author": "shakermaker83",
+      "created_at": 1798305839,
+      "num_comments": 278,
+      "hn_url": "https://news.ycombinator.com/item?id=51063812"
+    },
+    {
+      "id": "51066178",
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "points": 181,
+      "author": "magoghm",
+      "created_at": 1798316600,
+      "num_comments": 157,
+      "hn_url": "https://news.ycombinator.com/item?id=51066178"
+    },
+    {
+      "id": "51061126",
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "points": 181,
+      "author": "ilumanty",
+      "created_at": 1798293894,
+      "num_comments": 153,
+      "hn_url": "https://news.ycombinator.com/item?id=51061126"
+    },
+    {
+      "id": "51066798",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "points": 179,
+      "author": "dguard",
+      "created_at": 1798319908,
+      "num_comments": 42,
+      "hn_url": "https://news.ycombinator.com/item?id=51066798"
     }
   ],
-  "last_updated": "2026-12-26T12:20:02.159070+00:00"
+  "last_updated": "2026-12-27T12:34:17.463915+00:00"
 }
