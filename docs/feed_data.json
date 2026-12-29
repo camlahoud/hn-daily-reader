@@ -1,106 +1,6 @@
 {
   "posts": [
     {
-      "id": "49896586",
-      "title": "GPT 6.1 Sol: Near-Astra intelligence for a fifth of the price",
-      "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
-      "points": 972,
-      "author": "crorella",
-      "created_at": 1790701605,
-      "num_comments": 851,
-      "hn_url": "https://news.ycombinator.com/item?id=49896586"
-    },
-    {
-      "id": "49901736",
-      "title": "Livenerf: Has Opus 5.5 been nerfed yet?",
-      "url": "https://github.com/ninjahawk/livenerf",
-      "points": 676,
-      "author": "bryan0",
-      "created_at": 1790721374,
-      "num_comments": 268,
-      "hn_url": "https://news.ycombinator.com/item?id=49901736"
-    },
-    {
-      "id": "49896604",
-      "title": "Dots: Always-on agents",
-      "url": "https://openai.com/index/introducing-dots/",
-      "points": 646,
-      "author": "alvis",
-      "created_at": 1790701677,
-      "num_comments": 509,
-      "hn_url": "https://news.ycombinator.com/item?id=49896604"
-    },
-    {
-      "id": "49896050",
-      "title": "DraftKings is using AI to behaviorally target chronic gamblers",
-      "url": "https://www.eff.org/deeplinks/2026/09/draftkings-using-ai-supercharge-harms-online-behavioral-advertising",
-      "points": 545,
-      "author": "paimapi",
-      "created_at": 1790699448,
-      "num_comments": 402,
-      "hn_url": "https://news.ycombinator.com/item?id=49896050"
-    },
-    {
-      "id": "49895304",
-      "title": "PS5 Relapse Exploit",
-      "url": "https://github.com/ntfargo/Relapse-Exploit",
-      "points": 322,
-      "author": "therepanic",
-      "created_at": 1790696681,
-      "num_comments": 195,
-      "hn_url": "https://news.ycombinator.com/item?id=49895304"
-    },
-    {
-      "id": "49896712",
-      "title": "Tcl/Tk 9.1",
-      "url": "https://www.tcl-lang.org/software/tcltk/9.1.html",
-      "points": 281,
-      "author": "dmux",
-      "created_at": 1790702018,
-      "num_comments": 126,
-      "hn_url": "https://news.ycombinator.com/item?id=49896712"
-    },
-    {
-      "id": "49898778",
-      "title": "Show HN: Real-time Solar System with 526k asteroids and all tracked satellites",
-      "url": "https://space.bl2.net/",
-      "points": 275,
-      "author": "wanick",
-      "created_at": 1790708881,
-      "num_comments": 65,
-      "hn_url": "https://news.ycombinator.com/item?id=49898778"
-    },
-    {
-      "id": "49899090",
-      "title": "U.S. postal inspectors shut down website selling counterfeit postage labels",
-      "url": "https://postalemployeenetwork.com/news/2026/09/26/u-s-postal-inspectors-shut-down-website-selling-millions-of-counterfeit-postage-labels/",
-      "points": 239,
-      "author": "ilamont",
-      "created_at": 1790710217,
-      "num_comments": 139,
-      "hn_url": "https://news.ycombinator.com/item?id=49899090"
-    },
-    {
-      "id": "49897075",
-      "title": "GLM-5.3 and the spread of advanced cyber capabilities",
-      "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-      "points": 229,
-      "author": "Philpax",
-      "created_at": 1790703086,
-      "num_comments": 222,
-      "hn_url": "https://news.ycombinator.com/item?id=49897075"
-    },
-    {
-      "id": "49897993",
-      "title": "Vermont replacing power plants with home batteries",
-      "url": "https://www.bbc.com/future/article/20260928-a-virtual-power-plant-hidden-in-vermont-homes-is-keeping-the-lights-on-during-storms",
-      "points": 228,
-      "author": "devonnull",
-      "created_at": 1790705942,
-      "num_comments": 179,
-      "hn_url": "https://news.ycombinator.com/item?id=49897993"
-    },
-    {
       "id": "49913571",
       "title": "Gemini 4 Argon",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
@@ -109,36 +9,6 @@
       "created_at": 1790798677,
       "num_comments": 954,
       "hn_url": "https://news.ycombinator.com/item?id=49913571"
-    },
-    {
-      "id": "49906637",
-      "title": "You said no MCP",
-      "url": "https://earendil.com/posts/you-said-no-mcp/",
-      "points": 646,
-      "author": "yarapavan",
-      "created_at": 1790762123,
-      "num_comments": 356,
-      "hn_url": "https://news.ycombinator.com/item?id=49906637"
-    },
-    {
-      "id": "49905487",
-      "title": "September 2026: The world today, as seen by one Polish guy",
-      "url": "https://tomwojcik.com/posts/2026-09-21/september-2026-the-world-today/",
-      "points": 498,
-      "author": "marjancek",
-      "created_at": 1790752351,
-      "num_comments": 377,
-      "hn_url": "https://news.ycombinator.com/item?id=49905487"
-    },
-    {
-      "id": "49906432",
-      "title": "Singapore govt dating app uses Gale-Shapley stable marriage algorithm",
-      "url": "https://twitter.com/tuakdotsol/status/2105105417760391258",
-      "points": 416,
-      "author": "rzk",
-      "created_at": 1790760424,
-      "num_comments": 387,
-      "hn_url": "https://news.ycombinator.com/item?id=49906432"
     },
     {
       "id": "49910553",
@@ -161,26 +31,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49909583"
     },
     {
-      "id": "49908394",
-      "title": "The last time my family was replaced by technology",
-      "url": "https://manuel.darcemont.fr/posts/the-last-time-my-family-was-replaced-by-technology/",
-      "points": 267,
-      "author": "megalomanu",
-      "created_at": 1790773571,
-      "num_comments": 544,
-      "hn_url": "https://news.ycombinator.com/item?id=49908394"
-    },
-    {
-      "id": "49905633",
-      "title": "Why Is Sam Altman a Free Man?",
-      "url": "https://prospect.org/2026/09/29/artificial-intelligence-agents-openai-microsoft-sam-altman-greg-brockman-ah-nice/",
-      "points": 259,
-      "author": "ragall",
-      "created_at": 1790753560,
-      "num_comments": 229,
-      "hn_url": "https://news.ycombinator.com/item?id=49905633"
-    },
-    {
       "id": "49915082",
       "title": "The top secret URSALA, RAQUEL, and FARRAH satellites (2025)",
       "url": "https://www.thespacereview.com/article/4951/1",
@@ -201,26 +51,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49913192"
     },
     {
-      "id": "49904314",
-      "title": "LinkedIn Larpmaxxing",
-      "url": "https://hereticpleb.vercel.app/blog/linkedin-larpmaxxing/",
-      "points": 227,
-      "author": "BurnerBurner",
-      "created_at": 1790741997,
-      "num_comments": 186,
-      "hn_url": "https://news.ycombinator.com/item?id=49904314"
-    },
-    {
-      "id": "49907057",
-      "title": "Most data centers refusing to say how much water, electricity they use",
-      "url": "https://nltimes.nl/2026/09/30/data-centers-refusing-say-much-water-electricity-use",
-      "points": 211,
-      "author": "Thom2503",
-      "created_at": 1790765372,
-      "num_comments": 195,
-      "hn_url": "https://news.ycombinator.com/item?id=49907057"
-    },
-    {
       "id": "49912955",
       "title": "Surprisingly complex waves reveal the brain's inner workings",
       "url": "https://www.quantamagazine.org/surprisingly-complex-waves-reveal-the-brains-inner-workings-20260930/",
@@ -239,16 +69,6 @@
       "created_at": 1790806130,
       "num_comments": 84,
       "hn_url": "https://news.ycombinator.com/item?id=49915126"
-    },
-    {
-      "id": "49909056",
-      "title": "What TLA+ can and can't check",
-      "url": "https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/",
-      "points": 198,
-      "author": "b-man",
-      "created_at": 1790776626,
-      "num_comments": 43,
-      "hn_url": "https://news.ycombinator.com/item?id=49909056"
     },
     {
       "id": "49912792",
@@ -279,26 +99,6 @@
       "created_at": 1790789860,
       "num_comments": 86,
       "hn_url": "https://news.ycombinator.com/item?id=49911995"
-    },
-    {
-      "id": "49908962",
-      "title": "SDF vs. MSDF vs. Slug: GPU Text Rendering",
-      "url": "https://alphapixeldev.com/sdf-vs-msdf-vs-slug-vs-rive-gpu-text-rendering/",
-      "points": 160,
-      "author": "ibobev",
-      "created_at": 1790776250,
-      "num_comments": 59,
-      "hn_url": "https://news.ycombinator.com/item?id=49908962"
-    },
-    {
-      "id": "49904408",
-      "title": "Tesla takes on $30B in credit as it approaches unprofitability",
-      "url": "https://electrek.co/2026/09/29/tesla-takes-on-30-billion-in-credit-as-it-approaches-unprofitability/",
-      "points": 155,
-      "author": "ciconia",
-      "created_at": 1790743057,
-      "num_comments": 215,
-      "hn_url": "https://news.ycombinator.com/item?id=49904408"
     },
     {
       "id": "49926069",
@@ -17509,7 +17309,207 @@
       "created_at": 1798346760,
       "num_comments": 77,
       "hn_url": "https://news.ycombinator.com/item?id=51070459"
+    },
+    {
+      "id": "51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "points": 3032,
+      "author": "stefan_",
+      "created_at": 1798425135,
+      "num_comments": 802,
+      "hn_url": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+      "id": "51083345",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "points": 2074,
+      "author": "eayurt",
+      "created_at": 1798443527,
+      "num_comments": 862,
+      "hn_url": "https://news.ycombinator.com/item?id=51083345"
+    },
+    {
+      "id": "51086611",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "points": 2008,
+      "author": "helsinkiandrew",
+      "created_at": 1798461377,
+      "num_comments": 581,
+      "hn_url": "https://news.ycombinator.com/item?id=51086611"
+    },
+    {
+      "id": "51093837",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "points": 1884,
+      "author": "hdjY28",
+      "created_at": 1798490167,
+      "num_comments": 470,
+      "hn_url": "https://news.ycombinator.com/item?id=51093837"
+    },
+    {
+      "id": "51083354",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "points": 1116,
+      "author": "flexie",
+      "created_at": 1798443571,
+      "num_comments": 2249,
+      "hn_url": "https://news.ycombinator.com/item?id=51083354"
+    },
+    {
+      "id": "51093851",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "points": 1045,
+      "author": "prototo3",
+      "created_at": 1798490216,
+      "num_comments": 348,
+      "hn_url": "https://news.ycombinator.com/item?id=51093851"
+    },
+    {
+      "id": "51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "points": 915,
+      "author": "LawnGnome",
+      "created_at": 1798488985,
+      "num_comments": 409,
+      "hn_url": "https://news.ycombinator.com/item?id=51093501"
+    },
+    {
+      "id": "51090336",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "points": 909,
+      "author": "_doctor_love",
+      "created_at": 1798476769,
+      "num_comments": 153,
+      "hn_url": "https://news.ycombinator.com/item?id=51090336"
+    },
+    {
+      "id": "51084326",
+      "title": "U.S. has launched military strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "points": 894,
+      "author": "illidan1000",
+      "created_at": 1798448945,
+      "num_comments": 37,
+      "hn_url": "https://news.ycombinator.com/item?id=51084326"
+    },
+    {
+      "id": "51081074",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "points": 847,
+      "author": "pavel_lishin",
+      "created_at": 1798426746,
+      "num_comments": 194,
+      "hn_url": "https://news.ycombinator.com/item?id=51081074"
+    },
+    {
+      "id": "51093131",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "points": 769,
+      "author": "airhangerf15",
+      "created_at": 1798487519,
+      "num_comments": 352,
+      "hn_url": "https://news.ycombinator.com/item?id=51093131"
+    },
+    {
+      "id": "51080048",
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "points": 755,
+      "author": "cwaffles",
+      "created_at": 1798419404,
+      "num_comments": 375,
+      "hn_url": "https://news.ycombinator.com/item?id=51080048"
+    },
+    {
+      "id": "51090466",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "points": 624,
+      "author": "geerlingguy",
+      "created_at": 1798477254,
+      "num_comments": 176,
+      "hn_url": "https://news.ycombinator.com/item?id=51090466"
+    },
+    {
+      "id": "51087429",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "points": 561,
+      "author": "hellcow",
+      "created_at": 1798465303,
+      "num_comments": 157,
+      "hn_url": "https://news.ycombinator.com/item?id=51087429"
+    },
+    {
+      "id": "51092981",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "points": 529,
+      "author": "ChrisArchitect",
+      "created_at": 1798486772,
+      "num_comments": 193,
+      "hn_url": "https://news.ycombinator.com/item?id=51092981"
+    },
+    {
+      "id": "51093899",
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "points": 508,
+      "author": "hdjY28",
+      "created_at": 1798490397,
+      "num_comments": 98,
+      "hn_url": "https://news.ycombinator.com/item?id=51093899"
+    },
+    {
+      "id": "51085372",
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "points": 470,
+      "author": "Fraterkes",
+      "created_at": 1798454997,
+      "num_comments": 444,
+      "hn_url": "https://news.ycombinator.com/item?id=51085372"
+    },
+    {
+      "id": "51085572",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "points": 418,
+      "author": "agos",
+      "created_at": 1798456177,
+      "num_comments": 134,
+      "hn_url": "https://news.ycombinator.com/item?id=51085572"
+    },
+    {
+      "id": "51086663",
+      "title": "SomebodyGPT \u2013 Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "points": 392,
+      "author": "djbonka",
+      "created_at": 1798461581,
+      "num_comments": 177,
+      "hn_url": "https://news.ycombinator.com/item?id=51086663"
+    },
+    {
+      "id": "51080871",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "points": 341,
+      "author": "frontierlabs",
+      "created_at": 1798425429,
+      "num_comments": 111,
+      "hn_url": "https://news.ycombinator.com/item?id=51080871"
     }
   ],
-  "last_updated": "2026-12-28T15:27:19.692460+00:00"
+  "last_updated": "2026-12-29T14:27:30.623864+00:00"
 }
