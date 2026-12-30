@@ -5,8 +5,168 @@
     <link>https://news.ycombinator.com</link>
     <description>Daily curated top posts from Hacker News (auto-generated, last 90 days)</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:27:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:35:22 +0000</lastBuildDate>
     <ns0:link href="https://YOUR_USERNAME.github.io/hn-daily-reader/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[314 pts] Happy 17th Birthday to Krebsonsecurity.com</title>
+      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+      <description>&lt;p&gt;&lt;strong&gt;314 points&lt;/strong&gt; by notfried | &lt;strong&gt;26 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51111927&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51111927</guid>
+      <pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>[623 pts] Why is everyone making the same game?</title>
+      <link>https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</link>
+      <description>&lt;p&gt;&lt;strong&gt;623 points&lt;/strong&gt; by chungusman | &lt;strong&gt;431 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51110905&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51110905</guid>
+      <pubDate>Tue, 29 Dec 2026 22:09:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[658 pts] Ask HN: Best short but information dense books?</title>
+      <link>https://news.ycombinator.com/item?id=51109767</link>
+      <description>&lt;p&gt;&lt;strong&gt;658 points&lt;/strong&gt; by ex-aws-dude | &lt;strong&gt;443 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51109767&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109767</guid>
+      <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[1211 pts] A 26-year-old glibc bug that gives you root without a password</title>
+      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+      <description>&lt;p&gt;&lt;strong&gt;1211 points&lt;/strong&gt; by MrFinch | &lt;strong&gt;533 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51109070&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109070</guid>
+      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[740 pts] Why Anthropic is a bad company</title>
+      <link>https://osano.ai/words/anthropic-is-evil</link>
+      <description>&lt;p&gt;&lt;strong&gt;740 points&lt;/strong&gt; by arlogilbert | &lt;strong&gt;346 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51107845&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51107845</guid>
+      <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[342 pts] Japan engineer behind QR code drew inspiration from Go board games with father</title>
+      <link>https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</link>
+      <description>&lt;p&gt;&lt;strong&gt;342 points&lt;/strong&gt; by giuliomagnifico | &lt;strong&gt;54 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51106581&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51106581</guid>
+      <pubDate>Tue, 29 Dec 2026 17:06:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[804 pts] Europe's Electricity, Live</title>
+      <link>https://380kv.eu/</link>
+      <description>&lt;p&gt;&lt;strong&gt;804 points&lt;/strong&gt; by plurby | &lt;strong&gt;371 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51106419&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51106419</guid>
+      <pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[555 pts] Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</title>
+      <link>https://github.com/simeronAI/marlin</link>
+      <description>&lt;p&gt;&lt;strong&gt;555 points&lt;/strong&gt; by CostasSarantino | &lt;strong&gt;140 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51105330&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51105330</guid>
+      <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>[330 pts] The next wave of software innovation will come from removing layers</title>
+      <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
+      <description>&lt;p&gt;&lt;strong&gt;330 points&lt;/strong&gt; by theanonymousone | &lt;strong&gt;203 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51105149&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51105149</guid>
+      <pubDate>Tue, 29 Dec 2026 15:33:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[458 pts] 1700 rave tapes uploaded to the Internet Archive</title>
+      <link>https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;458 points&lt;/strong&gt; by cainxinth | &lt;strong&gt;3 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51104263&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51104263</guid>
+      <pubDate>Tue, 29 Dec 2026 14:34:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[973 pts] I'm starting to feel like I need a lawyer present when talking to Claude</title>
+      <link>https://twitter.com/dennisivy11/status/2137618379943084101</link>
+      <description>&lt;p&gt;&lt;strong&gt;973 points&lt;/strong&gt; by mudil | &lt;strong&gt;431 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51104148&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51104148</guid>
+      <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[1702 pts] Unauthorized exfiltration from a testing environment</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <description>&lt;p&gt;&lt;strong&gt;1702 points&lt;/strong&gt; by acossta | &lt;strong&gt;855 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51104011&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51104011</guid>
+      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>[325 pts] Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis</title>
+      <link>https://github.com/constantterm/gln</link>
+      <description>&lt;p&gt;&lt;strong&gt;325 points&lt;/strong&gt; by eab- | &lt;strong&gt;214 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51102377&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51102377</guid>
+      <pubDate>Tue, 29 Dec 2026 11:58:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>[712 pts] Sony updates PlayStation privacy policy with AI rules users can't opt out of</title>
+      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;712 points&lt;/strong&gt; by g0xA52A2A | &lt;strong&gt;412 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51102198&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51102198</guid>
+      <pubDate>Tue, 29 Dec 2026 11:37:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[654 pts] Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <description>&lt;p&gt;&lt;strong&gt;654 points&lt;/strong&gt; by frabjoused | &lt;strong&gt;257 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51101985&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51101985</guid>
+      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[343 pts] Times the US military tried to shoot down the planet Venus</title>
+      <link>https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</link>
+      <description>&lt;p&gt;&lt;strong&gt;343 points&lt;/strong&gt; by vincengomes | &lt;strong&gt;76 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51101836&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51101836</guid>
+      <pubDate>Tue, 29 Dec 2026 10:54:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[469 pts] Every &quot;rogue AI&quot; incident was prompted to go rogue</title>
+      <link>https://emeraldbook.org/news/dec-2526-2/</link>
+      <description>&lt;p&gt;&lt;strong&gt;469 points&lt;/strong&gt; by razorbeamz | &lt;strong&gt;238 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51098769&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51098769</guid>
+      <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[713 pts] OpenRouter for Uncensored Models</title>
+      <link>https://openuncensored.com</link>
+      <description>&lt;p&gt;&lt;strong&gt;713 points&lt;/strong&gt; by mmh0000 | &lt;strong&gt;245 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51097527&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097527</guid>
+      <pubDate>Tue, 29 Dec 2026 01:30:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[1099 pts] Removing a fraud prevention test from Claude</title>
+      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+      <description>&lt;p&gt;&lt;strong&gt;1099 points&lt;/strong&gt; by matthieu_bl | &lt;strong&gt;770 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51097445&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097445</guid>
+      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[343 pts] Humane</title>
+      <link>https://www.yanirnulman.com/humane</link>
+      <description>&lt;p&gt;&lt;strong&gt;343 points&lt;/strong&gt; by jxmorris12 | &lt;strong&gt;130 comments&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51097400&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097400</guid>
+      <pubDate>Tue, 29 Dec 2026 01:13:50 +0000</pubDate>
+    </item>
     <item>
       <title>[508 pts] Fraude – Anthropic Wall of Shame</title>
       <link>https://edison-land.github.io/fraude/?lang=en</link>
@@ -13878,142 +14038,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49921923&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=49921923</guid>
       <pubDate>Thu, 01 Oct 2026 14:09:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>[252 pts] Meta Uses A.I. Data Centers to Avoid Billions in Federal Taxes</title>
-      <link>https://www.nytimes.com/2026/09/30/technology/meta-ai-data-centers-taxes.html</link>
-      <description>&lt;p&gt;&lt;strong&gt;252 points&lt;/strong&gt; by gmays | &lt;strong&gt;238 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49921118&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49921118</guid>
-      <pubDate>Thu, 01 Oct 2026 13:05:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>[348 pts] Google breaks promise to provide 10 years of updates to Chromebooks</title>
-      <link>https://www.osnews.com/story/146052/google-breaks-promise-to-provide-10-years-of-updates-to-chromebooks/</link>
-      <description>&lt;p&gt;&lt;strong&gt;348 points&lt;/strong&gt; by speckx | &lt;strong&gt;156 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49920997&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49920997</guid>
-      <pubDate>Thu, 01 Oct 2026 12:55:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>[358 pts] Micron CEO Says Memory Supply Will Be Much Tighter in 2027 and 2028 Than in 2026</title>
-      <link>https://www.techpowerup.com/353296/micron-ceo-says-memory-supply-will-be-much-tighter-in-2027-and-2028-than-in-2026</link>
-      <description>&lt;p&gt;&lt;strong&gt;358 points&lt;/strong&gt; by speckx | &lt;strong&gt;414 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49920932&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49920932</guid>
-      <pubDate>Thu, 01 Oct 2026 12:48:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[260 pts] How to speed up the Rust compiler in September 2026</title>
-      <link>https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html</link>
-      <description>&lt;p&gt;&lt;strong&gt;260 points&lt;/strong&gt; by trickypr | &lt;strong&gt;143 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49920896&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49920896</guid>
-      <pubDate>Thu, 01 Oct 2026 12:44:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[376 pts] Returning from vacation? The government can search your phone without a warrant</title>
-      <link>https://arstechnica.com/tech-policy/2026/09/immigration-advocate-sues-border-agents-for-demanding-his-cell-phone/</link>
-      <description>&lt;p&gt;&lt;strong&gt;376 points&lt;/strong&gt; by rbanffy | &lt;strong&gt;352 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49920234&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49920234</guid>
-      <pubDate>Thu, 01 Oct 2026 11:13:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[570 pts] StreetComplete on iOS is now in public beta</title>
-      <link>https://github.com/streetcomplete/StreetComplete/issues/5421</link>
-      <description>&lt;p&gt;&lt;strong&gt;570 points&lt;/strong&gt; by Snowly | &lt;strong&gt;151 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49920160&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49920160</guid>
-      <pubDate>Thu, 01 Oct 2026 10:59:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[320 pts] Fuck Android Developer Verification Program</title>
-      <link>https://twitter.com/0xcrypto/status/2105515822643114182</link>
-      <description>&lt;p&gt;&lt;strong&gt;320 points&lt;/strong&gt; by 0xcrypto | &lt;strong&gt;133 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49917761&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49917761</guid>
-      <pubDate>Thu, 01 Oct 2026 04:32:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[199 pts] 56k.rip – the 1996 dial-up internet experience</title>
-      <link>https://56k.rip/</link>
-      <description>&lt;p&gt;&lt;strong&gt;199 points&lt;/strong&gt; by adunk | &lt;strong&gt;84 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49915126&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49915126</guid>
-      <pubDate>Wed, 30 Sep 2026 22:08:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>[246 pts] The top secret URSALA, RAQUEL, and FARRAH satellites (2025)</title>
-      <link>https://www.thespacereview.com/article/4951/1</link>
-      <description>&lt;p&gt;&lt;strong&gt;246 points&lt;/strong&gt; by Bluestein | &lt;strong&gt;114 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49915082&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49915082</guid>
-      <pubDate>Wed, 30 Sep 2026 22:03:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[1455 pts] Gemini 4 Argon</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/</link>
-      <description>&lt;p&gt;&lt;strong&gt;1455 points&lt;/strong&gt; by bradleyg223 | &lt;strong&gt;954 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49913571&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49913571</guid>
-      <pubDate>Wed, 30 Sep 2026 20:04:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[228 pts] EDG C++ front-end goes public</title>
-      <link>https://edgcpp.org/#transition</link>
-      <description>&lt;p&gt;&lt;strong&gt;228 points&lt;/strong&gt; by iandinwoodie | &lt;strong&gt;108 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49913192&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49913192</guid>
-      <pubDate>Wed, 30 Sep 2026 19:26:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[202 pts] Surprisingly complex waves reveal the brain's inner workings</title>
-      <link>https://www.quantamagazine.org/surprisingly-complex-waves-reveal-the-brains-inner-workings-20260930/</link>
-      <description>&lt;p&gt;&lt;strong&gt;202 points&lt;/strong&gt; by ibobev | &lt;strong&gt;78 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49912955&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49912955</guid>
-      <pubDate>Wed, 30 Sep 2026 19:04:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>[191 pts] Before pixels: Modular industrial dashboards</title>
-      <link>https://unsung.aresluna.org/before-pixels-modular-industrial-dashboards/</link>
-      <description>&lt;p&gt;&lt;strong&gt;191 points&lt;/strong&gt; by leephillips | &lt;strong&gt;37 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49912792&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49912792</guid>
-      <pubDate>Wed, 30 Sep 2026 18:49:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>[187 pts] 5x faster Edge Functions: V8 isolates to Firecracker MicroVMs</title>
-      <link>https://www.netlify.com/blog/edge-functions-firecracker-microvms/</link>
-      <description>&lt;p&gt;&lt;strong&gt;187 points&lt;/strong&gt; by jbott | &lt;strong&gt;84 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49912444&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49912444</guid>
-      <pubDate>Wed, 30 Sep 2026 18:17:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>[172 pts] Launch HN: Magnitude (YC S25) – Self-optimizing inference engine for agents</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <description>&lt;p&gt;&lt;strong&gt;172 points&lt;/strong&gt; by anerli | &lt;strong&gt;86 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49911995&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49911995</guid>
-      <pubDate>Wed, 30 Sep 2026 17:37:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[390 pts] The AI Race Just Got Awkward</title>
-      <link>https://insufferable.dev/posts/the-ai-race-just-got-awkward/</link>
-      <description>&lt;p&gt;&lt;strong&gt;390 points&lt;/strong&gt; by allisdust | &lt;strong&gt;435 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49910553&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49910553</guid>
-      <pubDate>Wed, 30 Sep 2026 15:50:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[313 pts] A brief history of the Bloomberg terminal</title>
-      <link>https://spectrum.ieee.org/bloomberg-terminal</link>
-      <description>&lt;p&gt;&lt;strong&gt;313 points&lt;/strong&gt; by rbanffy | &lt;strong&gt;133 comments&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=49909583&quot;&gt;View on Hacker News&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=49909583</guid>
-      <pubDate>Wed, 30 Sep 2026 14:34:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

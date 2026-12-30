@@ -1,106 +1,6 @@
 {
   "posts": [
     {
-      "id": "49913571",
-      "title": "Gemini 4 Argon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-      "points": 1455,
-      "author": "bradleyg223",
-      "created_at": 1790798677,
-      "num_comments": 954,
-      "hn_url": "https://news.ycombinator.com/item?id=49913571"
-    },
-    {
-      "id": "49910553",
-      "title": "The AI Race Just Got Awkward",
-      "url": "https://insufferable.dev/posts/the-ai-race-just-got-awkward/",
-      "points": 390,
-      "author": "allisdust",
-      "created_at": 1790783411,
-      "num_comments": 435,
-      "hn_url": "https://news.ycombinator.com/item?id=49910553"
-    },
-    {
-      "id": "49909583",
-      "title": "A brief history of the Bloomberg terminal",
-      "url": "https://spectrum.ieee.org/bloomberg-terminal",
-      "points": 313,
-      "author": "rbanffy",
-      "created_at": 1790778847,
-      "num_comments": 133,
-      "hn_url": "https://news.ycombinator.com/item?id=49909583"
-    },
-    {
-      "id": "49915082",
-      "title": "The top secret URSALA, RAQUEL, and FARRAH satellites (2025)",
-      "url": "https://www.thespacereview.com/article/4951/1",
-      "points": 246,
-      "author": "Bluestein",
-      "created_at": 1790805784,
-      "num_comments": 114,
-      "hn_url": "https://news.ycombinator.com/item?id=49915082"
-    },
-    {
-      "id": "49913192",
-      "title": "EDG C++ front-end goes public",
-      "url": "https://edgcpp.org/#transition",
-      "points": 228,
-      "author": "iandinwoodie",
-      "created_at": 1790796397,
-      "num_comments": 108,
-      "hn_url": "https://news.ycombinator.com/item?id=49913192"
-    },
-    {
-      "id": "49912955",
-      "title": "Surprisingly complex waves reveal the brain's inner workings",
-      "url": "https://www.quantamagazine.org/surprisingly-complex-waves-reveal-the-brains-inner-workings-20260930/",
-      "points": 202,
-      "author": "ibobev",
-      "created_at": 1790795090,
-      "num_comments": 78,
-      "hn_url": "https://news.ycombinator.com/item?id=49912955"
-    },
-    {
-      "id": "49915126",
-      "title": "56k.rip \u2013 the 1996 dial-up internet experience",
-      "url": "https://56k.rip/",
-      "points": 199,
-      "author": "adunk",
-      "created_at": 1790806130,
-      "num_comments": 84,
-      "hn_url": "https://news.ycombinator.com/item?id=49915126"
-    },
-    {
-      "id": "49912792",
-      "title": "Before pixels: Modular industrial dashboards",
-      "url": "https://unsung.aresluna.org/before-pixels-modular-industrial-dashboards/",
-      "points": 191,
-      "author": "leephillips",
-      "created_at": 1790794146,
-      "num_comments": 37,
-      "hn_url": "https://news.ycombinator.com/item?id=49912792"
-    },
-    {
-      "id": "49912444",
-      "title": "5x faster Edge Functions: V8 isolates to Firecracker MicroVMs",
-      "url": "https://www.netlify.com/blog/edge-functions-firecracker-microvms/",
-      "points": 187,
-      "author": "jbott",
-      "created_at": 1790792265,
-      "num_comments": 84,
-      "hn_url": "https://news.ycombinator.com/item?id=49912444"
-    },
-    {
-      "id": "49911995",
-      "title": "Launch HN: Magnitude (YC S25) \u2013 Self-optimizing inference engine for agents",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "points": 172,
-      "author": "anerli",
-      "created_at": 1790789860,
-      "num_comments": 86,
-      "hn_url": "https://news.ycombinator.com/item?id=49911995"
-    },
-    {
       "id": "49926069",
       "title": "Pi 1.0",
       "url": "https://earendil.com/posts/pi-1-0/",
@@ -109,16 +9,6 @@
       "created_at": 1790883185,
       "num_comments": 432,
       "hn_url": "https://news.ycombinator.com/item?id=49926069"
-    },
-    {
-      "id": "49920160",
-      "title": "StreetComplete on iOS is now in public beta",
-      "url": "https://github.com/streetcomplete/StreetComplete/issues/5421",
-      "points": 570,
-      "author": "Snowly",
-      "created_at": 1790852397,
-      "num_comments": 151,
-      "hn_url": "https://news.ycombinator.com/item?id=49920160"
     },
     {
       "id": "49923692",
@@ -151,26 +41,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49924179"
     },
     {
-      "id": "49920234",
-      "title": "Returning from vacation? The government can search your phone without a warrant",
-      "url": "https://arstechnica.com/tech-policy/2026/09/immigration-advocate-sues-border-agents-for-demanding-his-cell-phone/",
-      "points": 376,
-      "author": "rbanffy",
-      "created_at": 1790853239,
-      "num_comments": 352,
-      "hn_url": "https://news.ycombinator.com/item?id=49920234"
-    },
-    {
-      "id": "49920932",
-      "title": "Micron CEO Says Memory Supply Will Be Much Tighter in 2027 and 2028 Than in 2026",
-      "url": "https://www.techpowerup.com/353296/micron-ceo-says-memory-supply-will-be-much-tighter-in-2027-and-2028-than-in-2026",
-      "points": 358,
-      "author": "speckx",
-      "created_at": 1790858939,
-      "num_comments": 414,
-      "hn_url": "https://news.ycombinator.com/item?id=49920932"
-    },
-    {
       "id": "49928121",
       "title": "Several vulnerabilities have been discovered in the Linux kernel",
       "url": "https://lwn.net/Articles/1097401/",
@@ -181,16 +51,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49928121"
     },
     {
-      "id": "49920997",
-      "title": "Google breaks promise to provide 10 years of updates to Chromebooks",
-      "url": "https://www.osnews.com/story/146052/google-breaks-promise-to-provide-10-years-of-updates-to-chromebooks/",
-      "points": 348,
-      "author": "speckx",
-      "created_at": 1790859327,
-      "num_comments": 156,
-      "hn_url": "https://news.ycombinator.com/item?id=49920997"
-    },
-    {
       "id": "49923466",
       "title": "RIP, vector database",
       "url": "https://turbopuffer.com/blog/rip-vector-database",
@@ -199,16 +59,6 @@
       "created_at": 1790870516,
       "num_comments": 89,
       "hn_url": "https://news.ycombinator.com/item?id=49923466"
-    },
-    {
-      "id": "49917761",
-      "title": "Fuck Android Developer Verification Program",
-      "url": "https://twitter.com/0xcrypto/status/2105515822643114182",
-      "points": 320,
-      "author": "0xcrypto",
-      "created_at": 1790829158,
-      "num_comments": 133,
-      "hn_url": "https://news.ycombinator.com/item?id=49917761"
     },
     {
       "id": "49926536",
@@ -229,26 +79,6 @@
       "created_at": 1790865515,
       "num_comments": 210,
       "hn_url": "https://news.ycombinator.com/item?id=49922278"
-    },
-    {
-      "id": "49920896",
-      "title": "How to speed up the Rust compiler in September 2026",
-      "url": "https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html",
-      "points": 260,
-      "author": "trickypr",
-      "created_at": 1790858678,
-      "num_comments": 143,
-      "hn_url": "https://news.ycombinator.com/item?id=49920896"
-    },
-    {
-      "id": "49921118",
-      "title": "Meta Uses A.I. Data Centers to Avoid Billions in Federal Taxes",
-      "url": "https://www.nytimes.com/2026/09/30/technology/meta-ai-data-centers-taxes.html",
-      "points": 252,
-      "author": "gmays",
-      "created_at": 1790859951,
-      "num_comments": 238,
-      "hn_url": "https://news.ycombinator.com/item?id=49921118"
     },
     {
       "id": "49921923",
@@ -17509,7 +17339,207 @@
       "created_at": 1798425429,
       "num_comments": 111,
       "hn_url": "https://news.ycombinator.com/item?id=51080871"
+    },
+    {
+      "id": "51104011",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "points": 1702,
+      "author": "acossta",
+      "created_at": 1798553795,
+      "num_comments": 855,
+      "hn_url": "https://news.ycombinator.com/item?id=51104011"
+    },
+    {
+      "id": "51109070",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "points": 1211,
+      "author": "MrFinch",
+      "created_at": 1798574490,
+      "num_comments": 533,
+      "hn_url": "https://news.ycombinator.com/item?id=51109070"
+    },
+    {
+      "id": "51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "points": 1099,
+      "author": "matthieu_bl",
+      "created_at": 1798507133,
+      "num_comments": 770,
+      "hn_url": "https://news.ycombinator.com/item?id=51097445"
+    },
+    {
+      "id": "51104148",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "points": 973,
+      "author": "mudil",
+      "created_at": 1798554414,
+      "num_comments": 431,
+      "hn_url": "https://news.ycombinator.com/item?id=51104148"
+    },
+    {
+      "id": "51106419",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "points": 804,
+      "author": "plurby",
+      "created_at": 1798563377,
+      "num_comments": 371,
+      "hn_url": "https://news.ycombinator.com/item?id=51106419"
+    },
+    {
+      "id": "51107845",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "points": 740,
+      "author": "arlogilbert",
+      "created_at": 1798569308,
+      "num_comments": 346,
+      "hn_url": "https://news.ycombinator.com/item?id=51107845"
+    },
+    {
+      "id": "51097527",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "points": 713,
+      "author": "mmh0000",
+      "created_at": 1798507804,
+      "num_comments": 245,
+      "hn_url": "https://news.ycombinator.com/item?id=51097527"
+    },
+    {
+      "id": "51102198",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "points": 712,
+      "author": "g0xA52A2A",
+      "created_at": 1798544266,
+      "num_comments": 412,
+      "hn_url": "https://news.ycombinator.com/item?id=51102198"
+    },
+    {
+      "id": "51109767",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "points": 658,
+      "author": "ex-aws-dude",
+      "created_at": 1798577458,
+      "num_comments": 443,
+      "hn_url": "https://news.ycombinator.com/item?id=51109767"
+    },
+    {
+      "id": "51101985",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "points": 654,
+      "author": "frabjoused",
+      "created_at": 1798542773,
+      "num_comments": 257,
+      "hn_url": "https://news.ycombinator.com/item?id=51101985"
+    },
+    {
+      "id": "51110905",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "points": 623,
+      "author": "chungusman",
+      "created_at": 1798582148,
+      "num_comments": 431,
+      "hn_url": "https://news.ycombinator.com/item?id=51110905"
+    },
+    {
+      "id": "51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "points": 555,
+      "author": "CostasSarantino",
+      "created_at": 1798559109,
+      "num_comments": 140,
+      "hn_url": "https://news.ycombinator.com/item?id=51105330"
+    },
+    {
+      "id": "51098769",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "points": 469,
+      "author": "razorbeamz",
+      "created_at": 1798517601,
+      "num_comments": 238,
+      "hn_url": "https://news.ycombinator.com/item?id=51098769"
+    },
+    {
+      "id": "51104263",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "points": 458,
+      "author": "cainxinth",
+      "created_at": 1798554890,
+      "num_comments": 3,
+      "hn_url": "https://news.ycombinator.com/item?id=51104263"
+    },
+    {
+      "id": "51097400",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "points": 343,
+      "author": "jxmorris12",
+      "created_at": 1798506830,
+      "num_comments": 130,
+      "hn_url": "https://news.ycombinator.com/item?id=51097400"
+    },
+    {
+      "id": "51101836",
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "points": 343,
+      "author": "vincengomes",
+      "created_at": 1798541659,
+      "num_comments": 76,
+      "hn_url": "https://news.ycombinator.com/item?id=51101836"
+    },
+    {
+      "id": "51106581",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "points": 342,
+      "author": "giuliomagnifico",
+      "created_at": 1798563992,
+      "num_comments": 54,
+      "hn_url": "https://news.ycombinator.com/item?id=51106581"
+    },
+    {
+      "id": "51105149",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "points": 330,
+      "author": "theanonymousone",
+      "created_at": 1798558436,
+      "num_comments": 203,
+      "hn_url": "https://news.ycombinator.com/item?id=51105149"
+    },
+    {
+      "id": "51102377",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "points": 325,
+      "author": "eab-",
+      "created_at": 1798545502,
+      "num_comments": 214,
+      "hn_url": "https://news.ycombinator.com/item?id=51102377"
+    },
+    {
+      "id": "51111927",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "points": 314,
+      "author": "notfried",
+      "created_at": 1798587218,
+      "num_comments": 26,
+      "hn_url": "https://news.ycombinator.com/item?id=51111927"
     }
   ],
-  "last_updated": "2026-12-29T14:27:30.623864+00:00"
+  "last_updated": "2026-12-30T13:35:22.929184+00:00"
 }
