@@ -1,136 +1,6 @@
 {
   "posts": [
     {
-      "id": "49926069",
-      "title": "Pi 1.0",
-      "url": "https://earendil.com/posts/pi-1-0/",
-      "points": 1368,
-      "author": "sergiotapia",
-      "created_at": 1790883185,
-      "num_comments": 432,
-      "hn_url": "https://news.ycombinator.com/item?id=49926069"
-    },
-    {
-      "id": "49923692",
-      "title": "Clef: Open-weight decision models, and new RL fine-tuning platform",
-      "url": "https://blog.cloudflare.com/clef-decision-models/",
-      "points": 531,
-      "author": "jasondavies",
-      "created_at": 1790871537,
-      "num_comments": 187,
-      "hn_url": "https://news.ycombinator.com/item?id=49923692"
-    },
-    {
-      "id": "49925969",
-      "title": "Pi Durable",
-      "url": "https://earendil.com/posts/pi-durable/",
-      "points": 406,
-      "author": "paulsmith",
-      "created_at": 1790882648,
-      "num_comments": 51,
-      "hn_url": "https://news.ycombinator.com/item?id=49925969"
-    },
-    {
-      "id": "49924179",
-      "title": "Git 3.0's upcoming SHA-256 default will be a costly mistake",
-      "url": "https://blog.gitbutler.com/git-3-sha-256",
-      "points": 403,
-      "author": "chmaynard",
-      "created_at": 1790873823,
-      "num_comments": 376,
-      "hn_url": "https://news.ycombinator.com/item?id=49924179"
-    },
-    {
-      "id": "49928121",
-      "title": "Several vulnerabilities have been discovered in the Linux kernel",
-      "url": "https://lwn.net/Articles/1097401/",
-      "points": 350,
-      "author": "luispa",
-      "created_at": 1790896244,
-      "num_comments": 255,
-      "hn_url": "https://news.ycombinator.com/item?id=49928121"
-    },
-    {
-      "id": "49923466",
-      "title": "RIP, vector database",
-      "url": "https://turbopuffer.com/blog/rip-vector-database",
-      "points": 342,
-      "author": "razin",
-      "created_at": 1790870516,
-      "num_comments": 89,
-      "hn_url": "https://news.ycombinator.com/item?id=49923466"
-    },
-    {
-      "id": "49926536",
-      "title": "SvelteKit 3",
-      "url": "https://svelte.dev/blog/sveltekit-3-is-here",
-      "points": 297,
-      "author": "sampsn",
-      "created_at": 1790885663,
-      "num_comments": 118,
-      "hn_url": "https://news.ycombinator.com/item?id=49926536"
-    },
-    {
-      "id": "49922278",
-      "title": "Cops Can Bypass iPhone's Automatic Reboot to Get into Locked Phones",
-      "url": "https://www.404media.co/cops-can-bypass-iphone-automatic-inactivity-reboot-graykey/",
-      "points": 265,
-      "author": "speckx",
-      "created_at": 1790865515,
-      "num_comments": 210,
-      "hn_url": "https://news.ycombinator.com/item?id=49922278"
-    },
-    {
-      "id": "49921923",
-      "title": "Cloudflare K2: serverless event streams",
-      "url": "https://blog.cloudflare.com/cloudflare-k2-streams/",
-      "points": 251,
-      "author": "elffjs",
-      "created_at": 1790863750,
-      "num_comments": 91,
-      "hn_url": "https://news.ycombinator.com/item?id=49921923"
-    },
-    {
-      "id": "49922674",
-      "title": "Various Projects Find Hidden SDR Capabilities in ESP32 Microcontrollers",
-      "url": "https://www.rtl-sdr.com/various-projects-independently-find-hidden-sdr-capabilities-in-esp32-microcontrollers/",
-      "points": 237,
-      "author": "nkw",
-      "created_at": 1790867262,
-      "num_comments": 43,
-      "hn_url": "https://news.ycombinator.com/item?id=49922674"
-    },
-    {
-      "id": "49922569",
-      "title": "Ask HN: Who is hiring? (October 2026)",
-      "url": "https://news.ycombinator.com/item?id=49922569",
-      "points": 212,
-      "author": "whoishiring",
-      "created_at": 1790866927,
-      "num_comments": 209,
-      "hn_url": "https://news.ycombinator.com/item?id=49922569"
-    },
-    {
-      "id": "49927760",
-      "title": "Frog and Toad and the Increasingly Capable Machines",
-      "url": "https://www.frogandtoad.ai/",
-      "points": 212,
-      "author": "supermdguy",
-      "created_at": 1790893418,
-      "num_comments": 45,
-      "hn_url": "https://news.ycombinator.com/item?id=49927760"
-    },
-    {
-      "id": "49927100",
-      "title": "The death of web development education",
-      "url": "https://molily.de/web-dev-education/",
-      "points": 204,
-      "author": "ibobev",
-      "created_at": 1790888857,
-      "num_comments": 160,
-      "hn_url": "https://news.ycombinator.com/item?id=49927100"
-    },
-    {
       "id": "49937276",
       "title": "Apple Pass Designer",
       "url": "https://developer.apple.com/pass-designer/",
@@ -139,56 +9,6 @@
       "created_at": 1790968016,
       "num_comments": 270,
       "hn_url": "https://news.ycombinator.com/item?id=49937276"
-    },
-    {
-      "id": "49929489",
-      "title": "DeepSeek Harness Desktop for macOS and Windows",
-      "url": "https://www.deepseek.com/en/harness/",
-      "points": 390,
-      "author": "Kuyawa",
-      "created_at": 1790910680,
-      "num_comments": 210,
-      "hn_url": "https://news.ycombinator.com/item?id=49929489"
-    },
-    {
-      "id": "49932147",
-      "title": "A 12-year sequence of telescope images of a star and four planets orbiting",
-      "url": "https://bsky.app/profile/theplanetaryguy.com/post/3mwucf5ert22f",
-      "points": 296,
-      "author": "mariuz",
-      "created_at": 1790939237,
-      "num_comments": 57,
-      "hn_url": "https://news.ycombinator.com/item?id=49932147"
-    },
-    {
-      "id": "49930047",
-      "title": "Shimano Bicycle Museum Review",
-      "url": "https://inrng.com/2026/10/shimano-bicycle-museum/",
-      "points": 291,
-      "author": "pietroppeter",
-      "created_at": 1790917978,
-      "num_comments": 77,
-      "hn_url": "https://news.ycombinator.com/item?id=49930047"
-    },
-    {
-      "id": "49933235",
-      "title": "The Legend of von Neumann (1973) [pdf]",
-      "url": "https://gwern.net/doc/math/1973-halmos.pdf",
-      "points": 286,
-      "author": "suopspaces",
-      "created_at": 1790947112,
-      "num_comments": 150,
-      "hn_url": "https://news.ycombinator.com/item?id=49933235"
-    },
-    {
-      "id": "49928566",
-      "title": "Show HN: Giving Opus 5.5 a simulated paint canvas",
-      "url": "https://stillwet.art/",
-      "points": 283,
-      "author": "alstonite",
-      "created_at": 1790900876,
-      "num_comments": 90,
-      "hn_url": "https://news.ycombinator.com/item?id=49928566"
     },
     {
       "id": "49938521",
@@ -209,26 +29,6 @@
       "created_at": 1790964076,
       "num_comments": 68,
       "hn_url": "https://news.ycombinator.com/item?id=49936575"
-    },
-    {
-      "id": "49929113",
-      "title": "How Singapore's government-run dating service works",
-      "url": "https://www.singapore-samizdat.com/p/how-singapores-government-run-dating-service-firstdate-works",
-      "points": 247,
-      "author": "danielfoster",
-      "created_at": 1790906212,
-      "num_comments": 344,
-      "hn_url": "https://news.ycombinator.com/item?id=49929113"
-    },
-    {
-      "id": "49929391",
-      "title": "Greg Kroah-Hartman \u2013 Security in the LLM Age [video]",
-      "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
-      "points": 245,
-      "author": "usernomdeguerre",
-      "created_at": 1790909487,
-      "num_comments": 75,
-      "hn_url": "https://news.ycombinator.com/item?id=49929391"
     },
     {
       "id": "49933869",
@@ -299,16 +99,6 @@
       "created_at": 1790969214,
       "num_comments": 88,
       "hn_url": "https://news.ycombinator.com/item?id=49937504"
-    },
-    {
-      "id": "49932402",
-      "title": "On social reality in China",
-      "url": "https://www.lesswrong.com/posts/b5cSYh4emQb2qrGmK/on-social-reality-in-china",
-      "points": 191,
-      "author": "thicTurtlLverXX",
-      "created_at": 1790941346,
-      "num_comments": 191,
-      "hn_url": "https://news.ycombinator.com/item?id=49932402"
     },
     {
       "id": "49934487",
@@ -17539,7 +17329,207 @@
       "created_at": 1798587218,
       "num_comments": 26,
       "hn_url": "https://news.ycombinator.com/item?id=51111927"
+    },
+    {
+      "id": "51114459",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "points": 1407,
+      "author": "fireflysentinel",
+      "created_at": 1798605567,
+      "num_comments": 603,
+      "hn_url": "https://news.ycombinator.com/item?id=51114459"
+    },
+    {
+      "id": "51120999",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "points": 1211,
+      "author": "frabjoused",
+      "created_at": 1798649414,
+      "num_comments": 559,
+      "hn_url": "https://news.ycombinator.com/item?id=51120999"
+    },
+    {
+      "id": "51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "points": 1081,
+      "author": "jonathanhuang",
+      "created_at": 1798648709,
+      "num_comments": 230,
+      "hn_url": "https://news.ycombinator.com/item?id=51120884"
+    },
+    {
+      "id": "51120843",
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "points": 635,
+      "author": "idempotent_",
+      "created_at": 1798648475,
+      "num_comments": 178,
+      "hn_url": "https://news.ycombinator.com/item?id=51120843"
+    },
+    {
+      "id": "51125724",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "points": 634,
+      "author": "jacobedawson",
+      "created_at": 1798670852,
+      "num_comments": 387,
+      "hn_url": "https://news.ycombinator.com/item?id=51125724"
+    },
+    {
+      "id": "51119124",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "points": 577,
+      "author": "cainxinth",
+      "created_at": 1798640109,
+      "num_comments": 300,
+      "hn_url": "https://news.ycombinator.com/item?id=51119124"
+    },
+    {
+      "id": "51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "points": 540,
+      "author": "mraniki",
+      "created_at": 1798654174,
+      "num_comments": 428,
+      "hn_url": "https://news.ycombinator.com/item?id=51121955"
+    },
+    {
+      "id": "51121362",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "points": 471,
+      "author": "speckx",
+      "created_at": 1798651288,
+      "num_comments": 274,
+      "hn_url": "https://news.ycombinator.com/item?id=51121362"
+    },
+    {
+      "id": "51123718",
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "points": 452,
+      "author": "speckx",
+      "created_at": 1798661543,
+      "num_comments": 192,
+      "hn_url": "https://news.ycombinator.com/item?id=51123718"
+    },
+    {
+      "id": "51120890",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "points": 433,
+      "author": "Tomte",
+      "created_at": 1798648722,
+      "num_comments": 206,
+      "hn_url": "https://news.ycombinator.com/item?id=51120890"
+    },
+    {
+      "id": "51117176",
+      "title": "A list of websites that are closed for the holidays",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "points": 388,
+      "author": "hubraumhugo",
+      "created_at": 1798627065,
+      "num_comments": 234,
+      "hn_url": "https://news.ycombinator.com/item?id=51117176"
+    },
+    {
+      "id": "51121758",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "points": 348,
+      "author": "duhast",
+      "created_at": 1798653153,
+      "num_comments": 290,
+      "hn_url": "https://news.ycombinator.com/item?id=51121758"
+    },
+    {
+      "id": "51115249",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "points": 324,
+      "author": "piyh",
+      "created_at": 1798612519,
+      "num_comments": 100,
+      "hn_url": "https://news.ycombinator.com/item?id=51115249"
+    },
+    {
+      "id": "51121469",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "points": 266,
+      "author": "privacyishuman",
+      "created_at": 1798651817,
+      "num_comments": 79,
+      "hn_url": "https://news.ycombinator.com/item?id=51121469"
+    },
+    {
+      "id": "51112813",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "points": 261,
+      "author": "ykgoon",
+      "created_at": 1798592968,
+      "num_comments": 306,
+      "hn_url": "https://news.ycombinator.com/item?id=51112813"
+    },
+    {
+      "id": "51116563",
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "points": 221,
+      "author": "ndr",
+      "created_at": 1798622540,
+      "num_comments": 108,
+      "hn_url": "https://news.ycombinator.com/item?id=51116563"
+    },
+    {
+      "id": "51125217",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "points": 216,
+      "author": "ledoge",
+      "created_at": 1798668602,
+      "num_comments": 80,
+      "hn_url": "https://news.ycombinator.com/item?id=51125217"
+    },
+    {
+      "id": "51115843",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "points": 211,
+      "author": "matt_d",
+      "created_at": 1798617312,
+      "num_comments": 70,
+      "hn_url": "https://news.ycombinator.com/item?id=51115843"
+    },
+    {
+      "id": "51118740",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "points": 200,
+      "author": "ryan-c",
+      "created_at": 1798637853,
+      "num_comments": 55,
+      "hn_url": "https://news.ycombinator.com/item?id=51118740"
+    },
+    {
+      "id": "51123381",
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "points": 199,
+      "author": "Rezo",
+      "created_at": 1798660265,
+      "num_comments": 113,
+      "hn_url": "https://news.ycombinator.com/item?id=51123381"
     }
   ],
-  "last_updated": "2026-12-30T13:35:22.929184+00:00"
+  "last_updated": "2026-12-31T13:49:18.380466+00:00"
 }
