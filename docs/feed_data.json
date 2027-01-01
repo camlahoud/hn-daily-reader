@@ -1,156 +1,6 @@
 {
   "posts": [
     {
-      "id": "49937276",
-      "title": "Apple Pass Designer",
-      "url": "https://developer.apple.com/pass-designer/",
-      "points": 437,
-      "author": "soheilpro",
-      "created_at": 1790968016,
-      "num_comments": 270,
-      "hn_url": "https://news.ycombinator.com/item?id=49937276"
-    },
-    {
-      "id": "49938521",
-      "title": "Zig v0.17.0",
-      "url": "https://ziglang.org/download/0.17.0/release-notes.html",
-      "points": 250,
-      "author": "ErenayDev",
-      "created_at": 1790974596,
-      "num_comments": 174,
-      "hn_url": "https://news.ycombinator.com/item?id=49938521"
-    },
-    {
-      "id": "49936575",
-      "title": "From the creator of Redis; run LLM locally with ds4",
-      "url": "https://dwarfstar.sh/",
-      "points": 250,
-      "author": "fibo",
-      "created_at": 1790964076,
-      "num_comments": 68,
-      "hn_url": "https://news.ycombinator.com/item?id=49936575"
-    },
-    {
-      "id": "49933869",
-      "title": "The Forgetful CPU (Linux on M4)",
-      "url": "https://yuka.dev/blog-2026-10-02-linux-m4.html",
-      "points": 222,
-      "author": "signa11",
-      "created_at": 1790950932,
-      "num_comments": 149,
-      "hn_url": "https://news.ycombinator.com/item?id=49933869"
-    },
-    {
-      "id": "49933740",
-      "title": "With most information hidden, the game Stratego had stumped AI until now",
-      "url": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget/",
-      "points": 221,
-      "author": "PaulHoule",
-      "created_at": 1790950284,
-      "num_comments": 109,
-      "hn_url": "https://news.ycombinator.com/item?id=49933740"
-    },
-    {
-      "id": "49935867",
-      "title": "ICC judge on what U.S. sanctions mean for her and global courts",
-      "url": "https://www.npr.org/2026/10/01/nx-s1-5977815/trump-icc-sanctions-kimberly-prost",
-      "points": 208,
-      "author": "rbanffy",
-      "created_at": 1790960551,
-      "num_comments": 151,
-      "hn_url": "https://news.ycombinator.com/item?id=49935867"
-    },
-    {
-      "id": "49937631",
-      "title": "Updates to Full Disk Access in macOS",
-      "url": "https://developer.apple.com/news/?id=p6zjojqw",
-      "points": 208,
-      "author": "notfirstpost",
-      "created_at": 1790969821,
-      "num_comments": 141,
-      "hn_url": "https://news.ycombinator.com/item?id=49937631"
-    },
-    {
-      "id": "49934228",
-      "title": "Big Tech ruined the cloud, so we're renaming ours",
-      "url": "https://www.home-assistant.io/blog/2026/10/02/big-tech-ruined-the-cloud-so-were-renaming-ours/",
-      "points": 208,
-      "author": "2sf5",
-      "created_at": 1790953042,
-      "num_comments": 102,
-      "hn_url": "https://news.ycombinator.com/item?id=49934228"
-    },
-    {
-      "id": "49934784",
-      "title": "Supabase is acquiring Turso",
-      "url": "https://supabase.com/blog/supabase-is-acquiring-turso",
-      "points": 203,
-      "author": "cvburgess",
-      "created_at": 1790955783,
-      "num_comments": 108,
-      "hn_url": "https://news.ycombinator.com/item?id=49934784"
-    },
-    {
-      "id": "49937504",
-      "title": "Muse Gadgets",
-      "url": "https://gadgets.muse.ai",
-      "points": 202,
-      "author": "anant",
-      "created_at": 1790969214,
-      "num_comments": 88,
-      "hn_url": "https://news.ycombinator.com/item?id=49937504"
-    },
-    {
-      "id": "49934487",
-      "title": "AI Makes Me Sad",
-      "url": "https://mondobe.com/ai-makes-me-sad",
-      "points": 187,
-      "author": "mondobe",
-      "created_at": 1790954280,
-      "num_comments": 225,
-      "hn_url": "https://news.ycombinator.com/item?id=49934487"
-    },
-    {
-      "id": "49934620",
-      "title": "One month coding with GLM 5.3 Flash",
-      "url": "https://wagtail.org/blog/one-month-on-glm-53-flash/",
-      "points": 166,
-      "author": "ThibWeb",
-      "created_at": 1790954955,
-      "num_comments": 125,
-      "hn_url": "https://news.ycombinator.com/item?id=49934620"
-    },
-    {
-      "id": "49942706",
-      "title": "Kolibri: A Sovereign Open-Weight Model",
-      "url": "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
-      "points": 621,
-      "author": "bastitx",
-      "created_at": 1791020164,
-      "num_comments": 318,
-      "hn_url": "https://news.ycombinator.com/item?id=49942706"
-    },
-    {
-      "id": "49941114",
-      "title": "Extra Big Ass Intelligence",
-      "url": "https://www.extrabigassintelligence.com/",
-      "points": 496,
-      "author": "34679",
-      "created_at": 1790997550,
-      "num_comments": 123,
-      "hn_url": "https://news.ycombinator.com/item?id=49941114"
-    },
-    {
-      "id": "49940394",
-      "title": "Newgrounds.com \u2013 A community of games, music, and art",
-      "url": "https://www.newgrounds.com/",
-      "points": 448,
-      "author": "azhenley",
-      "created_at": 1790988925,
-      "num_comments": 135,
-      "hn_url": "https://news.ycombinator.com/item?id=49940394"
-    },
-    {
       "id": "49948254",
       "title": "Federal judge calls Flock 'indiscriminate mass surveillance'",
       "url": "https://techcrunch.com/2026/10/03/federal-judge-calls-flock-indiscriminate-mass-surveillance/",
@@ -159,16 +9,6 @@
       "created_at": 1791065233,
       "num_comments": 242,
       "hn_url": "https://news.ycombinator.com/item?id=49948254"
-    },
-    {
-      "id": "49943034",
-      "title": "Aleph Alpha Kolibri: How the sovereign German LLM works",
-      "url": "https://tej.as/blog/aleph-alpha-kolibri",
-      "points": 413,
-      "author": "tejaskumar__",
-      "created_at": 1791024231,
-      "num_comments": 12,
-      "hn_url": "https://news.ycombinator.com/item?id=49943034"
     },
     {
       "id": "49946895",
@@ -201,16 +41,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49948332"
     },
     {
-      "id": "49944227",
-      "title": "I quit OpenAI because its culture is broken",
-      "url": "https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/?gift=v5U_UzUTothfWXsPxtvNVAh7esWToMRD6XnbXmc5WgA",
-      "points": 262,
-      "author": "Brajeshwar",
-      "created_at": 1791035194,
-      "num_comments": 508,
-      "hn_url": "https://news.ycombinator.com/item?id=49944227"
-    },
-    {
       "id": "49946567",
       "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
       "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5/",
@@ -241,16 +71,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49946355"
     },
     {
-      "id": "49940219",
-      "title": "Things that apparently cause cancer",
-      "url": "https://www.breakthroughjournal.org/p/things-that-apparently-cause-cancer",
-      "points": 208,
-      "author": "timpera",
-      "created_at": 1790986991,
-      "num_comments": 77,
-      "hn_url": "https://news.ycombinator.com/item?id=49940219"
-    },
-    {
       "id": "49945933",
       "title": "Agents don't need memory, they need documentation",
       "url": "https://liao.gg/blog/agents-dont-need-memory",
@@ -259,26 +79,6 @@
       "created_at": 1791047017,
       "num_comments": 111,
       "hn_url": "https://news.ycombinator.com/item?id=49945933"
-    },
-    {
-      "id": "49941091",
-      "title": "Cloudflare OHTTP gateway",
-      "url": "https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway/",
-      "points": 195,
-      "author": "est",
-      "created_at": 1790997305,
-      "num_comments": 92,
-      "hn_url": "https://news.ycombinator.com/item?id=49941091"
-    },
-    {
-      "id": "49941447",
-      "title": "An Update on Orion for Linux and Windows",
-      "url": "https://blog.kagi.com/update-orion-linux-windows",
-      "points": 183,
-      "author": "pentagrama",
-      "created_at": 1791003237,
-      "num_comments": 111,
-      "hn_url": "https://news.ycombinator.com/item?id=49941447"
     },
     {
       "id": "49944912",
@@ -309,16 +109,6 @@
       "created_at": 1791060555,
       "num_comments": 78,
       "hn_url": "https://news.ycombinator.com/item?id=49947631"
-    },
-    {
-      "id": "49943451",
-      "title": "The Escalation of War in Ethiopia",
-      "url": "https://www.africanistperspective.com/p/on-the-escalation-of-war-in-ethiopia",
-      "points": 151,
-      "author": "mooreds",
-      "created_at": 1791028464,
-      "num_comments": 158,
-      "hn_url": "https://news.ycombinator.com/item?id=49943451"
     },
     {
       "id": "49949438",
@@ -17529,7 +17319,207 @@
       "created_at": 1798660265,
       "num_comments": 113,
       "hn_url": "https://news.ycombinator.com/item?id=51123381"
+    },
+    {
+      "id": "51133672",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "points": 1431,
+      "author": "ff00rr",
+      "created_at": 1798729285,
+      "num_comments": 491,
+      "hn_url": "https://news.ycombinator.com/item?id=51133672"
+    },
+    {
+      "id": "51130170",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 1358,
+      "author": "jacquesm",
+      "created_at": 1798707046,
+      "num_comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=51130170"
+    },
+    {
+      "id": "51138528",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "points": 1096,
+      "author": "jdoliner",
+      "created_at": 1798749819,
+      "num_comments": 757,
+      "hn_url": "https://news.ycombinator.com/item?id=51138528"
+    },
+    {
+      "id": "51136885",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 942,
+      "author": "jasondavies",
+      "created_at": 1798742142,
+      "num_comments": 241,
+      "hn_url": "https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+      "id": "51134890",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 924,
+      "author": "saaaaaam",
+      "created_at": 1798734144,
+      "num_comments": 613,
+      "hn_url": "https://news.ycombinator.com/item?id=51134890"
+    },
+    {
+      "id": "51137492",
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "points": 764,
+      "author": "rzk",
+      "created_at": 1798744742,
+      "num_comments": 168,
+      "hn_url": "https://news.ycombinator.com/item?id=51137492"
+    },
+    {
+      "id": "51139671",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "points": 762,
+      "author": "matt3210",
+      "created_at": 1798756382,
+      "num_comments": 560,
+      "hn_url": "https://news.ycombinator.com/item?id=51139671"
+    },
+    {
+      "id": "51130763",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "points": 747,
+      "author": "pranshuchittora",
+      "created_at": 1798711884,
+      "num_comments": 258,
+      "hn_url": "https://news.ycombinator.com/item?id=51130763"
+    },
+    {
+      "id": "51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "points": 615,
+      "author": "devy",
+      "created_at": 1798679672,
+      "num_comments": 159,
+      "hn_url": "https://news.ycombinator.com/item?id=51127182"
+    },
+    {
+      "id": "51130327",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "points": 522,
+      "author": "vrganj",
+      "created_at": 1798708593,
+      "num_comments": 532,
+      "hn_url": "https://news.ycombinator.com/item?id=51130327"
+    },
+    {
+      "id": "51131916",
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "points": 485,
+      "author": "daniel_j",
+      "created_at": 1798720299,
+      "num_comments": 758,
+      "hn_url": "https://news.ycombinator.com/item?id=51131916"
+    },
+    {
+      "id": "51135759",
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "points": 461,
+      "author": "ajbt200128",
+      "created_at": 1798737725,
+      "num_comments": 234,
+      "hn_url": "https://news.ycombinator.com/item?id=51135759"
+    },
+    {
+      "id": "51129195",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "points": 452,
+      "author": "rzk",
+      "created_at": 1798697135,
+      "num_comments": 165,
+      "hn_url": "https://news.ycombinator.com/item?id=51129195"
+    },
+    {
+      "id": "51139409",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "points": 446,
+      "author": "Michelangelo11",
+      "created_at": 1798754700,
+      "num_comments": 272,
+      "hn_url": "https://news.ycombinator.com/item?id=51139409"
+    },
+    {
+      "id": "51133483",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "points": 434,
+      "author": "cainxinth",
+      "created_at": 1798728493,
+      "num_comments": 292,
+      "hn_url": "https://news.ycombinator.com/item?id=51133483"
+    },
+    {
+      "id": "51138850",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "points": 401,
+      "author": "babelfish",
+      "created_at": 1798751555,
+      "num_comments": 158,
+      "hn_url": "https://news.ycombinator.com/item?id=51138850"
+    },
+    {
+      "id": "51131787",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "points": 348,
+      "author": "mfrw",
+      "created_at": 1798719339,
+      "num_comments": 62,
+      "hn_url": "https://news.ycombinator.com/item?id=51131787"
+    },
+    {
+      "id": "51140369",
+      "title": "What do people do all day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "points": 341,
+      "author": "todsacerdoti",
+      "created_at": 1798760718,
+      "num_comments": 307,
+      "hn_url": "https://news.ycombinator.com/item?id=51140369"
+    },
+    {
+      "id": "51127216",
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "points": 335,
+      "author": "handfuloflight",
+      "created_at": 1798679972,
+      "num_comments": 115,
+      "hn_url": "https://news.ycombinator.com/item?id=51127216"
+    },
+    {
+      "id": "51137223",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "points": 329,
+      "author": "miohtama",
+      "created_at": 1798743634,
+      "num_comments": 176,
+      "hn_url": "https://news.ycombinator.com/item?id=51137223"
     }
   ],
-  "last_updated": "2026-12-31T13:49:18.380466+00:00"
+  "last_updated": "2027-01-01T14:25:20.932122+00:00"
 }
