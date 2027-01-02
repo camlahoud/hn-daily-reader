@@ -1,136 +1,6 @@
 {
   "posts": [
     {
-      "id": "49948254",
-      "title": "Federal judge calls Flock 'indiscriminate mass surveillance'",
-      "url": "https://techcrunch.com/2026/10/03/federal-judge-calls-flock-indiscriminate-mass-surveillance/",
-      "points": 436,
-      "author": "sbulaev",
-      "created_at": 1791065233,
-      "num_comments": 242,
-      "hn_url": "https://news.ycombinator.com/item?id=49948254"
-    },
-    {
-      "id": "49946895",
-      "title": "The work by Valve's Timur Krist\u00f3f on improving old AMD GPUs on Linux",
-      "url": "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
-      "points": 318,
-      "author": "speckx",
-      "created_at": 1791054888,
-      "num_comments": 50,
-      "hn_url": "https://news.ycombinator.com/item?id=49946895"
-    },
-    {
-      "id": "49946393",
-      "title": "Hole Punch: Sling your spaceship around gravitational fields",
-      "url": "https://notoriousbfg.com/hole-punch/",
-      "points": 302,
-      "author": "trwhite",
-      "created_at": 1791050805,
-      "num_comments": 68,
-      "hn_url": "https://news.ycombinator.com/item?id=49946393"
-    },
-    {
-      "id": "49948332",
-      "title": "OpenAI safety leader quits, warning AI company's culture is 'broken'",
-      "url": "https://www.theguardian.com/technology/2026/oct/03/openai-safety-leader-quits-warning-ai-companys-culture-is-broken",
-      "points": 263,
-      "author": "jethronethro",
-      "created_at": 1791065893,
-      "num_comments": 3,
-      "hn_url": "https://news.ycombinator.com/item?id=49948332"
-    },
-    {
-      "id": "49946567",
-      "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
-      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5/",
-      "points": 220,
-      "author": "saikatsg",
-      "created_at": 1791052170,
-      "num_comments": 152,
-      "hn_url": "https://news.ycombinator.com/item?id=49946567"
-    },
-    {
-      "id": "49946403",
-      "title": "ADHD, autism or complex trauma? [pdf]",
-      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/30CC4826561366615BFAEC807CDE28A7/S0007125026108046a.pdf/adhd-autism-or-complex-trauma-the-complicated-nature-of-the-question.pdf",
-      "points": 218,
-      "author": "skeptical1884",
-      "created_at": 1791050908,
-      "num_comments": 251,
-      "hn_url": "https://news.ycombinator.com/item?id=49946403"
-    },
-    {
-      "id": "49946355",
-      "title": "Treachery in the Rodin Museum 3D scan verdict",
-      "url": "https://cosmowenman.substack.com/p/rodin-museum-3d-scan-verdict",
-      "points": 215,
-      "author": "CosmoWenman",
-      "created_at": 1791050487,
-      "num_comments": 93,
-      "hn_url": "https://news.ycombinator.com/item?id=49946355"
-    },
-    {
-      "id": "49945933",
-      "title": "Agents don't need memory, they need documentation",
-      "url": "https://liao.gg/blog/agents-dont-need-memory",
-      "points": 202,
-      "author": "kmeh",
-      "created_at": 1791047017,
-      "num_comments": 111,
-      "hn_url": "https://news.ycombinator.com/item?id=49945933"
-    },
-    {
-      "id": "49944912",
-      "title": "FTL: A new operating system for clouds",
-      "url": "https://ftl-os.org/",
-      "points": 178,
-      "author": "romac",
-      "created_at": 1791039756,
-      "num_comments": 68,
-      "hn_url": "https://news.ycombinator.com/item?id=49944912"
-    },
-    {
-      "id": "49946228",
-      "title": "LeCun has \"zero concerns\" about AI wiping out humanity, recent \"rogue\" incidents",
-      "url": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/",
-      "points": 165,
-      "author": "Anon84",
-      "created_at": 1791049469,
-      "num_comments": 224,
-      "hn_url": "https://news.ycombinator.com/item?id=49946228"
-    },
-    {
-      "id": "49947631",
-      "title": "Reasons I didn't become an EMT, ranked",
-      "url": "https://ben.stolovitz.com/posts/reasons-not-emt-ranked/",
-      "points": 161,
-      "author": "citelao",
-      "created_at": 1791060555,
-      "num_comments": 78,
-      "hn_url": "https://news.ycombinator.com/item?id=49947631"
-    },
-    {
-      "id": "49949438",
-      "title": "Tell HN: Bob Cringely has died",
-      "url": "https://news.ycombinator.com/item?id=49949438",
-      "points": 900,
-      "author": "paveworld",
-      "created_at": 1791075052,
-      "num_comments": 196,
-      "hn_url": "https://news.ycombinator.com/item?id=49949438"
-    },
-    {
-      "id": "49953495",
-      "title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s",
-      "url": "https://github.com/Niko1221/Strata",
-      "points": 844,
-      "author": "snehesht",
-      "created_at": 1791118313,
-      "num_comments": 376,
-      "hn_url": "https://news.ycombinator.com/item?id=49953495"
-    },
-    {
       "id": "49957116",
       "title": "Turn off Apple Intelligence on macOS 27 and get its disk space back",
       "url": "https://github.com/omlahore/RemoveMacAI",
@@ -141,16 +11,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49957116"
     },
     {
-      "id": "49949235",
-      "title": "We're going to need default hard budget caps on pretty much everything",
-      "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/",
-      "points": 615,
-      "author": "elffjs",
-      "created_at": 1791073216,
-      "num_comments": 305,
-      "hn_url": "https://news.ycombinator.com/item?id=49949235"
-    },
-    {
       "id": "49957068",
       "title": "Improper redaction reveals Google Data Center water and electricity usage",
       "url": "https://www.1011now.com/2026/09/30/more-questions-than-answers-about-lincolns-google-data-center-water-electricity-usage/",
@@ -159,16 +19,6 @@
       "created_at": 1791142625,
       "num_comments": 578,
       "hn_url": "https://news.ycombinator.com/item?id=49957068"
-    },
-    {
-      "id": "49950554",
-      "title": "Why don't more developers \u201cuse the platform\u201d?",
-      "url": "https://nolanlawson.com/2026/10/03/why-dont-more-developers-use-the-platform/",
-      "points": 311,
-      "author": "vinhnx",
-      "created_at": 1791087047,
-      "num_comments": 325,
-      "hn_url": "https://news.ycombinator.com/item?id=49950554"
     },
     {
       "id": "49956681",
@@ -201,16 +51,6 @@
       "hn_url": "https://news.ycombinator.com/item?id=49957812"
     },
     {
-      "id": "49951881",
-      "title": "In Ukraine, distributed renewables foil Russia's assaults",
-      "url": "https://energytransition.org/2026/09/in-ukraine-distributed-renewables-foil-russias-assaults/",
-      "points": 174,
-      "author": "JumpCrisscross",
-      "created_at": 1791103198,
-      "num_comments": 199,
-      "hn_url": "https://news.ycombinator.com/item?id=49951881"
-    },
-    {
       "id": "49958569",
       "title": "Self-hosted HTTP tunnels with SSH and Nginx",
       "url": "https://vincent.bernat.ch/en/blog/2026-http-over-ssh",
@@ -219,76 +59,6 @@
       "created_at": 1791152710,
       "num_comments": 34,
       "hn_url": "https://news.ycombinator.com/item?id=49958569"
-    },
-    {
-      "id": "49950052",
-      "title": "Religious scholars met with Anthropic",
-      "url": "https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html",
-      "points": 163,
-      "author": "bookofjoe",
-      "created_at": 1791081262,
-      "num_comments": 421,
-      "hn_url": "https://news.ycombinator.com/item?id=49950052"
-    },
-    {
-      "id": "49949588",
-      "title": "We're working on a new RuneScape MMO",
-      "url": "https://play.runescape.com/4",
-      "points": 160,
-      "author": "droidjj",
-      "created_at": 1791076342,
-      "num_comments": 94,
-      "hn_url": "https://news.ycombinator.com/item?id=49949588"
-    },
-    {
-      "id": "49952111",
-      "title": "Show HN: AI search for every photo and every frame of video on macOS",
-      "url": "https://github.com/allenv0/SCM",
-      "points": 155,
-      "author": "allenleee",
-      "created_at": 1791105892,
-      "num_comments": 71,
-      "hn_url": "https://news.ycombinator.com/item?id=49952111"
-    },
-    {
-      "id": "49951218",
-      "title": "Emitting metadata early makes building/checking Rust up to twice as fast",
-      "url": "https://github.com/PowderworksCode/headstart",
-      "points": 138,
-      "author": "knuckleheads",
-      "created_at": 1791095217,
-      "num_comments": 36,
-      "hn_url": "https://news.ycombinator.com/item?id=49951218"
-    },
-    {
-      "id": "49953288",
-      "title": "Bill Draper has died",
-      "url": "https://www.nytimes.com/2026/09/30/technology/william-draper-dead.html",
-      "points": 132,
-      "author": "bookofjoe",
-      "created_at": 1791116495,
-      "num_comments": 39,
-      "hn_url": "https://news.ycombinator.com/item?id=49953288"
-    },
-    {
-      "id": "49952029",
-      "title": "VGHF Digital Archive passes 5000 magazines. Here's what's next",
-      "url": "https://gamehistory.org/5k-magazines/",
-      "points": 107,
-      "author": "rdmuser",
-      "created_at": 1791104831,
-      "num_comments": 16,
-      "hn_url": "https://news.ycombinator.com/item?id=49952029"
-    },
-    {
-      "id": "49953116",
-      "title": "Rejection Sensitivity in Gifted and Twice-Exceptional Children",
-      "url": "https://teachyourkids.substack.com/p/rejection-sensitivity-in-gifted-and",
-      "points": 106,
-      "author": "actfrench",
-      "created_at": 1791115127,
-      "num_comments": 88,
-      "hn_url": "https://news.ycombinator.com/item?id=49953116"
     },
     {
       "id": "49958850",
@@ -17519,7 +17289,207 @@
       "created_at": 1798743634,
       "num_comments": 176,
       "hn_url": "https://news.ycombinator.com/item?id=51137223"
+    },
+    {
+      "id": "51146184",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "points": 984,
+      "author": "michalc",
+      "created_at": 1798807570,
+      "num_comments": 216,
+      "hn_url": "https://news.ycombinator.com/item?id=51146184"
+    },
+    {
+      "id": "51143884",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "points": 972,
+      "author": "aiunpacks",
+      "created_at": 1798788070,
+      "num_comments": 2,
+      "hn_url": "https://news.ycombinator.com/item?id=51143884"
+    },
+    {
+      "id": "51148915",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "points": 828,
+      "author": "lasajar",
+      "created_at": 1798823218,
+      "num_comments": 254,
+      "hn_url": "https://news.ycombinator.com/item?id=51148915"
+    },
+    {
+      "id": "51147917",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "points": 641,
+      "author": "lokicik",
+      "created_at": 1798818182,
+      "num_comments": 553,
+      "hn_url": "https://news.ycombinator.com/item?id=51147917"
+    },
+    {
+      "id": "51143406",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "points": 621,
+      "author": "Jimmc414",
+      "created_at": 1798782862,
+      "num_comments": 228,
+      "hn_url": "https://news.ycombinator.com/item?id=51143406"
+    },
+    {
+      "id": "51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "points": 609,
+      "author": "newswangerd",
+      "created_at": 1798812739,
+      "num_comments": 535,
+      "hn_url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "id": "51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "points": 578,
+      "author": "DGAP",
+      "created_at": 1798808689,
+      "num_comments": 1118,
+      "hn_url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
+      "id": "51147543",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "points": 462,
+      "author": "kordlessagain",
+      "created_at": 1798815889,
+      "num_comments": 409,
+      "hn_url": "https://news.ycombinator.com/item?id=51147543"
+    },
+    {
+      "id": "51145835",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "points": 426,
+      "author": "azalemeth",
+      "created_at": 1798804957,
+      "num_comments": 292,
+      "hn_url": "https://news.ycombinator.com/item?id=51145835"
+    },
+    {
+      "id": "51147905",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "points": 411,
+      "author": "tjansen",
+      "created_at": 1798818140,
+      "num_comments": 244,
+      "hn_url": "https://news.ycombinator.com/item?id=51147905"
+    },
+    {
+      "id": "51150413",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "points": 409,
+      "author": "smsm42",
+      "created_at": 1798829315,
+      "num_comments": 110,
+      "hn_url": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "id": "51144190",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "points": 364,
+      "author": "felineflock",
+      "created_at": 1798791198,
+      "num_comments": 119,
+      "hn_url": "https://news.ycombinator.com/item?id=51144190"
+    },
+    {
+      "id": "51148557",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "points": 324,
+      "author": "ModelForge",
+      "created_at": 1798821510,
+      "num_comments": 113,
+      "hn_url": "https://news.ycombinator.com/item?id=51148557"
+    },
+    {
+      "id": "51149357",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "points": 318,
+      "author": "xqcgrek2",
+      "created_at": 1798825061,
+      "num_comments": 101,
+      "hn_url": "https://news.ycombinator.com/item?id=51149357"
+    },
+    {
+      "id": "51150192",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "points": 276,
+      "author": "gidellav",
+      "created_at": 1798828345,
+      "num_comments": 3,
+      "hn_url": "https://news.ycombinator.com/item?id=51150192"
+    },
+    {
+      "id": "51146566",
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "points": 257,
+      "author": "mattgodbolt",
+      "created_at": 1798810159,
+      "num_comments": 108,
+      "hn_url": "https://news.ycombinator.com/item?id=51146566"
+    },
+    {
+      "id": "51152038",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "points": 257,
+      "author": "freelaptops",
+      "created_at": 1798836843,
+      "num_comments": 47,
+      "hn_url": "https://news.ycombinator.com/item?id=51152038"
+    },
+    {
+      "id": "51144680",
+      "title": "Welp, my thesis problem is probably solved now",
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "points": 246,
+      "author": "azhenley",
+      "created_at": 1798796136,
+      "num_comments": 206,
+      "hn_url": "https://news.ycombinator.com/item?id=51144680"
+    },
+    {
+      "id": "51141224",
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "points": 236,
+      "author": "taubek",
+      "created_at": 1798765983,
+      "num_comments": 117,
+      "hn_url": "https://news.ycombinator.com/item?id=51141224"
+    },
+    {
+      "id": "51151577",
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "points": 234,
+      "author": "ChrisArchitect",
+      "created_at": 1798834456,
+      "num_comments": 74,
+      "hn_url": "https://news.ycombinator.com/item?id=51151577"
     }
   ],
-  "last_updated": "2027-01-01T14:25:20.932122+00:00"
+  "last_updated": "2027-01-02T12:56:11.915414+00:00"
 }
